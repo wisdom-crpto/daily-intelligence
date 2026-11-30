@@ -1,0 +1,191 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-29",
+  "model": "Qoder",
+  "mode": "model",
+  "thesis": "本期五条消息分成两组动作：机构在推迟决定，工程在加固恢复。OPEC第42届部长级会议的七项决定不含任何产量数字——MSC评估仅被认可为2027年产量基线的参考，部分参与国的独立顾问复核要求压到2027年3月底前完成，最终拍板推迟至2027年6月6日的第43届会议（或视市场条件提前）；同日七国声明把等待期的价格写进官方文本——运输与保险成本维持在超过货值三分之一的前所未有水平，并带来额外通胀压力。技术侧：qwen-code v0.29.0把Broker故障接管后的中断恢复做成功能（以结果与检查点校验为前提）；AWS WorkSpaces智能体预览让AI同事以按角色、受组织策略治理的形态进入云桌面，模型用量经客户自己的Bedrock账户计费；EC2 U8inh把单实例内存推到48TB、较U7inh-32TB提升50%带宽/43% IOPS/20% aSAPS。本期判断：推迟也是决定（附时间表），恢复也是能力（附前提）；引用时区分待定（OPEC基线）、预览（WorkSpaces）与已可用（U8inh）。",
+  "summary": "OPEC于11月29日先后发布两份文告：第42届OPEC与非OPEC部长级会议（视频会）七项决定不含产量数字——JMMC例会改为每两个月一次，MSC评估结果仅被认可为确定2027年产量基线的参考（部分参与国要求与独立顾问的商讨于2027年3月底前完成），下一阶段产量水平的决定推迟至2027年6月6日第43届会议或视市场条件提前，CoC 2027日历自2027年1月启动；同日沙特、俄罗斯、伊拉克、科威特、哈萨克斯坦、阿尔及利亚、阿曼七国声明：运输与保险成本维持在超过货值三分之一的前所未有水平、给全球经济带来额外通胀压力，将与IEF、IEA等接触改善航运条件。QwenLM/qwen-code发布v0.29.0（上海时间11-28 18:00）：Hosted Harness在Broker故障接管后恢复中断Turn（结果与检查点校验通过为前提）、Web Shell归档会话即时本地搜索、工作区记忆跨worktree迁移（/memory migrate-worktree）、无已知破坏性变更、Helm图默认双实例Hosted Harness pool。AWS宣布WorkSpaces智能体能力预览（上海时间11-29 18:00）：人与AI智能体在同一受治理云桌面协作，按角色预配Bedrock模型、连接GitHub与Asana等已批准工具，模型用量经客户自己的AWS账户计费，美东（俄亥俄）预览期免费。AWS发布EC2 U8inh实例（上海时间11-29 16:00）：最高2064 vCPU与48TB内存（EC2之最），较U7inh-32TB多50%网络与EBS带宽、43% EBS IOPS、20% aSAPS，SAP多项认证，弗吉尼亚北部与俄勒冈两区域可用、需联系客户团队。Mastercard与Adobe的黑色星期五数据因原始页面被拒、仅有二手转载而不采信。",
+  "relative_html": "2026/11/2026-11-29/Daily%20Intelligence.html",
+  "topics": [
+    "OPEC部长级会议",
+    "产量基线",
+    "MSC评估",
+    "独立顾问复核",
+    "JMMC",
+    "CoC 2027日历",
+    "七国声明",
+    "运输与保险成本",
+    "通胀压力",
+    "IEF",
+    "IEA",
+    "能源基础设施",
+    "qwen-code",
+    "Broker故障接管",
+    "中断恢复",
+    "Hosted Harness",
+    "Web Shell归档搜索",
+    "工作区记忆",
+    "worktree迁移",
+    "定时任务",
+    "Helm双实例池",
+    "WorkSpaces智能体",
+    "按角色治理",
+    "Amazon Bedrock",
+    "客户账户计费",
+    "技能与工作流",
+    "EC2 U8inh",
+    "48TB内存",
+    "Granite Rapids",
+    "Nitro第六代",
+    "SAP HANA",
+    "纵向扩展",
+    "预览期免费"
+  ],
+  "quote": {
+    "english": "How selfish soever man may be supposed, there are evidently some principles in his nature, which interest him in the fortune of others, and render their happiness necessary to him, though he derives nothing from it except the pleasure of seeing it.",
+    "speaker": "亚当·斯密（Adam Smith，1723年—1790年），苏格兰启蒙运动思想家，《道德情操论》与《国富论》的作者",
+    "chinese": "无论人被设想得多么自私，他的天性中显然总有一些原则，使他会关注他人的际遇，并把他人的幸福当作自己所必需的，尽管他从中得到的，只是看到别人幸福时的那份快乐。",
+    "source_url": "https://www.econlib.org/library/Smith/smMS1.html"
+  },
+  "markets": [
+    {
+      "name": "EC2 U8inh较U7inh-32TB网络与EBS带宽提升",
+      "value": 50,
+      "unit": "%（较上一代U7inh-32TB实例，AWS发布说明对比口径）",
+      "status": "AWS发布说明官方对比口径",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ec2-high-memory-u8inh-instances/"
+    },
+    {
+      "name": "EC2 U8inh较U7inh-32TB EBS IOPS提升",
+      "value": 43,
+      "unit": "%（较上一代U7inh-32TB实例，AWS发布说明对比口径）",
+      "status": "AWS发布说明官方对比口径",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ec2-high-memory-u8inh-instances/"
+    },
+    {
+      "name": "EC2 U8inh较U7inh-32TB SAP应用基准aSAPS提升",
+      "value": 20,
+      "unit": "%（较上一代U7inh-32TB实例，AWS发布说明对比口径）",
+      "status": "AWS发布说明官方对比口径",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ec2-high-memory-u8inh-instances/"
+    },
+    {
+      "name": "EC2 U8inh最大vCPU数",
+      "value": 2064,
+      "unit": "vCPU（单实例上限）",
+      "status": "官方表述为up to 2,064 vCPUs",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ec2-high-memory-u8inh-instances/"
+    },
+    {
+      "name": "EC2 U8inh最大内存",
+      "value": 48,
+      "unit": "TB（单实例上限）",
+      "status": "官方表述为所有EC2实例中内存最大",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ec2-high-memory-u8inh-instances/"
+    },
+    {
+      "name": "EC2 U8inh上线区域数",
+      "value": 2,
+      "unit": "个（公告列名的可用区域）",
+      "status": "US East (N. Virginia)与US West (Oregon)",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ec2-high-memory-u8inh-instances/"
+    },
+    {
+      "name": "EC2 U8inh Nitro System代际",
+      "value": 6,
+      "unit": "代（AWS Nitro System）",
+      "status": "官方表述为6th generation AWS Nitro System",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ec2-high-memory-u8inh-instances/"
+    },
+    {
+      "name": "WorkSpaces智能体预览可用区域数",
+      "value": 1,
+      "unit": "个（预览阶段公告列名的区域）",
+      "status": "US East (Ohio)，预览期不额外收费",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-workspaces-agentic-preview/"
+    },
+    {
+      "name": "WorkSpaces智能体预览期额外收费",
+      "value": 0,
+      "unit": "美元（预览期在标准费用之外的额外收费）",
+      "status": "官方表述为预览期无额外收费",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-workspaces-agentic-preview/"
+    },
+    {
+      "name": "公告点名的已批准工具示例数",
+      "value": 2,
+      "unit": "个（公告以such as列举的工具）",
+      "status": "GitHub与Asana，为示例而非穷举",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-workspaces-agentic-preview/"
+    },
+    {
+      "name": "运输与保险成本占货值比例（官方表述下限）",
+      "value": 33.33,
+      "unit": "%（七国声明表述为超过货值三分之一，此处为该表述的下限）",
+      "status": "官方原文more than one third of the commodity value",
+      "source_url": "https://www.opec.org/pr-detail/623-29-november-2026.html"
+    },
+    {
+      "name": "JMMC例会间隔",
+      "value": 2,
+      "unit": "个月一次（第42届部长级会议决定的例会频率）",
+      "status": "官方表述为The JMMC meeting is to be held every two months",
+      "source_url": "https://www.opec.org/pr-detail/628-29-november-2026.html"
+    },
+    {
+      "name": "Hosted Harness pool默认实例数",
+      "value": 2,
+      "unit": "个（Kubernetes Helm图默认值）",
+      "status": "端口127.0.0.1:4170与127.0.0.1:4172",
+      "source_url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.0"
+    }
+  ],
+  "sources": {
+    "ai": [
+      {
+        "title": "QwenLM/qwen-code发布v0.29.0：Hosted Harness故障接管后恢复中断Turn，工作区记忆可跨worktree迁移",
+        "summary": "GitHub发布页服务端渲染relative-time为2026-11-28T10:00:05Z（上海时间11月28日18:00）；同页可见v0.29.1为2026-11-29T17:43:37Z（上海时间11月30日01:43），超出本刊窗口，故本刊采用v0.29.0。Highlights原文要点：Hosted Harness now recovers interrupted Turns after Broker failover, resuming the original Turn once its result and checkpoint are verified（#18455/#18463/#18453）；Web Shell归档会话新增即时本地搜索、类型与排序下拉、工作区过滤与逐工作区游标分页（#18338）；/auth自定义供应商设置与重连为OpenAI/Anthropic兼容端点自动拉取模型候选列表，支持搜索、切换与手动输入（#17692）；工作区记忆跨任务worktree持久化并新增/memory migrate-worktree命令（#18230）；会话视图显示会话级定时任务并支持inline暂停、立即运行、删除与停止（#18112）；managed sessions新增按能力门控的用量统计（#18518）。发布页写明Breaking Changes——No known breaking changes；Kubernetes Helm图默认启用双实例Hosted Harness pool（127.0.0.1:4170与127.0.0.1:4172，#18444）。限制：发布说明未提供性能基准与恢复延迟的量化数字；恢复以结果与检查点校验为前提。",
+        "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.0",
+        "published": "2026-11-28",
+        "source": "QwenLM / qwen-code releases",
+        "primary": true
+      },
+      {
+        "title": "AWS WorkSpaces智能体能力预览：人与AI智能体在同一受治理云桌面协作，模型用量经客户自己的Bedrock账户计费",
+        "summary": "AWS官方What's New发布说明，页面自署Posted on: Nov 29, 2026，What's New RSS pubDate为Sun, 29 Nov 2026 10:00:00 GMT（上海时间18:00）。要点：宣布Amazon WorkSpaces agentic capabilities预览——people and AI agents can work together于同一安全且受治理的云工作环境；每个WorkSpace内置一个按角色（persona）配置、受组织策略治理的AI智能体，no separate AI tools to install；管理员可为每个角色选择可用的Amazon Bedrock模型、把智能体连接到已批准工具（公告以such as列举GitHub与Asana）、发布可复用技能与工作流；智能体在用户WorkSpace内沙箱运行，Model usage runs through Amazon Bedrock in the customer's own AWS account；使用日志可送CloudWatch、S3或Data Firehose。可用性：available in preview in the US East (Ohio) Region, at no additional charge during the preview；请求经跨区域推理在美国区域处理。限制：预览阶段非GA，公告未给SLA、延迟与正式定价，已批准工具为示例清单非穷举。",
+        "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-workspaces-agentic-preview/",
+        "published": "2026-11-29",
+        "source": "AWS What's New",
+        "primary": true
+      },
+      {
+        "title": "AWS发布EC2 High Memory U8inh实例：单实例最高2064 vCPU与48TB内存，面向SAP HANA等超大内存负载",
+        "summary": "AWS官方What's New发布说明，页面自署Posted on: Nov 29, 2026，What's New RSS pubDate为Sun, 29 Nov 2026 08:00:00 GMT（上海时间16:00）。要点：U8inh为the most memory of any Amazon EC2 instance，最高2064 vCPU与48TB内存；基于HPE Compute Scale-Up Server 3250平台，搭载Intel Xeon 6处理器（Granite Rapids）与第6代AWS Nitro System；官方对比口径：较U7inh-32TB实例多50%网络与EBS带宽、多43% EBS IOPS，SAP应用标准基准（aSAPS）高20%；通过SAP认证（Business Suite on HANA、S/4HANA、Data Mart Solutions on HANA、BW on HANA、BW/4HANA等）并纳入RISE with SAP；上线区域为US East (N. Virginia)与US West (Oregon)，开通需联系AWS客户团队。限制：50%/43%/20%为厂商自报对比数字，无第三方复测；公告未给定价；开通路径为联系销售而非自助。",
+        "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ec2-high-memory-u8inh-instances/",
+        "published": "2026-11-29",
+        "source": "AWS What's New",
+        "primary": true
+      }
+    ],
+    "business_macro": [
+      {
+        "title": "OPEC与非OPEC第42届部长级会议：把2027年产量基线的决定推迟到2027年6月6日的第43届会议",
+        "summary": "OPEC官方新闻声明，正文自署Press Statement — Sunday, 29 November 2026 (via videoconference)，页面未提供发布钟点（小时未披露），会议当日即声明当日；两页HTTP Last-Modified（约15:39 GMT）为CDN重建伪迹，不作为发布时间证据。七项决定原文要点：重申2016年12月10日签署的DoC框架；重申JMMC职权，例会每两个月一次（every two months）；重申JMMC可随时追加会议或请求召开部长级会议；认可参与国最大可持续产能（MSC）评估结果作为确定2027年产量基线的参考（as a reference），同时写明部分参与国要求与独立顾问的进一步商讨于2027年3月底前完成（to be concluded by the end of March 2027）；下一阶段所需产量水平的决定将在2027年6月6日第43届会议上、或视市场条件提前（or earlier, if market conditions may permit），依MSC评估结果作出；认可CoC 2027日历（含选定研究课题），2027年1月启动；第43届会议定于2027年6月6日。关键限制：本声明未宣布任何新的产量数字，所有基线/产量水平均为待定而非已决定。",
+        "url": "https://www.opec.org/pr-detail/628-29-november-2026.html",
+        "published": "2026-11-29",
+        "source": "OPEC",
+        "primary": true
+      },
+      {
+        "title": "沙特、俄罗斯等七国重申市场稳定：运费与保险成本超过货值三分之一，将与IEF与IEA接触改善航运条件",
+        "summary": "OPEC官方新闻声明，页面标题为Saudi Arabia, Russia, Iraq, Kuwait, Kazakhstan, Algeria, and Oman reaffirm commitment to market stability，正文自署七国met virtually on 29 November 2026（小时未披露）。七国即2023年4月与11月宣布额外自愿调整的七个OPEC+国家：沙特阿拉伯、俄罗斯、伊拉克、科威特、哈萨克斯坦、阿尔及利亚、阿曼。要点：强调保障国际海运通道对能源不间断流动的关键作用；对能源基础设施遇袭表达关切，恢复受损能源设施至满产能both costly and takes a long time，影响总体供应可得性；破坏能源供应安全的行为会加剧市场波动、削弱DoC框架下的集体努力；能源流动持续中断与运输保险成本高企——remained at unprecedented levels of more than one third of the commodity value——阻碍原油与成品油及时高效流动，并带来additional inflationary pressures；将与受影响政府、产油国与消费国、行业利益相关方及包括IEF与IEA在内的国际组织接触以改善全球航运条件；继续通过JMMC磋商。限制：超过三分之一为定性上限表述，声明未给出精确占比、基期或计量口径；未宣布任何产量调整。",
+        "url": "https://www.opec.org/pr-detail/623-29-november-2026.html",
+        "published": "2026-11-29",
+        "source": "OPEC",
+        "primary": true
+      }
+    ]
+  },
+  "search_text": "Daily Intelligence 2026-11-29\n本期五条消息分成两组动作：机构在推迟决定，工程在加固恢复。OPEC第42届部长级会议的七项决定不含任何产量数字——MSC评估仅被认可为2027年产量基线的参考，部分参与国的独立顾问复核要求压到2027年3月底前完成，最终拍板推迟至2027年6月6日的第43届会议（或视市场条件提前）；同日七国声明把等待期的价格写进官方文本——运输与保险成本维持在超过货值三分之一的前所未有水平，并带来额外通胀压力。技术侧：qwen-code v0.29.0把Broker故障接管后的中断恢复做成功能（以结果与检查点校验为前提）；AWS WorkSpaces智能体预览让AI同事以按角色、受组织策略治理的形态进入云桌面，模型用量经客户自己的Bedrock账户计费；EC2 U8inh把单实例内存推到48TB、较U7inh-32TB提升50%带宽/43% IOPS/20% aSAPS。本期判断：推迟也是决定（附时间表），恢复也是能力（附前提）；引用时区分待定（OPEC基线）、预览（WorkSpaces）与已可用（U8inh）。\nOPEC于11月29日先后发布两份文告：第42届OPEC与非OPEC部长级会议（视频会）七项决定不含产量数字——JMMC例会改为每两个月一次，MSC评估结果仅被认可为确定2027年产量基线的参考（部分参与国要求与独立顾问的商讨于2027年3月底前完成），下一阶段产量水平的决定推迟至2027年6月6日第43届会议或视市场条件提前，CoC 2027日历自2027年1月启动；同日沙特、俄罗斯、伊拉克、科威特、哈萨克斯坦、阿尔及利亚、阿曼七国声明：运输与保险成本维持在超过货值三分之一的前所未有水平、给全球经济带来额外通胀压力，将与IEF、IEA等接触改善航运条件。QwenLM/qwen-code发布v0.29.0（上海时间11-28 18:00）：Hosted Harness在Broker故障接管后恢复中断Turn（结果与检查点校验通过为前提）、Web Shell归档会话即时本地搜索、工作区记忆跨worktree迁移（/memory migrate-worktree）、无已知破坏性变更、Helm图默认双实例Hosted Harness pool。AWS宣布WorkSpaces智能体能力预览（上海时间11-29 18:00）：人与AI智能体在同一受治理云桌面协作，按角色预配Bedrock模型、连接GitHub与Asana等已批准工具，模型用量经客户自己的AWS账户计费，美东（俄亥俄）预览期免费。AWS发布EC2 U8inh实例（上海时间11-29 16:00）：最高2064 vCPU与48TB内存（EC2之最），较U7inh-32TB多50%网络与EBS带宽、43% EBS IOPS、20% aSAPS，SAP多项认证，弗吉尼亚北部与俄勒冈两区域可用、需联系客户团队。Mastercard与Adobe的黑色星期五数据因原始页面被拒、仅有二手转载而不采信。\n# Daily Intelligence｜2026-11-29\n\n- **新闻研究截止：**2026-11-29 23:59:00（Asia/Shanghai）。**补编说明：**本期为周日补编，写作与逐条核对实际发生在2026-11-30（上海时间）；按补稿规则单独固定历史窗口为2026-11-28 00:00至2026-11-29 23:59（上海时间，即UTC 2026-11-27T16:00至2026-11-29T15:59），覆盖周末两个完整日历日，正文与数据只采用窗口内发布、且本期逐页打开核实过的来源，不把补编当日（11月30日）的新闻装进历史稿。与上一刊的边界已核对：11-28刊窗口止于2026-11-28 07:41，本刊最早采用的qwen-code v0.29.0（上海时间11-28 18:00）在该截止之后，两刊无重叠收录。五条来源的披露时刻：qwen-code v0.29.0的GitHub发布页服务端渲染时间为2026-11-28T10:00:05Z（上海时间11月28日18:00）；AWS WorkSpaces智能体预览公告页面自署\"Posted on: Nov 29, 2026\"，What's New RSS pubDate为Sun, 29 Nov 2026 10:00:00 GMT（上海时间18:00）；AWS EC2 U8inh公告页面自署\"Posted on: Nov 29, 2026\"，RSS pubDate为08:00:00 GMT（上海时间16:00）；OPEC第42届部长级会议声明正文自署\"Press Statement — Sunday, 29 November 2026 (via videoconference)\"，七国声明正文自署\"met virtually on 29 November 2026\"——两份OPEC声明均只提供日期、页面无发布钟点，按\"小时未披露\"规则带限制使用；两页HTTP Last-Modified时间戳（约15:39 GMT）为CDN重建伪迹，不作为发布时间证据。\n- **本期新增：**宏观侧为周日全球仅有的两份官方文告，均出自OPEC：第42届OPEC与非OPEC部长级会议的七项决定不含任何新产量数字，把2027年产量基线的最终拍板推迟到2027年6月6日的第43届会议（部分参与国对MSC独立评估的复核要求于2027年3月底前完成，JMMC例会改为每两个月一次）；沙特、俄罗斯、伊拉克、科威特、哈萨克斯坦、阿尔及利亚、阿曼七国在单独声明中写明运输与保险成本\"维持在超过货值三分之一的前所未有水平\"、给全球经济带来额外通胀压力，将与IEF、IEA等接触改善航运条件。AI侧三条：QwenLM/qwen-code发布v0.29.0，Hosted Harness在Broker故障接管后恢复被中断的Turn、工作区记忆可跨worktree迁移；AWS宣布WorkSpaces智能体能力预览——每个云桌面内置按角色配置、受组织策略治理的AI智能体，模型用量经客户自己的Amazon Bedrock账户计费，美东（俄亥俄）区域预览期免费；AWS发布EC2 High Memory U8inh实例，单实例最高2064 vCPU与48TB内存（所有EC2实例中内存最大），较U7inh-32TB多50%网络与EBS带宽、43% EBS IOPS、20% aSAPS。已比对11月25日至28日四期的论断、标题与链接：GPT-6蛋白质设计（11-25刊）、Anthropic的Rust迁移与NVIDIA的NVFP4注意力优化（11-26刊）、llama.cpp v1.1.0与Hugging Face训练群体系列（11-27刊）、工业企业利润与罚息新规（11-28刊）均已在前面刊出，本期不再包装成新事件。未采用内容及其原因：Mastercard SpendingPulse与Adobe的黑色星期五消费数据（原始页面在本环境返回403或拒绝访问，仅有二手转载，按\"不能打开原文即弃用\"处理，相关数字不采信）；台积电ADK/A14 PDK相关稿（官网页面被Cloudflare拦截、四个新闻页均无法读取正文，仅有媒体转载，不采信）；llama.cpp b12844/b12845为每日自动构建、ollama v0.40.20-rc0正文仅写明bump llama-server、openai/codex rust-v0.174.0-alpha.9为alpha自动构建且无变更说明——均无独立功能叙事；vLLM v0.34.0（2026-11-16）与qwen-code v0.29.1（上海时间11月30日01:43）超出本刊窗口；AWS另有数条What's New的RSS时间在11月29日16:00至22:49 GMT之间、折合上海时间11月30日凌晨，超出本刊窗口，留待后续刊期；Eurostat 11月28日与29日的ddn文章枚举全部302跳转EU Login（当日无公开文章）；国家统计局与中国人民银行最新条目均为11月27日（已在11-28期刊出）；OpenAI博客最新为11月24日（11-25刊已用）、Anthropic新闻页最新为11月20日、NVIDIA新闻室为11月26日、blog.google为11月26日、github.blog为11月25日，均在窗口外。\n\n## Today's Thesis\n第42届OPEC与非OPEC部长级会议在周日以视频会召开，产出的七项决定里没有一个产量数字。会议认可了参与国最大可持续产能（MSC）评估结果\"作为确定2027年产量基线的参考\"，但同一句里就写明了保留意见——部分参与国要求与独立顾问的进一步商讨于2027年3月底前完成；下一阶段所需产量水平的决定，推迟到2027年6月6日的第43届部长级会议上、或视市场条件提前作出。没有数字，只有时间表：2027年3月底（复核截止）、2027年6月6日（下一次拍板）、2027年1月（CoC 2027日历启动）——把\"何时决定\"本身当成了这次会议的决定。\n\n等待期的价格在同日的另一份文告里被量化。沙特、俄罗斯、伊拉克、科威特、哈萨克斯坦、阿尔及利亚、阿曼七国（即2023年4月与11月宣布额外自愿调整的七国）单独发表声明：能源流动持续中断，运输与保险成本\"维持在超过货值三分之一的前所未有水平\"，阻碍原油与成品油的及时高效流动，并给全球经济带来\"额外的通胀压力\"；声明承诺与受影响政府、产油国与消费国、行业利益相关方及IEF、IEA接触以改善航运条件。两份文告合起来读：推迟产量决定的同时，供给链上已经在发生的成本被写进了官方文本。\n\n技术侧的三条消息是另一种\"为不可避免的事做准备\"。qwen-code v0.29.0把\"中断后的恢复\"做成功能——Hosted Harness在Broker故障接管后恢复被中断的Turn，前提是结果与检查点通过校验；AWS把AI智能体装进受治理的云桌面（WorkSpaces智能体预览），按角色配置、计费走客户自己的Bedrock账户，智能体从个人工具变成组织内的\"同事\"；U8inh把单实例内存推到48TB，为SAP HANA这类超大内存负载准备了新的硬件档位。本期判断：周日全球官方渠道安静，但安静里有两类信息值得分开——机构在推迟决定（并披露等待的价格），工程在加固恢复力（并披露恢复的前提）；引用时注意，OPEC的所有基线均为待定，WorkSpaces为预览，U8inh已可用但需联系销售开通。\n\n## Executive Summary\nOPEC官方11月29日先后发布两份文告。第42届OPEC与非OPEC部长级会议（视频会议）的七项决定：重申2016年12月10日签署的合作宣言（DoC）框架并在后续会议上再度背书；重申联合部长级监督委员会（JMMC）在OPEC秘书处协助下密切审视全球石油市场状况与产量水平的职权，例会改为每两个月一次；重申JMMC可随时追加会议、或请求召开部长级会议以应对市场变化；认可参与国MSC评估结果作为确定2027年产量基线的参考，同时写明部分参与国要求与独立顾问的进一步商讨于2027年3月底前完成；鉴于当前市场状况与不确定性，同意继续通过现有机制磋商，下一阶段所需产量水平的决定将在2027年6月6日第43届会议上、或视市场条件提前，依MSC评估结果作出；认可OPEC秘书处制定的CoC 2027日历（含选定研究课题），2027年1月启动；第43届会议定于2027年6月6日举行。声明未宣布任何新的产量数字。\n\n同日的七国声明：沙特阿拉伯、俄罗斯、伊拉克、科威特、哈萨克斯坦、阿尔及利亚、阿曼——2023年4月与11月宣布额外自愿调整的七个OPEC+国家——以虚拟会议评估全球市场状况与展望；强调保障国际海运通道对能源不间断流动的关键作用；对能源基础设施遇袭表达关切，指出把受损能源设施恢复至满产能\"既昂贵又耗时\"，影响总体供应可得性，任何破坏能源供应安全的行为都会加剧市场波动、削弱合作宣言下的集体努力；写明能源流动持续中断与运输保险成本高企——\"维持在超过货值三分之一的前所未有水平\"——阻碍原油与成品油的及时高效流动，并给全球经济带来额外的通胀压力；将与受影响政府、产油国与消费国、行业利益相关方及包括IEF与IEA在内的国际组织接触以改善全球航运条件；继续通过JMMC磋商并评估市场状况。\n\n技术侧三条。QwenLM/qwen-code发布v0.29.0（GitHub发布页2026-11-28T10:00:05Z，上海时间18:00）：Hosted Harness现在能在Broker故障接管后恢复被中断的Turn，待其结果与检查点校验通过后续跑原Turn；Web Shell归档会话新增即时本地搜索、类型与排序下拉、工作区过滤与逐工作区游标分页；/auth自定义供应商设置与重连会为OpenAI/Anthropic兼容端点自动拉取模型候选列表，支持搜索、切换与手动输入；工作区记忆跨任务worktree持久化，新增/memory migrate-worktree命令；会话视图显示会话级定时任务并支持inline暂停、立即运行、删除与停止；发布页写明\"No known breaking changes\"；Kubernetes Helm图默认启用双实例Hosted Harness pool（127.0.0.1:4170与127.0.0.1:4172）。AWS宣布Amazon WorkSpaces智能体能力预览（页面自署Nov 29，RSS pubDate 10:00 GMT）：人与AI智能体在同一安全且受治理的云工作环境协作；每个WorkSpace内置一个按角色（persona）配置、受组织策略治理的AI智能体，无需另装AI工具；管理员可为每个角色选择可用的Amazon Bedrock模型、把智能体连接到已批准工具（公告以\"such as\"点名GitHub与Asana）、发布可复用的技能与工作流；智能体在用户WorkSpace内沙箱运行，模型用量经客户自己AWS账户中的Amazon Bedrock计费；使用日志可送CloudWatch、S3或Data Firehose；美东（俄亥俄）区域预览、预览期不额外收费，请求经跨区域推理在美国区域处理。AWS发布EC2 High Memory U8inh实例（RSS pubDate 08:00 GMT）：单实例最高2064 vCPU与48TB内存——官方表述为所有EC2实例中内存最大；基于HPE Compute Scale-Up Server 3250平台、Intel Xeon 6处理器（Granite Rapids）与第6代AWS Nitro System；较U7inh-32TB实例多50%网络与EBS带宽、多43% EBS IOPS，SAP应用标准基准（aSAPS）高20%；通过SAP多项认证并纳入RISE with SAP；US East (N. Virginia)与US West (Oregon)可用，开通需联系AWS客户团队。\n\n## AI Daily\n### 智能体的恢复力与\"编制\"：qwen-code v0.29.0与WorkSpaces智能体预览\n\n周日的两条AWS公告与一条GitHub发布，回答同一个问题的两个半边：智能体坏了怎么办（恢复力），智能体归谁管（治理）。\n\n先看恢复。qwen-code v0.29.0的Highlights第一条写得精确：\"Hosted Harness now recovers interrupted Turns after Broker failover, resuming the original Turn once its result and checkpoint are verified\"——故障接管之后，被中断的Turn能够恢复，前提是它的结果与检查点通过校验。这不是一句口号式的\"高可用\"：发布说明把恢复的前提写进了句子本身——校验通过才续跑原Turn，而不是盲目重启。配套改动指向同一方向：工作区记忆现在跨任务worktree持久化，并新增`/memory migrate-worktree`命令（#18230）——工作现场不再绑死在单个worktree上，中断或切换之后可以带着走；Kubernetes Helm图默认启用双实例Hosted Harness pool（127.0.0.1:4170与127.0.0.1:4172，#18444），双实例是\"故障接管\"能成立的物理前提。\n\n再看日常使用的增量。Web Shell的归档会话新增即时本地搜索（instant local search）、类型与排序下拉、工作区过滤与逐工作区游标分页（#18338）——归档会话从\"存着\"变成\"可查\"；/auth的自定义供应商设置与重连现在会为OpenAI/Anthropic兼容端点自动拉取模型候选列表，支持搜索、切换与手动输入（#17692）——换供应商不再要求手工抄写模型名；会话视图能显示会话级定时任务，并支持inline暂停、立即运行、删除与停止（#18112）；managed sessions新增按能力门控的用量统计（#18518）。发布页的兼容性声明只有一句：\"Breaking Changes — No known breaking changes.\"\n\n治理那条线在AWS的公告里。WorkSpaces智能体预览的设定是：人与AI智能体在同一安全且受治理的云工作环境中协作——每个WorkSpace内置一个AI智能体，\"no separate AI tools to install\"；智能体按角色（persona）配置、受组织策略治理。管理员的控制点有三个：为每个角色选择可用的Amazon Bedrock模型；把智能体连接到已批准的工具（公告以\"such as\"点名GitHub与Asana）；发布可复用的技能与工作流。计费与数据的归属写得毫不含糊：智能体在用户WorkSpace内沙箱运行，\"Model usage runs through Amazon Bedrock in the customer's own AWS account\"——模型用量记在客户自己的账户里；使用日志可送CloudWatch、S3或Data Firehose。可用性表述同样带边界：预览阶段、仅US East (Ohio)区域、预览期不额外收费；请求经跨区域推理在美国区域处理。\n\n### 单实例48TB内存：U8inh把纵向扩展的档位再推一档\n\n硬件那条线是规模。U8inh的规格事实有三层。容量层：最高2064 vCPU与48TB内存，官方表述直接给出排位——\"the most memory of any Amazon EC2 instance\"。平台层：基于HPE Compute Scale-Up Server 3250平台，搭载Intel Xeon 6处理器（Granite Rapids）与第6代AWS Nitro System——纵向扩展服务器平台加最新至强，这是\"单机做大\"路线的硬件形态。对比层：官方口径下，较U7inh-32TB实例网络与EBS带宽多50%、EBS IOPS多43%，SAP应用标准基准（aSAPS）高20%——三条提升幅度同量级，是同一产品线内的均匀升级而非单项跳变。\n\n用途写得直白：U8inh通过SAP的Business Suite on HANA、S/4HANA、Data Mart Solutions on HANA、BW on HANA、BW/4HANA等认证并纳入RISE with SAP——这是给SAP HANA这类超大内存数据库准备的档位。可用性与边界：US East (N. Virginia)与US West (Oregon)两个区域，开通需联系AWS客户团队；公告未给定价，\"联系销售\"本身说明这不是自助档位。\n\n限制必须随引用一起传递：其一，qwen-code的\"恢复\"以结果与检查点校验为前提，公告未给出恢复延迟或成功率的量化数字；发布说明不含性能基准。其二，WorkSpaces为预览阶段，公告未给SLA、延迟与正式定价，预览期免费不构成定价信号；已批准工具清单以\"such as\"列举，非穷举。其三，U8inh的50%/43%/20%为厂商自报对比口径，无第三方复测。\n\n来源：QwenLM/qwen-code v0.29.0发布页（GitHub relative-time 2026-11-28T10:00:05Z，上海时间18:00）；AWS：Amazon WorkSpaces智能体协同预览（页面自署Posted on: Nov 29, 2026；RSS pubDate 10:00 GMT）；AWS：Announcing Amazon EC2 High Memory U8inh instances（页面自署Posted on: Nov 29, 2026；RSS pubDate 08:00 GMT）\n\n## Business Daily\n### OPEC部长级会议：没有产量数字的一天，只有时间表\n\nOPEC秘书处11月29日发布第42届OPEC与非OPEC部长级会议的官方新闻声明（正文自署\"Press Statement — Sunday, 29 November 2026 (via videoconference)\"，页面未提供发布钟点，按\"小时未披露\"带限制使用）。会议背景句写明：鉴于合作宣言（DoC）参与国\"实现并维持稳定石油市场\"的持续承诺，与会国决定了七件事。\n\n逐条看，前五项是框架与机制的确认：重申2016年12月10日签署的DoC框架；重申JMMC在OPEC秘书处协助下密切审视全球市场状况与产量水平的职权，例会定为每两个月一次；重申JMMC可随时追加会议、或请求召开部长级会议。第四项是本次会议最实质的内容，但它的措辞值得逐字读：\"认可MSC评估结果作为确定2027年产量基线的参考\"（endorse ... as a reference）——参考，不是决定；同一句里紧接着写明部分参与国要求与独立顾问的进一步商讨于2027年3月底前完成。第五项把最终拍板的时点交给未来：下一阶段所需产量水平的决定，将在2027年6月6日的第43届部长级会议上、或视市场条件提前，依MSC评估结果作出。\n\n后两项是日历：认可OPEC秘书处制定的CoC 2027日历（含选定研究课题），2027年1月启动；第43届会议定于2027年6月6日举行。把七项决定合在一起，本次会议的产出是一张时间表——2027年3月底、2027年1月、2027年6月6日——而不是一份产量配额。对普通读者的直接含义：油价供给政策半年内不会出现新框架；本次会议没有可供定价的新产量数字，所有\"基线/产量水平\"均为待定。\n\n### 七国声明：等待期的成本已经写进官方文本\n\n同日发布的第二份文告出自七个国家而非OPEC大会：沙特阿拉伯、俄罗斯、伊拉克、科威特、哈萨克斯坦、阿尔及利亚、阿曼——即2023年4月与11月宣布额外自愿调整的七个OPEC+国家——\"met virtually on 29 November 2026\"，评估全球市场状况与展望（页面未提供发布钟点，按\"小时未披露\"带限制使用）。这是与第42届部长级会议文号不同（623对628）、与会者范围不同的独立文件。\n\n声明的三个事实值得逐条记录。第一，通道：七国强调保障国际海运通道对能源不间断流动的关键作用。第二，设施：对能源基础设施遇袭表达关切，\"把受损能源设施恢复至满产能既昂贵又耗时\"（restoring damaged energy assets to full capacity is both costly and takes a long time），影响总体供应可得性；任何破坏能源供应安全的行为都会加剧市场波动、削弱DoC框架下支持市场稳定的集体努力。第三，成本：能源流动的持续中断与高企的运输保险成本——\"维持在超过货值三分之一的前所未有水平\"（remained at unprecedented levels of more than one third of the commodity value）——阻碍原油与成品油的及时高效流动，并给全球经济带来额外的通胀压力（additional inflationary pressures）。\n\n应对路径写在同一段：与受影响政府（包括产油国与消费国）、行业利益相关方及包括IEF与IEA在内的相关国际组织接触，以改善全球航运条件；七国将继续通过JMMC磋商并评估市场状况。必须随引用传递的限制：声明未给出\"超过三分之一\"的精确占比、基期或计量口径，属于定性上限表述；声明未宣布任何产量调整，与大会声明一样，本次没有可供定价的新数字。\n\n来源：OPEC：第42届OPEC与非OPEC部长级会议（正文自署Press Statement — Sunday, 29 November 2026；小时未披露）；OPEC：沙特、俄罗斯等七国重申市场稳定承诺（正文自署met virtually on 29 November 2026；小时未披露）\n\n## Macro Observation\n### 周日的供给面观察：推迟的价格与恢复的前提\n\n把两份OPEC文告并排读，是本期最有信息量的宏观观察。大会声明决定\"何时再决定\"——2027年3月底前完成MSC独立顾问复核、2027年6月6日（或提前）拍板产量水平；七国声明则给这段等待期标了价：运输与保险成本超过货值三分之一、附加通胀压力。一前一后构成一个完整表述：供给政策进入观察期，而观察期内每多等一天，供应链上的运输与保险成本就多计一天。把\"运费加保险占货值三分之一\"这一量级写进官方文告，等于官方承认了通胀的一条非需求侧通道——油价可以不动，运油的成本已经在动。\n\n周日的语境限制必须如实说明：本日全球主要官方渠道整体安静。Eurostat当日文章枚举全部跳转登录页；中国国家统计局与中国人民银行最新条目均为11月27日（已在11-28期刊出）；日本METI与韩国MOTI的报道发表页当日无新条目或页面不可用；Mastercard SpendingPulse与Adobe的黑色星期五数据、台积电ADK相关稿的原始页面在本环境均被拒绝访问，仅有二手转载，按\"不能打开原文即弃用\"处理。因此本期宏观/商业类的可核实一手来源只有OPEC的两份文告——同一发布方、两份独立文件（文号623与628），这一\"周日一手来源有限\"的事实本身就是结论的一部分：全球官方叙事在周日收缩到能源供给方一家。\n\n对读者的操作含义有三层。其一，本次会议没有可定价的新供给数字，油价判断不应引用本次会议得出\"增产/减产\"结论。其二，通胀监测应把运输与保险成本列为独立观察项——七国声明把它归因于航运中断与基础设施遇袭，属于供给侧成本冲击，与需求侧政策无关。其三，2027年3月底与6月6日是两个已写入官方文本的观察时点：届时MSC复核结论与产量决定将取代本次的\"参考\"表述，在那之前一切基线数字都是待定值。\n\n来源：OPEC：第42届OPEC与非OPEC部长级会议（Press Statement — Sunday, 29 November 2026；小时未披露）；OPEC：七国重申市场稳定承诺（met virtually on 29 November 2026；小时未披露）\n\n## Signal Dashboard\n- **OPEC第42届部长级会议：**七项决定、无产量数字；MSC评估认可为2027年产量基线的参考（非决定）；部分参与国要求独立顾问复核于2027年3月底前完成；产量水平决定在第43届会议（2027年6月6日）作出、或视市场条件提前；JMMC例会每两个月一次；CoC 2027日历2027年1月启动。\n- **七国声明：**沙特、俄罗斯、伊拉克、科威特、哈萨克斯坦、阿尔及利亚、阿曼（2023年4月与11月自愿调整七国）；运输与保险成本\"维持在超过货值三分之一的前所未有水平\"；恢复受损能源设施\"既昂贵又耗时\"；与IEF、IEA等接触改善航运条件；继续经JMMC磋商。\n- **qwen-code v0.29.0：**Broker故障接管后恢复中断Turn（结果与检查点校验通过为前提）；工作区记忆跨worktree持久化并新增/memory migrate-worktree；Web Shell归档会话即时本地搜索与逐工作区分页；/auth自动拉取模型候选列表；Helm图默认双实例Hosted Harness pool（4170/4172端口）；No known breaking changes。\n- **WorkSpaces智能体预览：**按角色（persona）配置、受组织策略治理；管理员可为每角色选Bedrock模型、连GitHub与Asana等已批准工具、发布技能与工作流；WorkSpace内沙箱运行；模型用量经客户自己AWS账户的Bedrock计费；日志送CloudWatch/S3/Data Firehose；US East (Ohio)预览、预览期不额外收费。\n- **EC2 U8inh：**最高2064 vCPU与48TB内存（EC2实例之最）；HPE Compute Scale-Up Server 3250平台+Intel Xeon 6（Granite Rapids）+第6代Nitro System；较U7inh-32TB：+50%网络与EBS带宽、+43% EBS IOPS、+20% aSAPS；SAP多项认证、纳入RISE with SAP；弗吉尼亚北部与俄勒冈两区域可用、需联系客户团队开通。\n\n## Deep Insight\n### 推迟也是决定，恢复也是能力\n\n第42届部长级会议最值得分析的不是它决定了什么，而是它如何安排\"未决定\"的部分。把七项决定拆开， MSC评估的处理是一个精密的三层结构：第一层，认可（endorse）评估结果作为2027年基线的\"参考\"——这给了市场一个锚，但明确它不是配额；第二层，承认异议并设定期限——部分参与国要求与独立顾问的进一步商讨在2027年3月底前完成，异议被制度化了，而不是被掩盖；第三层，保留提前权——\"or earlier, if market conditions may permit\"，若市场剧变，6月6日的会议可以提前。三层合起来，推迟不是搁置：机构把一个暂时无法达成一致的议题，转换成一张有期限、有复核机制、有弹性触发的日程表。\"何时决定\"本身成了本次会议的产出。\n\n等待期不是免费的，七国声明把价格写了出来。运输与保险成本\"维持在超过货值三分之一的前所未有水平\"——这个表述的分量在于它同时交代了机制：能源基础设施遇袭后\"恢复既昂贵又耗时\"，海运通道的安全受威胁，保险与运费随之抬升，最终以\"additional inflationary pressures\"的形式落到全球经济头上。注意这份声明没有做的事：没有产量调整、没有给出精确占比与基期。它是一份成本记录而非政策变化——但它把\"等待\"从抽象的时间概念变成了供应链上每天都在计提的费用。推迟的决策成本，由运输环节与消费方先行垫付。\n\n工程侧给出了同构的答案。qwen-code v0.29.0的恢复功能建立在一个清醒的前提上：中断是必然的——Broker会故障接管，Turn会被打断。产品设计者的应对不是消灭中断，而是给恢复附加校验：\"resuming the original Turn once its result and checkpoint are verified\"——结果与检查点通过验证才续跑，宁可多验一遍也不盲目重启。工作区记忆跨worktree持久化与`/memory migrate-worktree`命令，则是把\"工作现场\"从单一环境解绑：中断、切换、迁移之后，记忆跟着走。Helm图默认双实例pool，把冗余从可选配置变成默认值。这三个改动共享一个哲学：不确定性无法消除，但可以被装进事先声明的结构里——与OPEC把分歧装进\"2027年3月底复核+6月拍板\"的日程表，是同一个动作。\n\n治理侧的WorkSpaces预览则回答\"恢复之外，智能体归谁管\"。公告的细节全部指向组织化：智能体按角色配置、受组织策略治理；管理员控制模型（每个角色可用哪些Bedrock模型）、工具（批准GitHub与Asana等连接）与技能（发布可复用工作流）；计费归属客户自己的账户；日志出站到CloudWatch/S3/Data Firehose。从\"个人装个AI工具\"到\"组织按编制配一个受治理的智能体\"，变化不在产品形态而在权力结构：审计路径先于使用体验被定义。U8inh的48TB内存则是硬件侧的呼应——智能体要读的上下文与要查的库，正在把内存容量变成采购参数。\n\n最后是时间标签。本期五条消息各有明确状态：OPEC基线=待定（参考值非决定值，2027年3月与6月是两个兑现时点）；WorkSpaces=预览（免费非定价，单区域）；U8inh=已可用（两区域，需联系销售，无定价）；qwen-code=已发布（无已知破坏性变更，恢复延迟无量化数据）。\"认可评估作为参考\"与\"决定基线\"之间的距离，正是未来两个时点要走的路——引用本期任何一条时，请把状态标签一起带上。\n\n## Tomorrow Watch\n1. **MSC独立顾问复核的结论。**七国中\"部分参与国\"要求的复核须于2027年3月底前完成（大会声明原文时点）：盯OPEC官网与JMMC会后声明，验证复核结论是否改变2027年基线参考；JMMC例会已定为每两个月一次，下一次例会时间与是否提前召开部长级会议是最近的观察点。\n2. **WorkSpaces智能体预览的区域扩展、GA时点与正式定价。**预览期免费不构成定价信号；关注管理员侧\"按角色配模型\"在真实组织中的披露案例，以及GitHub、Asana之外已批准工具清单的扩展与日志出站方案的实际采用。\n3. **U8inh的定价与采用。**公告未给价格、开通需联系客户团队：关注SAP HANA客户公开的上机案例、与U7inh-32TB的实际价差，以及厂商自报的50%/43%/20%对比是否有第三方复测。\n4. **七国声明的后续动作。**与IEF、IEA的接触能否在航运保险费率上产生可测量变化；能源基础设施遇袭对供应的实际影响时点与修复进度——声明\"恢复既昂贵又耗时\"是否在后续数据中得到验证。\n5. **qwen-code恢复机制的实测。**公告的\"恢复中断Turn\"以结果与检查点校验为前提，实际恢复延迟与成功率待社区或第三方测量；关注后续版本对Hosted Harness pool双实例默认值之外的容错参数的披露。\n\n## One Chart\n图取自AWS 11月29日发布的EC2 U8inh实例公告，口径为官方对比声明：U8inh较上一代U7inh-32TB实例，网络与EBS带宽提升50%、EBS IOPS提升43%、SAP应用标准基准（aSAPS）提升20%，共三条。图的重点是三条提升幅度落在同一量级（20%至50%之间）：这是同一产品线代际内的均匀升级，而不是某一项的跳变——纵向扩展档位的升级是全面的（带宽、IOPS、基准性能同步抬升），对应的采购判断也应整体评估而非挑单项比较。\n\n这张图不能读成什么：三条均为厂商自报的对比口径，无第三方复测；图中不含内存维度——U8inh内存上限48TB、对比对象U7inh为32TB，公告只给出规格差、未给出百分比，故不入图；aSAPS是SAP应用标准基准，对非SAP负载只有参考意义；U8inh公告未给定价，图中不含价格维度；实例开通需联系AWS客户团队，不是自助档位。\n\nEC2 U8inh较U7inh-32TB实例的官方对比提升幅度\n\n来源：AWS：Announcing Amazon EC2 High Memory U8inh instances（页面自署Posted on: Nov 29, 2026；RSS pubDate 08:00 GMT）\n\n## Quote of the Day\n> \"How selfish soever man may be supposed, there are evidently some principles in his nature, which interest him in the fortune of others, and render their happiness necessary to him, though he derives nothing from it except the pleasure of seeing it.\"\n>\n> **中文原文：**「无论人被设想得多么自私，他的天性中显然总有一些原则，使他会关注他人的际遇，并把他人的幸福当作自己所必需的，尽管他从中得到的，只是看到别人幸福时的那份快乐。」\n>\n> **白话释义：**人再自私，也会在乎别人的遭遇——看到别人幸福，本身就是一种收益。\n>\n> **人物与出处：**亚当·斯密（Adam Smith，1723年—1790年），苏格兰启蒙运动思想家，《道德情操论》与《国富论》的作者。这句话是《道德情操论》第一卷第一篇第一章\"论同情\"（Of Sympathy）的开篇句。Econlib页面标注该书初版于1759年（London: A. Millar），本页所用文本为1790年第六版。本期引用的英文逐字取自Econlib的电子文本；上方中文为本期据该英译所作的自译，不引自已刊中译本。引文可在Econlib《道德情操论》第一卷定位核对。\n>\n> **编辑解读：**《国富论》的作者常被简化成\"自利\"的代言人，但斯密在《道德情操论》开篇写的恰恰是自利的边界：同情（sympathy）是天性的一部分，他人的际遇会被\"his nature\"自动纳入。本期七国声明是一个注脚——产油国把\"全球经济\"与消费方的处境写进了自己的利益函数：运费与保险超过货值三分之一带来的通胀压力，最终落在产油国自己也身处其中的经济里；声明把市场稳定表述为产油国、消费国与全球经济的共同受益。把别人的际遇算进自己的账，不是道德说教，而是相互依赖条件下的理性测量——斯密在265年前描述的那种\"principles in his nature\"，在供给冲击面前以成本核算的形式重新现身。\n\n## Action Items\n1. **把\"待定\"从新闻里拆出来。**OPEC的2027年基线是\"认可MSC评估作为参考\"而非\"已定基线\"：引用油价供给面判断时，写明决定时点（2027年6月6日或视市场提前）与复核截止（2027年3月底），不要把参考值当成已宣布的产量。\n2. **测算运输与保险对自家成本的真实占比。**七国声明给出的\"超过货值三分之一\"是全球口径：有能源或大宗商品运输敞口的读者，用自己的航线数据算一遍运保占比并与官方表述对照，把它列入通胀监测的独立观察项。\n3. **为智能体的中断做预演。**qwen-code把\"Broker故障接管后恢复中断Turn\"做成功能、且以结果与检查点校验为前提：审计自家智能体栈的恢复路径——哪些状态有检查点、哪些结果需要重验、恢复由谁触发，把冗余从可选配置变成默认值。\n4. **评估\"智能体进桌面\"的治理成本。**WorkSpaces预览把智能体放进组织策略治理内（按角色配模型、批准工具、日志出站、计费归客户账户）：对照自家合规要求估算迁移与审计成本，预览期免费不等于正式定价。\n5. **区分规格提升与工作负载收益。**U8inh的50%/43%/20%为同产品线对比口径：有SAP HANA或超大内存数据库负载的读者，以自家基准复测后再做迁移决策；开通需联系AWS客户团队，定价未在公告中给出。\n\nOPEC部长级会议 产量基线 MSC评估 独立顾问复核 JMMC CoC 2027日历 七国声明 运输与保险成本 通胀压力 IEF IEA 能源基础设施 qwen-code Broker故障接管 中断恢复 Hosted Harness Web Shell归档搜索 工作区记忆 worktree迁移 定时任务 Helm双实例池 WorkSpaces智能体 按角色治理 Amazon Bedrock 客户账户计费 技能与工作流 EC2 U8inh 48TB内存 Granite Rapids Nitro第六代 SAP HANA 纵向扩展 预览期免费\n无论人被设想得多么自私，他的天性中显然总有一些原则，使他会关注他人的际遇，并把他人的幸福当作自己所必需的，尽管他从中得到的，只是看到别人幸福时的那份快乐。\nHow selfish soever man may be supposed, there are evidently some principles in his nature, which interest him in the fortune of others, and render their happiness necessary to him, though he derives nothing from it except the pleasure of seeing it.\n亚当·斯密（Adam Smith，1723年—1790年），苏格兰启蒙运动思想家，《道德情操论》与《国富论》的作者\nEC2 U8inh较U7inh-32TB网络与EBS带宽提升 50 %（较上一代U7inh-32TB实例，AWS发布说明对比口径） AWS发布说明官方对比口径 EC2 U8inh较U7inh-32TB EBS IOPS提升 43 %（较上一代U7inh-32TB实例，AWS发布说明对比口径） AWS发布说明官方对比口径 EC2 U8inh较U7inh-32TB SAP应用基准aSAPS提升 20 %（较上一代U7inh-32TB实例，AWS发布说明对比口径） AWS发布说明官方对比口径 EC2 U8inh最大vCPU数 2064 vCPU（单实例上限） 官方表述为up to 2,064 vCPUs EC2 U8inh最大内存 48 TB（单实例上限） 官方表述为所有EC2实例中内存最大 EC2 U8inh上线区域数 2 个（公告列名的可用区域） US East (N. Virginia)与US West (Oregon) EC2 U8inh Nitro System代际 6 代（AWS Nitro System） 官方表述为6th generation AWS Nitro System WorkSpaces智能体预览可用区域数 1 个（预览阶段公告列名的区域） US East (Ohio)，预览期不额外收费 WorkSpaces智能体预览期额外收费 0 美元（预览期在标准费用之外的额外收费） 官方表述为预览期无额外收费 公告点名的已批准工具示例数 2 个（公告以such as列举的工具） GitHub与Asana，为示例而非穷举 运输与保险成本占货值比例（官方表述下限） 33.33 %（七国声明表述为超过货值三分之一，此处为该表述的下限） 官方原文more than one third of the commodity value JMMC例会间隔 2 个月一次（第42届部长级会议决定的例会频率） 官方表述为The JMMC meeting is to be held every two months Hosted Harness pool默认实例数 2 个（Kubernetes Helm图默认值） 端口127.0.0.1:4170与127.0.0.1:4172",
+  "generated_at": "2026-11-30T10:31:49+08:00"
+}
