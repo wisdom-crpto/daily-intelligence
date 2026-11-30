@@ -1,0 +1,419 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T07:55:10+08:00",
+  "model": "Qoder",
+  "mode": "model",
+  "thesis": "本期九条消息里六条在做同一件事：把检查从人的自觉挪进系统默认值。GitHub把Copilot代码评审拆成Lite、Balanced、Max三档，用多个独立评审代理加投票或代理式聚合，并把三档的精确率、召回率、成本与耗时同时登出（中位0.19/1.18/7.90美元，严重级发现被处理率59.9%/70.0%/76.3%）；AWS给CloudFormation与CDK新增88条自管主动控制，资源是否仍在使用类检查在每个账户默认警告、改阻断即在任何资源变更前阻断；AWS Quick的预览版宣称显示来源、未经批准不发送；NVIDIA把出口管制合规做成组织架构并对非美新云厂商强制启用Fleet Intelligence；Google的训练退出开关只管未来活动。宏观侧补齐昨日截点后的统计局11月PMI：制造业49.4（+0.1）、生产50.5（+0.7）、新订单49.4持平、购进价格从10月56.8跌到49.5。本期判断：看任何AI加检查层的发布，只问三件事——默认值是什么、作用范围到哪里、有没有可核验的量化边界。",
+  "summary": "把检查内置进流程：GitHub重建Copilot代码评审Lite/Balanced两档并新增Max档，用互补模型的多代理加投票或代理式聚合，公布线上精确率69%/75%/73%、召回57%/61%/67%、每条评审发现1.24/1.14/2.01条、中位成本0.19/1.18/7.90美元、严重级发现的被处理率59.9%/70.0%/76.3%，并说明同模型重复到第三轮收益递减、ReviewBench上$3/PR处混模型比单模型高4.9个百分点（61.3%→66.2%），文末称这只是当前快照；AWS CloudFormation与CDK新增88条AWS自管主动控制，面向人写的模板与部署用AI代理，资源是否仍在使用类数据保护控制在每个账户默认警告、阻断模式在资源变更前拦下，删除仍在接流量的DynamoDB表会在变更集里报出表名，结果见控制台、DescribeEventsAPI与cdk deploy，每条可单独开关并可用StackSets跨组织下发；AWS Quick主动跟进能力为预览版，按紧急程度分流、显示来源、未经批准不发送、管理员登记申请；NVIDIA技术博客给出Nemotron 3.5 Super VL计算机使用智能体后训练教程，NeMo Gym提供校验器、NeMo RL用GRPO，20个留出任务成功率50%→85%、7个此前失败任务转通过、0回退；Google为Search Services History加模型训练退出开关，作用范围限于未来活动、数月内全球推送；claude-code v2.1.333让/code-review遵循默认分支根目录REVIEW.md；NVIDIA发布出口管制合规扩展（Fleet Intelligence对非美新云厂商强制、自述覆盖超过100,000颗在役数据中心GPU，新设首席合规官且候选人仍在评估、首席安全官直接向CEO汇报、新设全球情报与国家安全副总裁）与以色列AI工厂（超过200,000颗Blackwell与Rubin GPU，分阶段上线至2030年）；统计局11月PMI：制造业49.4（+0.1）、生产50.5（+0.7）、新订单49.4（持平）、购进价格49.5（10月56.8，−7.3个百分点）、出厂价格46.3（10月51.7，−5.4个百分点）、综合产出50.0（+0.3）、建筑业49.5（+1.5）、服务业49.7（−0.3）。",
+  "relative_html": "2026/12/2026-12-01/Daily%20Intelligence.html",
+  "topics": [
+    "Copilot代码评审",
+    "多代理评审",
+    "代理式聚合",
+    "ReviewBench",
+    "GPT-6.1 Sol",
+    "GPT-6 Astra",
+    "Claude Opus 5.5",
+    "成本与召回的取舍",
+    "Nemotron 3.5 Super VL",
+    "NeMo Gym",
+    "NeMo RL",
+    "GRPO",
+    "计算机使用智能体",
+    "CloudFormation主动控制",
+    "AWS CDK",
+    "变更集",
+    "警告与阻断模式",
+    "DynamoDB删除拦截",
+    "StackSets",
+    "AWS Quick",
+    "主动跟进",
+    "未经批准不发送",
+    "Search Services History",
+    "模型训练退出开关",
+    "未来活动",
+    "REVIEW.md",
+    "claude-code v2.1.333",
+    "出口管制合规",
+    "Fleet Intelligence",
+    "BIS审计",
+    "首席合规官",
+    "新云厂商",
+    "远程访问规则",
+    "以色列AI工厂",
+    "Blackwell与Rubin",
+    "中国制造业PMI",
+    "购进价格与出厂价格",
+    "综合PMI产出指数",
+    "经季节调整",
+    "西塞罗《论友谊》"
+  ],
+  "quote": {
+    "english": "Now, if on the stage, I mean on the platform, where there is the greatest opportunity for deception and disguise, truth yet prevails, provided it is made plain and brought into the light of day, what ought to be the case with friendship which is wholly weighed in the scales of truth?",
+    "speaker": "西塞罗（Marcus Tullius Cicero，公元前106年—前43年），古罗马政治家、演说家与哲学家；本句出自其《论友谊》（Laelius de Amicitia，公元前44年）第97节",
+    "chinese": "“倘若在舞台上——我是说在讲台上——那里最容得下欺骗与伪装，真相只要能明白说出、摊到日光之下，尚且能够得胜；那么一件从头到尾都用真实的天平来称量的友谊，又该当如何？”",
+    "source_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/HEAD/data/phi0474/phi052/phi0474.phi052.perseus-eng2.xml"
+  },
+  "markets": [
+    {
+      "name": "制造业PMI月比月变动",
+      "value": 0.1,
+      "unit": "个百分点（2026年11月比10月，经季节调整）",
+      "status": "比上月上升0.1，水平49.4仍低于50%临界点",
+      "source_url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261130_1965955.html"
+    },
+    {
+      "name": "制造业生产指数月比月变动",
+      "value": 0.7,
+      "unit": "个百分点（2026年11月比10月，经季节调整）",
+      "status": "比上月上升0.7，水平50.5高于临界点",
+      "source_url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261130_1965955.html"
+    },
+    {
+      "name": "制造业新订单指数月比月变动",
+      "value": 0.0,
+      "unit": "个百分点（2026年11月比10月，经季节调整）",
+      "status": "与上月持平，水平49.4低于临界点",
+      "source_url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261130_1965955.html"
+    },
+    {
+      "name": "非制造业商务活动指数月比月变动",
+      "value": 0.0,
+      "unit": "个百分点（2026年11月比10月，经季节调整）",
+      "status": "与上月持平，水平49.7低于临界点",
+      "source_url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261130_1965955.html"
+    },
+    {
+      "name": "建筑业商务活动指数月比月变动",
+      "value": 1.5,
+      "unit": "个百分点（2026年11月比10月，经季节调整）",
+      "status": "比上月上升1.5，水平49.5仍低于临界点",
+      "source_url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261130_1965955.html"
+    },
+    {
+      "name": "综合PMI产出指数月比月变动",
+      "value": 0.3,
+      "unit": "个百分点（2026年11月比10月，经季节调整）",
+      "status": "比上月上升0.3，水平50.0恰在临界点",
+      "source_url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261130_1965955.html"
+    },
+    {
+      "name": "服务业商务活动指数月比月变动",
+      "value": -0.3,
+      "unit": "个百分点（2026年11月比10月，经季节调整）",
+      "status": "比上月下降0.3，水平49.7",
+      "source_url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261130_1965955.html"
+    },
+    {
+      "name": "非制造业投入品价格指数月比月变动",
+      "value": -2.4,
+      "unit": "个百分点（2026年11月比10月，经季节调整）",
+      "status": "比上月下降2.4，水平49.1",
+      "source_url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261130_1965955.html"
+    },
+    {
+      "name": "制造业出厂价格指数月比月变动",
+      "value": -5.4,
+      "unit": "个百分点（2026年11月比10月，经季节调整）",
+      "status": "由10月51.7降至46.3，为披露水平之差",
+      "source_url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261130_1965955.html"
+    },
+    {
+      "name": "制造业主要原材料购进价格指数月比月变动",
+      "value": -7.3,
+      "unit": "个百分点（2026年11月比10月，经季节调整）",
+      "status": "由10月56.8降至49.5，为披露水平之差",
+      "source_url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261130_1965955.html"
+    },
+    {
+      "name": "中国制造业PMI",
+      "value": 49.4,
+      "unit": "指数（%，经季节调整，2026年11月）",
+      "status": "比上月+0.1个百分点，仍低于50%临界点；景气水平略有回升",
+      "source_url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261130_1965955.html"
+    },
+    {
+      "name": "生产指数",
+      "value": 50.5,
+      "unit": "指数（%，经季节调整，2026年11月）",
+      "status": "比上月+0.7，高于临界点",
+      "source_url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261130_1965955.html"
+    },
+    {
+      "name": "新订单指数",
+      "value": 49.4,
+      "unit": "指数（%，经季节调整，2026年11月）",
+      "status": "与上月持平，低于临界点",
+      "source_url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261130_1965955.html"
+    },
+    {
+      "name": "原材料库存指数",
+      "value": 47.8,
+      "unit": "指数（%，经季节调整，2026年11月）",
+      "status": "比上月−0.6，低于临界点",
+      "source_url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261130_1965955.html"
+    },
+    {
+      "name": "制造业从业人员指数",
+      "value": 48.3,
+      "unit": "指数（%，经季节调整，2026年11月）",
+      "status": "比上月−0.1，用工景气度略有下降",
+      "source_url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261130_1965955.html"
+    },
+    {
+      "name": "供应商配送时间指数",
+      "value": 50.1,
+      "unit": "指数（%，经季节调整，2026年11月）",
+      "status": "比上月−0.1，逆指标且仍高于临界点",
+      "source_url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261130_1965955.html"
+    },
+    {
+      "name": "主要原材料购进价格指数",
+      "value": 49.5,
+      "unit": "指数（%，经季节调整，2026年11月）",
+      "status": "10月为56.8，月比月回落7.3个百分点",
+      "source_url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261130_1965955.html"
+    },
+    {
+      "name": "出厂价格指数",
+      "value": 46.3,
+      "unit": "指数（%，经季节调整，2026年11月）",
+      "status": "10月为51.7，月比月回落5.4个百分点",
+      "source_url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261130_1965955.html"
+    },
+    {
+      "name": "生产经营活动预期指数",
+      "value": 52.6,
+      "unit": "指数（%，经季节调整，2026年11月）",
+      "status": "比上月−0.8，仍处扩张区间",
+      "source_url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261130_1965955.html"
+    },
+    {
+      "name": "新出口订单指数",
+      "value": 48.9,
+      "unit": "指数（%，经季节调整，2026年11月）",
+      "status": "比上月+0.2；进口46.8（−0.2）、采购量48.5（−0.4）",
+      "source_url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261130_1965955.html"
+    },
+    {
+      "name": "产成品库存指数",
+      "value": 48.9,
+      "unit": "指数（%，经季节调整，2026年11月）",
+      "status": "比上月+1.4；在手订单45.5（+1.4）",
+      "source_url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261130_1965955.html"
+    },
+    {
+      "name": "大型企业PMI",
+      "value": 49.6,
+      "unit": "指数（%，经季节调整，2026年11月）",
+      "status": "比上月−0.6",
+      "source_url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261130_1965955.html"
+    },
+    {
+      "name": "中型企业PMI",
+      "value": 49.8,
+      "unit": "指数（%，经季节调整，2026年11月）",
+      "status": "比上月+1.4",
+      "source_url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261130_1965955.html"
+    },
+    {
+      "name": "小型企业PMI",
+      "value": 47.8,
+      "unit": "指数（%，经季节调整，2026年11月）",
+      "status": "比上月+0.3",
+      "source_url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261130_1965955.html"
+    },
+    {
+      "name": "非制造业商务活动指数",
+      "value": 49.7,
+      "unit": "指数（%，经季节调整，2026年11月）",
+      "status": "与上月持平；建筑业49.5（+1.5）、服务业49.7（−0.3）",
+      "source_url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261130_1965955.html"
+    },
+    {
+      "name": "非制造业销售价格指数",
+      "value": 47.7,
+      "unit": "指数（%，经季节调整，2026年11月）",
+      "status": "比上月−1.8；投入品价格49.1（−2.4）",
+      "source_url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261130_1965955.html"
+    },
+    {
+      "name": "综合PMI产出指数",
+      "value": 50.0,
+      "unit": "指数（%，经季节调整，2026年11月）",
+      "status": "比上月+0.3，企业生产经营活动景气水平总体有所回升",
+      "source_url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261130_1965955.html"
+    },
+    {
+      "name": "Copilot代码评审Lite线上精确率",
+      "value": 69,
+      "unit": "%（GitHub线上口径，按评审档位）",
+      "status": "Balanced为75%、Max为73%；对应召回57%、61%、67%",
+      "source_url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/"
+    },
+    {
+      "name": "Copilot代码评审Max线上召回率",
+      "value": 67,
+      "unit": "%（GitHub线上口径，按评审档位）",
+      "status": "Lite 57%、Balanced 61%；三档F1为62、67、69",
+      "source_url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/"
+    },
+    {
+      "name": "Copilot代码评审Max中位成本",
+      "value": 7.9,
+      "unit": "美元/次评审（GitHub线上中位数）",
+      "status": "Lite为0.19、Balanced为1.18；Max均值9.27美元，约为Lite的42倍",
+      "source_url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/"
+    },
+    {
+      "name": "Copilot代码评审Max中位耗时",
+      "value": 12,
+      "unit": "分钟（GitHub线上中位数）",
+      "status": "Lite与Balanced约4分钟；Max的90分位约20分钟",
+      "source_url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/"
+    },
+    {
+      "name": "Copilot代码评审Max每条评审平均发现数",
+      "value": 2.01,
+      "unit": "条/次评审（GitHub线上均值）",
+      "status": "其中高严重度0.75条；Lite为1.24条、Balanced为1.14条",
+      "source_url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/"
+    },
+    {
+      "name": "Copilot代码评审Max的严重级发现被处理率",
+      "value": 76.3,
+      "unit": "%（GitHub线上口径，严重级发现）",
+      "status": "Lite 59.9%、Balanced 70.0%；中度问题为63.3%、67.7%、74.4%",
+      "source_url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/"
+    },
+    {
+      "name": "ReviewBench混模型临界缺陷捕获率（每处合并请求3美元处）",
+      "value": 66.2,
+      "unit": "%（GitHub离线基准，$3/PR价格点）",
+      "status": "单模型上限为61.3%，混模型高4.9个百分点",
+      "source_url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/"
+    },
+    {
+      "name": "Copilot分层实验涉及的PR数量",
+      "value": 1400000,
+      "unit": "个PR（含外部仓库，9月16日至10月7日）",
+      "status": "用于设计与调试Lite与Balanced；Max用3万次GitHub与微软内部评审",
+      "source_url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/"
+    },
+    {
+      "name": "Nemotron 3.5 Super VL后训练后留出任务成功率",
+      "value": 85,
+      "unit": "%（support-workflow-v1的20个留出任务，NVIDIA教程口径）",
+      "status": "基线50%；7个此前失败任务转为通过、0个回退",
+      "source_url": "https://developer.nvidia.com/blog/post-train-nvidia-nemotron-3-5-super-vl-for-specialized-computer-use-agents/"
+    },
+    {
+      "name": "CloudFormation与CDK新增AWS自管主动控制数",
+      "value": 88,
+      "unit": "条（AWS自管主动控制，新增）",
+      "status": "面向人工模板与AI代理部署；资源是否仍在使用类默认以警告模式，可逐条设阻断",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/11/cloudformation-cdk-proactive-controls/"
+    },
+    {
+      "name": "NVIDIA在以色列部署的GPU数量",
+      "value": 200000,
+      "unit": "颗（文告口径为\"超过\"，分阶段至2030年）",
+      "status": "Crusoe、Highrise AI、Nebius与SDS AI建设，非已交付数量",
+      "source_url": "https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout"
+    },
+    {
+      "name": "Fleet Intelligence覆盖的数据中心GPU数量",
+      "value": 100000,
+      "unit": "颗（文告口径为\"超过\"，在役）",
+      "status": "2025年推出，NVIDIA自述数量仍在增长",
+      "source_url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs"
+    },
+    {
+      "name": "以色列AI工厂上线年份",
+      "value": 2030,
+      "unit": "年（分阶段上线的截止年份）",
+      "status": "文告称coming online in phases through 2030",
+      "source_url": "https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout"
+    }
+  ],
+  "sources": {
+    "ai": [
+      {
+        "title": "GitHub把Copilot代码评审拆成Lite/Balanced/Max三档：多代理换更少盲点，并公开成本、耗时与召回",
+        "summary": "GitHub博客（datePublished 2026-11-30T09:30:00-08:00＝2026-11-30T17:30:00Z，上海12-01 01:30；正文标注November 30, 2026；作者Alejandro Carderera de Diego与Timothée Defoin）。核心主张：在固定价格下多个更小、互相独立的评审代理用互补模型常优于单个更强代理。概率式推导：至少一个代理发现缺陷的概率为 1 − (1 − p)^n，p=0.6时两次84%、三次94%，成本翻倍与翻三倍；同一模型重复到第三轮后收益递减。合并两种手段：投票（去重后按票数阈值压制低置信项，示例阈值1/2/3对应精确率67%/100%/100%、召回100%/100%/50%）与代理式聚合（代理复核分歧逐条确认，更慢更贵）。三档配置：Lite为4×GPT-5.6 Luna加投票；Balanced为3×GPT-6.1 Sol加GPT-6 Astra聚合；Max为4×GPT-6.1 Sol、2×Claude Opus 5.5、2×GPT-6 Astra加GPT-6.1 Sol聚合。线上按三档：精确率69%/75%/73%、召回57%/61%/67%、F1 62/67/69；每条评审发现1.24/1.14/2.01条（高严重度0.58/0.41/0.75）；中位成本0.19/1.18/7.90美元（均值0.27/1.50/9.27）；中位耗时约4/约4/约12分钟（Max的90分位约20分钟）；严重级发现的被处理率59.9%/70.0%/76.3%，中度问题63.3%/67.7%/74.4%。离线ReviewBench在$3/PR处混模型66.2%对单模型61.3%（+4.9个百分点）。实验规模：9月16日至10月7日140万个合并请求（含外部）用于Lite/Balanced，10月2日至7日3万次GitHub与微软内部评审用于Max。限制：文末称\"这只是各档当前状态的快照\"，各档用同一套工具与同一份评审提示，档位决定查多严、仓库上下文决定该查什么；被处理率衡量人对机器发现的反应而非发现本身的正确性。",
+        "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+        "published": "2026-11-30",
+        "source": "GitHub Blog（Copilot code review）",
+        "primary": true
+      },
+      {
+        "title": "NVIDIA教程：用NeMo Gym的校验器与GRPO把Nemotron 3.5 Super VL后训练成计算机使用智能体，留出任务成功率50%→85%",
+        "summary": "NVIDIA Technical Blog（article:published_time 2026-11-30T17:00:00+00:00，上海12-01 01:00，作者Chris Alexiuk；标题Post-Train NVIDIA Nemotron 3.5 Super VL for Specialized Computer-Use Agents）。做法：Nemotron 3.5 Super VL作为多模态主干读任务说明与屏幕画面、在浏览器工单流程中产生动作；NeMo Gym把智能体的运行框架、应用状态、工具与校验器接起来使每次尝试可执行可判分；NeMo RL用群组相对策略优化（GRPO）组织采样批次与模型更新。结果：在support-workflow-v1上训练后，20个留出任务成功率从50%升至85%，7个此前失败任务转为通过、0个回退；对比样例显示原模型填对客户与细节却把优先级存成普通而非紧急，训练后模型先设成紧急再保存并通过校验器；附复现仓库与前置条件说明。限制：为NVIDIA自家教程与自家数据集结果，页面标注该页摘要含AI生成成分，跨领域泛化未测。",
+        "url": "https://developer.nvidia.com/blog/post-train-nvidia-nemotron-3-5-super-vl-for-specialized-computer-use-agents/",
+        "published": "2026-11-30",
+        "source": "NVIDIA Technical Blog",
+        "primary": true
+      },
+      {
+        "title": "AWS CloudFormation与CDK新增88条AWS自管主动控制：资源仍在使用类检查默认以警告模式，阻断模式在资源变更前拦下部署",
+        "summary": "AWS What's New（feed pubDate Mon, 30 Nov 2026 06:00:00 GMT＝上海14:00，页面标注Posted on: Nov 30, 2026）。要点：新增88条AWS自管主动控制用于数据保护与业务连续性，受众同时包括开发者与用CloudFormation/AWS CDK部署的AI代理，检查常见部署失误如删数据、打断在跑的应用；控制建立在AWS对自己大规模基础设施所跑同类检查之上；\"资源是否仍在使用\"类数据保护控制在每个账户默认以警告模式开启（警告报告问题但部署继续，阻断模式在任何资源变更前停止部署）；示例为模板删除仍在接收流量的DynamoDB表时，预览部署的变更集报出表名与问题；结果见CloudFormation控制台、DescribeEvents API与cdk deploy输出；每条控制可单独开关并设警告或阻断，跨账户/区域/组织用CloudFormation StackSets统一下发。限制：未公布各条控制的误报率与对部署时长的影响，也未给存量栈的批量评估成本。",
+        "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/cloudformation-cdk-proactive-controls/",
+        "published": "2026-11-30",
+        "source": "AWS What's New",
+        "primary": true
+      },
+      {
+        "title": "AWS Quick新增主动跟进能力的预览版：按紧急程度分流变更、显示来源、未经批准不发送",
+        "summary": "AWS What's New（feed pubDate Mon, 30 Nov 2026 02:51:00 GMT＝上海10:51，标题即标注预览版）。要点：Quick从\"回答问题＋信息流收集更新\"扩展为主动跟进工作中的变化，覆盖错过的会议、未参与的线程、邮件、文档、仪表盘与新闻；按紧急程度分流——新价格发布时可改写已承诺的提案并在不能等待时推手机通知，不紧急的留在Quick或信息流。页面三句边界声明：对用户无需设置即可用、在公司已有的权限范围内工作、显示信息来源且未经批准不发送。可用范围为AWS Quick已可用的全部区域，访问方式由管理员登记申请或联系AWS客户团队。限制：预览版口径；未披露主动改写的失败率，也未说明通知场景下来源展示的完整形态。",
+        "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-proactive-capabilities/",
+        "published": "2026-11-30",
+        "source": "AWS What's New",
+        "primary": true
+      },
+      {
+        "title": "Google为Search Services History加模型训练退出开关：只作用于搜索服务中的\"未来活动\"，数月内全球推送",
+        "summary": "Google博客（datePublished 2026-11-30T15:00:00+00:00＝上海11-30 23:00，页面日期Nov 30, 2026；正文标题\"We're rolling out a new model training control for Search Services History.\"，归类Search/AI）。逐字要点：\"you can keep your Search Services History on and opt out of having your future activity in Search services (including Google Search, Maps, and Shopping) used to train generative AI models. This new setting will be rolling out globally over the coming months.\"。含义：历史记录功能可保持开启，退出针对的是此后产生的活动用于训练这一路径；与\"关闭历史记录\"是两条不同路径。限制：不追溯已发生的数据、不等于删除既有记录；推送为\"未来数月\"、无确切日期与区域清单。",
+        "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+        "published": "2026-11-30",
+        "source": "Google（The Keyword）",
+        "primary": true
+      },
+      {
+        "title": "claude-code v2.1.333：/code-review遵循仓库默认分支根目录的REVIEW.md，并可单独停止一个运行中的子代理",
+        "summary": "GitHub Release（API published_at 2026-11-30T22:30:49Z＝上海12-01 06:30，tag v2.1.333）。变更要点：为/code-review增加REVIEW.md支持——本地评审遵循仓库默认分支根目录下的REVIEW.md；允许停止工作流中某一个正在运行的子代理而其余继续；网关在429响应中加入error.details.error_code: spend_limit_reached（触达用户支出上限时）；新增CLAUDE_CODE_DISABLE_POWERSHELL_PARSER_OVERLAP=1以阻止慢的PowerShell解析器与重试同时运行；被新的Claude Code进程恢复的子代理会一次性提示早先未推送的文件改动可能已丢失；另有claude plugin validate的Runs列表、/plugin的Built-in分组标签、mod可向自有OpenTelemetry collector发送claude_code.plugin_event记录等。限制：发布说明未含性能基准；REVIEW.md的作用范围限定在默认分支根目录。",
+        "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
+        "published": "2026-11-30",
+        "source": "anthropics / claude-code releases",
+        "primary": true
+      }
+    ],
+    "business_macro": [
+      {
+        "title": "统计局：11月中国制造业PMI 49.4（+0.1），生产50.5（+0.7）而购进价格自10月56.8回落至49.5，综合产出指数50.0",
+        "summary": "国家统计局服务业调查中心与中国物流与采购联合会2026年11月30日09:30发布《2026年11月中国采购经理指数运行情况》（经季节调整，页面披露时间2026-11-30 09:30）。制造业：PMI 49.4（+0.1）；生产50.5（+0.7）、新订单49.4（持平）、原材料库存47.8（−0.6）、从业人员48.3（−0.1）、供应商配送时间50.1（−0.1，逆指标）；大型企业49.6（−0.6）、中型49.8（+1.4）、小型47.8（+0.3）；表2其他指标为11月新出口订单48.9、进口46.8、采购量48.5、主要原材料购进价格49.5（10月56.8）、出厂价格46.3（10月51.7）、产成品库存48.9、在手订单45.5、生产经营活动预期52.6（10月53.4）。非制造业：商务活动49.7（持平）、建筑业49.5（+1.5）、服务业49.7（−0.3）、新订单45.7（+1.3）、投入品价格49.1（−2.4）、销售价格47.7（−1.8）、从业人员45.8（−0.2）、业务活动预期54.8（+0.1）。综合PMI产出指数50.0（+0.3），页面称企业生产经营活动景气水平总体有所回升。口径说明：调查覆盖制造业31个大类3200家企业、非制造业43个大类4300家企业，分类指数用扩散指数法计算并经季节调整。本期为对上一刊期09:00截点后发布数据的补录，价格分项的月比月变动为披露水平之差。",
+        "url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261130_1965955.html",
+        "published": "2026-11-30",
+        "source": "国家统计局",
+        "primary": true
+      },
+      {
+        "title": "NVIDIA扩展国家安全与出口管制合规：非美新云厂商强制Fleet Intelligence，新设首席合规官、首席安全官改为直接向CEO汇报、增设全球情报与国家安全副总裁",
+        "summary": "NVIDIA Newsroom（RSS pubDate Mon, 30 Nov 2026 14:00:00 GMT＝上海22:00，页面日期November 30, 2026）。技术层：为打击走私与转移，将对非美国新云厂商强制要求Fleet Intelligence——可让客户为美国商务部工业与安全局（BIS）审计核验产品身份与位置，2025年推出，页面称现覆盖超过100,000颗在役数据中心GPU且数字仍在增长；并继续在客户现场做发运后核查。规则层：正在全球实施美国商务部新的远程访问规则，支持国会为相关云服务规则立法。组织层：在董事会国家安全与出口管制监督委员会之上，创设首席合规官（向CEO与董事会汇报，统管含出口管制与贸易合规在内的公司合规；页面写明NVIDIA is evaluating external candidates for the role，即人选未定）、首席安全官改为直接向CEO汇报、新设全球情报/国家安全副总裁（GINS）领导新的国家安全团队，负责产品、服务与客户的国家安全风险评估。限制：GPU覆盖数量与审计能力为公司自述口径，职位创设不等于到岗。",
+        "url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs",
+        "published": "2026-11-30",
+        "source": "NVIDIA Newsroom",
+        "primary": true
+      },
+      {
+        "title": "NVIDIA与Crusoe、Highrise AI、Nebius、SDS AI在以色列建设AI工厂：超过200,000颗Blackwell与Rubin GPU，分阶段至2030年",
+        "summary": "NVIDIA Newsroom（RSS pubDate Mon, 30 Nov 2026 17:00:00 GMT＝上海12-01 01:00，页面日期November 30, 2026）。提要与标题口径：新建NVIDIA DSX AI工厂与超过200,000颗NVIDIA Blackwell与Rubin GPU将使以色列能够本地产生智能；Crusoe、Highrise AI、Nebius与SDS AI在以色列部署AI工厂，分阶段上线至2030年；配置NVIDIA Grace与Vera CPU、Spectrum-X以太网与Quantum-X800 InfiniBand网络及NVIDIA软件，支持大规模训练与推理，服务本地创业公司、企业与研究者，重点方向含网络安全、医疗与生命科学、机器人与企业应用。限制：\"超过200,000\"为合计数而非已交付量；\"分阶段至2030年\"是跨年度计划，受电力、审批与供应链影响；建设主体为四家合作伙伴，与NVIDIA自建数据中心的资产与风险结构不同。",
+        "url": "https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout",
+        "published": "2026-11-30",
+        "source": "NVIDIA Newsroom",
+        "primary": true
+      }
+    ]
+  },
+  "search_text": "Daily Intelligence 2026-12-01\n本期九条消息里六条在做同一件事：把检查从人的自觉挪进系统默认值。GitHub把Copilot代码评审拆成Lite、Balanced、Max三档，用多个独立评审代理加投票或代理式聚合，并把三档的精确率、召回率、成本与耗时同时登出（中位0.19/1.18/7.90美元，严重级发现被处理率59.9%/70.0%/76.3%）；AWS给CloudFormation与CDK新增88条自管主动控制，资源是否仍在使用类检查在每个账户默认警告、改阻断即在任何资源变更前阻断；AWS Quick的预览版宣称显示来源、未经批准不发送；NVIDIA把出口管制合规做成组织架构并对非美新云厂商强制启用Fleet Intelligence；Google的训练退出开关只管未来活动。宏观侧补齐昨日截点后的统计局11月PMI：制造业49.4（+0.1）、生产50.5（+0.7）、新订单49.4持平、购进价格从10月56.8跌到49.5。本期判断：看任何AI加检查层的发布，只问三件事——默认值是什么、作用范围到哪里、有没有可核验的量化边界。\n把检查内置进流程：GitHub重建Copilot代码评审Lite/Balanced两档并新增Max档，用互补模型的多代理加投票或代理式聚合，公布线上精确率69%/75%/73%、召回57%/61%/67%、每条评审发现1.24/1.14/2.01条、中位成本0.19/1.18/7.90美元、严重级发现的被处理率59.9%/70.0%/76.3%，并说明同模型重复到第三轮收益递减、ReviewBench上$3/PR处混模型比单模型高4.9个百分点（61.3%→66.2%），文末称这只是当前快照；AWS CloudFormation与CDK新增88条AWS自管主动控制，面向人写的模板与部署用AI代理，资源是否仍在使用类数据保护控制在每个账户默认警告、阻断模式在资源变更前拦下，删除仍在接流量的DynamoDB表会在变更集里报出表名，结果见控制台、DescribeEventsAPI与cdk deploy，每条可单独开关并可用StackSets跨组织下发；AWS Quick主动跟进能力为预览版，按紧急程度分流、显示来源、未经批准不发送、管理员登记申请；NVIDIA技术博客给出Nemotron 3.5 Super VL计算机使用智能体后训练教程，NeMo Gym提供校验器、NeMo RL用GRPO，20个留出任务成功率50%→85%、7个此前失败任务转通过、0回退；Google为Search Services History加模型训练退出开关，作用范围限于未来活动、数月内全球推送；claude-code v2.1.333让/code-review遵循默认分支根目录REVIEW.md；NVIDIA发布出口管制合规扩展（Fleet Intelligence对非美新云厂商强制、自述覆盖超过100,000颗在役数据中心GPU，新设首席合规官且候选人仍在评估、首席安全官直接向CEO汇报、新设全球情报与国家安全副总裁）与以色列AI工厂（超过200,000颗Blackwell与Rubin GPU，分阶段上线至2030年）；统计局11月PMI：制造业49.4（+0.1）、生产50.5（+0.7）、新订单49.4（持平）、购进价格49.5（10月56.8，−7.3个百分点）、出厂价格46.3（10月51.7，−5.4个百分点）、综合产出50.0（+0.3）、建筑业49.5（+1.5）、服务业49.7（−0.3）。\n# Daily Intelligence｜2026-12-01\n\n- **新闻研究截止：**2026-12-01 07:00:00（Asia/Shanghai；实际检索执行于07:00–07:40，截点不随执行进度前移）。窗口为2026-11-30 07:00至2026-12-01 07:00（上海时间），即2026-11-29T23:00Z至2026-11-30T23:00Z。写作与生成在本截止之后进行（generated_at为实际完成时间）。九条一手来源的披露时刻：GitHub博客页内结构化数据datePublished为2026-11-30T09:30:00-08:00（＝2026-11-30T17:30:00Z，上海12-01 01:30），正文标注November 30, 2026；NVIDIA技术博客article:published_time为2026-11-30T17:00:00+00:00（上海12-01 01:00）；AWS CloudFormation/CDK主动控制条目feed pubDate为Mon, 30 Nov 2026 06:00:00 GMT（上海14:00），页面标注\"Posted on: Nov 30, 2026\"；AWS Quick主动跟进条目pubDate为Mon, 30 Nov 2026 02:51:00 GMT（上海10:51）；Google博客datePublished为2026-11-30T15:00:00+00:00（上海23:00）；国家统计局《2026年11月中国采购经理指数运行情况》页面披露时间2026-11-30 09:30（上海，即上一刊期09:00截点之后4.5小时）；NVIDIA出口管制合规文告RSS pubDate为Mon, 30 Nov 2026 14:00:00 GMT（上海22:00）、页面日期November 30, 2026；NVIDIA以色列文告RSS pubDate为Mon, 30 Nov 2026 17:00:00 GMT（上海12-01 01:00）、页面日期November 30, 2026；claude-code v2.1.333的GitHub API published_at为2026-11-30T22:30:49Z（上海12-01 06:30）。\n- **本期新增：**四条能力发布同时把\"检查\"往流程内部挪了一层：GitHub把Copilot代码评审的Lite与Balanced两档重建、新增Max档，用多个独立评审代理加投票或代理式汇总，并公开三档的准确率、成本与耗时（中位0.19/1.18/7.90美元，严重级发现被处理率59.9%/70.0%/76.3%）；AWS CloudFormation与CDK新增88条AWS自管主动控制，其中\"资源是否仍在使用\"类数据保护控制在每个账户默认以警告模式（Warn）开启、调成阻断档（Fail）即在资源变更前拦下部署；AWS Quick的预览版从问答与信息流扩展为主动跟进变更，页面写明\"显示来源、未经批准不发送\"；NVIDIA技术博客给出Nemotron 3.5 Super VL的计算机使用智能体后训练教程，用NeMo Gym的校验器把\"是否真的做完\"变成训练信号（20个留出任务成功率50%升至85%，7个此前失败任务转通过、0个回退）。治理侧另有两条：NVIDIA把出口管制合规做成组织架构（新设首席合规官、首席安全官直接汇报CEO、新设全球情报/国家安全副总裁及其团队，并对非美国新云厂商强制启用Fleet Intelligence（GPU身份与位置核查工具））；Google给Search Services History加模型训练退出开关，作用范围明确写为\"未来的活动\"。宏观侧补齐上一刊期因09:30晚于截点而未采用的一条：统计局11月PMI（制造业49.4、+0.1；生产50.5、+0.7；新订单49.4、持平；购进价格49.5、比10月56.8回落7.3个百分点）。已完整比对11-29、11-30两期的论断、标题与来源链接：opencode v2.4.3、AWS Glue 6.1、Amazon OpenSearch万亿向量、METI两页与巨潮三份公告均为11-30刊已用（本期不重复）；qwen-code v0.29.0、AWS WorkSpaces智能体预览、EC2 U8inh、OPEC两份文告为11-29刊内容。未采用内容及其原因：AWS Certificate Manager Essentials/Pro（上海11-30 06:30，窗口内但仅为套餐与定价口径）；llama.cpp与gemini-cli的每日/自动构建（无独立功能叙事）；Eurostat 11月调和CPI速报约12-02、其news页在本环境404或需脚本渲染，未取得一手页面；bls.gov、census.gov、rbi.org.in、destatis新闻页在本环境403/500/超时；ctext.org等古籍站点返回人机验证页或404，未绕过——本期语录改用PerseusDL的洛布英译电子文本定位。\n\n## Today's Thesis\n本期九条消息（八个事件）里，六条在做同一件事：把\"检查\"从从业者的自觉，挪进系统的默认值。GitHub把Copilot代码评审拆成Lite、Balanced、Max三档，用多个互相独立的评审代理加投票或代理式汇总，并把每档的精确率、召回率、成本与耗时一次公开；AWS给CloudFormation与CDK新增88条AWS自管的主动控制，其中\"资源是否仍在被使用\"这类数据保护检查在每个账户默认以警告模式开启——警告模式只报告、部署继续，改成阻断就在任何资源变更之前把部署拦下；AWS Quick的预览页把边界写成三句：\"显示它的来源\"\"未经你批准不发送\"\"用你公司已有的权限工作\"；NVIDIA把出口管制合规做成一张组织图：新设首席合规官、首席安全官直接向CEO汇报、新设全球情报与国家安全副总裁带队；Google的新设置只管一件事——你可以让搜索历史继续开着，但让\"未来的活动\"不再用于训练生成式AI模型。\n\n另一侧的数字交代了代价与限度。GitHub自己的线上口径：从Lite到Max，每条评审的发现数从1.24条升到2.01条（高严重度0.58升到0.75），严重级（critical）发现\"被处理率\"从59.9%升到76.3%，但单次评审的中位成本从0.19美元涨到7.90美元（约42倍），耗时从约4分钟到约12分钟（Max的90分位约20分钟）。统计局的11月PMI则是另一种\"检查后看到的实情\"：制造业49.4（+0.1）仍在收缩区间，生产50.5（+0.7）在扩张线以上，新订单49.4与上月持平，而主要原材料购进价格从10月的56.8跌到49.5（−7.3个百分点）、出厂价格从51.7跌到46.3（−5.4个百分点）——生产端热、需求端平、价格端塌。\n\n本期判断：看任何\"AI加检查层\"的发布，只需要问三件事——默认值是什么（开还是关、警告还是阻断）、作用范围到哪里（只影响未来活动，还是追溯历史；只覆盖新部署，还是存量也算）、有没有可核验的量化边界（覆盖率、成本、耗时、准确率、误报率）。状态标签一条都不能省：预览版不等于正式可用、\"超过200,000颗GPU\"不等于已经上线、\"正在评估外部候选人\"不等于人选已定、\"数月内全球推送\"不等于今天就能点到那个开关。\n\n## Executive Summary\nGitHub把Copilot代码评审的方法论与数字一起写进博客（datePublished 2026-11-30T17:30:00Z，上海12-01 01:30）。方法层的表述是：在固定价格下，多个更小、互相独立的评审代理用互补模型，往往胜过一个更强的单一评审代理——因为每个模型都有自己的盲点。文中给出概率式直觉：若单个评审代理发现某个缺陷的概率为p，n个独立评审中至少一个发现的概率是 1 − (1 − p)^n，举例p=0.6时，跑两次升到84%、跑三次升到94%，而成本翻倍、翻三倍；但同一模型重复到第三轮之后收益递减。汇总两种手段：投票（对发现去重、按票数阈值压制低置信项，快且便宜）与代理式聚合（由一个代理复核分歧、逐条确认，更准但更慢更贵）。三档配置写明为：Lite为4×GPT-5.6 Luna加投票；Balanced为3×GPT-6.1 Sol加GPT-6 Astra的代理式聚合；Max为4×GPT-6.1 Sol、2×Claude Opus 5.5、2×GPT-6 Astra加GPT-6.1 Sol聚合。线上指标（按Lite/Balanced/Max）：精确率69%/75%/73%，召回率57%/61%/67%，F1为62/67/69，每条评审发现1.24/1.14/2.01条（高严重度0.58/0.41/0.75），中位成本0.19/1.18/7.90美元（均值0.27/1.50/9.27美元），中位耗时约4/约4/约12分钟，Max的90分位约20分钟；严重级发现的被处理率59.9%/70.0%/76.3%，中度问题63.3%/67.7%/74.4%。离线侧用ReviewBench测得：在每处合并请求3美元的价格点上，混合两款模型比只跑其中较强那款的临界缺陷捕获率高4.9个百分点（61.3%→66.2%）。实验规模：设计与调试Lite/Balanced用到9月16日至10月7日间共140万个合并请求（含外部），Max的线上评估用到10月2日至7日间GitHub与微软内部3万次评审。文末写明\"这只是当前快照，会随新模型更新每档\"，并交代各档用同一套工具与同一份评审提示——档位决定\"查多严\"，仓库上下文决定\"知道该查什么\"。\n\n技术侧另三条。NVIDIA技术博客（12-01 01:00 上海）给出把Nemotron 3.5 Super VL后训练成专用计算机使用智能体的教程：NeMo Gym把智能体的运行框架（harness）、应用状态、工具与校验器（verifier）接在一起，让每次尝试可执行可判分；NeMo RL用群组相对策略优化（GRPO）组织采样批次（rollout）与模型更新。在support-workflow-v1数据集上训练后，20个留出任务的成功率从50%升到85%，7个此前失败的任务转为通过、没有任何任务回退；对比样例是原模型会填对客户与信息却把工单优先级存成普通而非紧急，训练后模型先设成紧急再保存并通过校验器。页面同时标注该摘要有AI生成成分，并附复现仓库。AWS两条同日发布：CloudFormation与CDK新增88条AWS自管主动控制（上海14:00），面向人写的模板与部署用的AI代理，检查常见部署失误如删数据、打断在跑的应用；\"资源是否仍在使用\"类控制在所有账户默认以警告模式开启，阻断模式在任何资源变更前停止部署——例如模板里删掉一张仍在接流量的DynamoDB表，预览部署的变更集（change set）会报出表名与问题；结果见CloudFormation控制台、DescribeEvents API与`cdk deploy`输出，每条控制可单独开关并设为警告或阻断，跨账户/区域/组织用StackSets统一下发。AWS Quick主动跟进能力（上海10:51）标题即写明预览版（Preview）：从\"回答问题＋信息流（Feed）收集更新\"扩展到主动盯变更，按紧急程度分流（新价格发布时可改写你答应团队的提案并在不能等待时推手机通知，不紧急的留在信息流），页面宣称\"无需用户设置、在公司已有权限内工作、显示来源、未经批准不发送\"，在AWS Quick可用的全部区域提供预览版，需管理员登记申请。\n\n治理与商业侧两条NVIDIA与一条Google。NVIDIA（上海22:00）宣布扩展国家安全与出口管制合规项目：为打击走私与转移，将对非美国新云厂商强制启用Fleet Intelligence（GPU身份与位置核查工具）——该工具可让客户为美国商务部工业与安全局（BIS）的审计核验产品身份与位置，2025年推出，页面称目前覆盖超过100,000颗在役数据中心GPU且数字仍在增长；将继续到客户现场做发运后核查；在全球范围实施美国商务部新的远程访问规则，并支持国会为这些规则立法。同时在公司治理上加三层：在董事会新设的国家安全与出口管制监督委员会之下，创设首席合规官（向CEO与董事会汇报，统管含出口管制与贸易合规在内的公司合规，页面写明\"正在评估外部候选人\"）、首席安全官改为直接向CEO汇报、新设全球情报/国家安全副总裁（GINS）领导一支新的国家安全团队，做产品、服务与客户的国家安全风险评估。NVIDIA另一条（上海12-01 01:00）：与Crusoe、Highrise AI、Nebius、SDS AI在以色列部署超过200,000颗NVIDIA GPU（Blackwell与Rubin系列，页面口径为\"more than 200,000\"），配套Grace与Vera CPU、Spectrum-X以太网与Quantum-X800 InfiniBand网络，分阶段上线至2030年，用于本地训练与推理，服务网络安全、医疗与生命科学、机器人与企业应用。Google（上海23:00）宣布为Search Services History推出新的模型训练控制：可以保留搜索历史记录开启，同时选择让\"在搜索服务（含Google搜索、Maps与Shopping）中的未来活动\"不再用于训练生成式AI模型；设置将\"在未来数月内\"全球陆续推送。工程细节上，claude-code v2.1.333（上海12-01 06:30）为`/code-review`增加REVIEW.md支持：本地评审遵循仓库默认分支根目录的REVIEW.md；另新增\"停止工作流中某一个正在运行的子代理而其余继续\"、429响应里的`spend_limit_reached`错误码、`CLAUDE_CODE_DISABLE_POWERSHELL_PARSER_OVERLAP=1`开关，以及被新进程恢复的子代理会提示\"早先未推送的文件改动可能已丢失\"。\n\n宏观侧补齐上一期留的口子。国家统计局服务业调查中心与中国物流与采购联合会11月30日09:30发布11月中国采购经理指数（经季节调整）：制造业PMI 49.4%（+0.1个百分点，仍低于临界点）、生产50.5%（+0.7）、新订单49.4%（持平）、原材料库存47.8%（−0.6）、从业人员48.3%（−0.1）、供应商配送时间50.1%（−0.1）；分企业规模，大型企业49.6%（−0.6）、中型49.8%（+1.4）、小型47.8%（+0.3）；价格分项回落最猛，主要原材料购进价格49.5%（10月56.8）、出厂价格46.3%（10月51.7）；生产经营活动预期52.6%（−0.8）。非制造业商务活动49.7%（持平），其中建筑业49.5%（+1.5）、服务业49.7%（−0.3），非制造业投入品价格49.1%（−2.4）、销售价格47.7%（−1.8）。综合PMI产出指数50.0%（+0.3），正好贴着临界点。\n\n## AI Daily\n### GitHub把代码评审拆成三档：用多个独立代理换更少盲点，代价按次计费\n\nGitHub在博客里把Copilot代码评审的内部做法与实测数字一起写了出来（datePublished 2026-11-30T17:30:00Z，上海12-01 01:30，作者Alejandro Carderera de Diego与Timothée Defoin）。核心判断只有一句：在固定价格下，几个更小、互相独立的评审代理用互补的模型，通常好过一个更强的单一代理——因为每个模型都有自己的盲点。\n\n方法层给了两条推导。其一，把\"至少一个代理发现缺陷\"的概率写成 1 − (1 − p)^n：单代理发现概率p=0.6时，跑两次升到84%、跑三次升到94%，成本翻倍与翻三倍；同一段也提醒，重复跑同一个模型到第三轮就开始递减，这正是\"要用互补模型\"的理由。其二，多代理的发现要合并成一份评审，两种手段各有取舍：投票把发现去重后按票数阈值压制低置信项（示例表里，阈值1时两条真问题一条误报，精确率67%、召回100%；阈值2去掉误报，精确率与召回都100%；阈值3开始丢掉真问题，召回掉到50%），一次LLM调用即可完成、快且便宜；代理式聚合让一个代理去复核分歧并逐条确认，更准但更慢更贵。三档配置被逐条写明：Lite是4×GPT-5.6 Luna加投票，Balanced是3×GPT-6.1 Sol加GPT-6 Astra的代理式聚合，Max是4×GPT-6.1 Sol、2×Claude Opus 5.5、2×GPT-6 Astra再加GPT-6.1 Sol聚合。\n\n数字部分比宣传值钱的地方在于把成本与副作用一起登出来。线上按三档统计：精确率69%/75%/73%、召回率57%/61%/67%、F1为62/67/69；每条评审平均发现1.24/1.14/2.01条，其中高严重度0.58/0.41/0.75条；单次评审中位成本0.19/1.18/7.90美元（均值0.27/1.50/9.27美元），中位耗时约4/约4/约12分钟，Max的90分位约20分钟；用户对严重级发现的处理率59.9%/70.0%/76.3%，中度问题63.3%/67.7%/74.4%。离线用ReviewBench比较混模型与单模型：每处合并请求花3美元时，混合两款模型的临界缺陷捕获率比单款高4.9个百分点，61.3%升到66.2%。实验规模也写明：设计与调试Lite/Balanced用到9月16日至10月7日的140万个合并请求（含外部仓库），Max的线上评估用10月2日至7日GitHub与微软内部的3万次评审。\n\n三处限定要随引用一起传下去。第一，页末写的是\"这只是各档当前状态的快照，随着新模型可用会更新每一档\"——今天的数字不是长期承诺；第二，\"被处理率\"的定义是评审合并前该问题是否被修掉或被显式判为误报，它衡量的是人对机器发现的反应，不等于机器发现本身正确；第三，各档用同一套工具与同一份评审提示，档位决定\"查多严\"，仓库上下文决定\"知道该查什么\"——换句话说，团队把自己反复踩的坑写进约定，比换一档更影响结果。\n\n### AWS同日的两条：88条主动控制拦部署，Quick主动跟进而非等提问\n\nCloudFormation与CDK一侧（feed pubDate 2026-11-30T06:00:00Z，上海14:00）新增88条AWS自管主动控制，官方说明的受众同时包含\"开发者与用CloudFormation/CDK部署的AI代理\"，检查目标是常见部署失误——删掉数据、打断正在运行的应用。机制值得逐层看清：这些控制建立在\"AWS对自己大规模基础设施跑的同类检查\"之上；判定\"资源是否仍在使用\"靠读取该资源的近期活动；默认值经过区分——\"是否仍在被使用\"这类数据保护控制在每个账户默认以警告模式开启，警告模式报告问题但部署继续，阻断模式在任何资源发生变更之前停止部署。示例场景也具体：如果模板删掉一张仍在接收流量的Amazon DynamoDB表，预览部署的变更集会报出这张表名与问题所在。查看路径有三处：CloudFormation控制台、DescribeEvents API，以及`cdk deploy`的输出；每条控制都可以单独开关并设为警告或阻断，要用同一套设置覆盖多账户、多区域或整个组织，则通过CloudFormation StackSets下发。\n\nAWS Quick一侧（上海10:51，标题即写明预览版）把产品从\"问答＋信息流\"推到主动跟进：它从已经知道的项目与优先级出发，在你错过的会议、你没参与的线程、邮件、文档、仪表盘与新闻里找\"与你有关的变更\"，并按紧急程度分流——新价格发布时它可以改写你答应团队的提案，如果等不及就推手机通知，不紧急的留在信息流里。页面写了三句边界声明：无需用户设置即可用、在公司已有的权限范围内工作、显示信息来源且未经批准不发送。可用范围是\"AWS Quick已可用的全部区域\"，访问方式是管理员登记申请或联系客户团队。\n\n两条放在一起看，是同一个思路的两种形态：前者把\"危险动作\"拦在执行之前，后者把\"该跟进的事\"送到人之前。差别在默认值与授权：CloudFormation的默认是警告（先看见，不阻断业务），把阻断的开关交给客户与组织；Quick的默认是\"未经批准不发送\"，把发送这一步留给人。限制也要说明：88条控制未给出各自的误报率与对部署时长的影响；Quick未披露主动改写的失败率，也未说明\"显示来源\"在通知场景下的完整呈现方式。\n\n### NVIDIA教程与Google设置：一个把\"做完没有\"变成训练信号，一个把训练退出做成开关\n\nNVIDIA技术博客（article:published_time 2026-11-30T17:00:00Z，上海12-01 01:00，作者Chris Alexiuk）给出一份可复现的后训练教程：用Nemotron 3.5 Super VL作为多模态主干，读任务说明与屏幕画面、在浏览器工单流程里产生动作；NeMo Gym把智能体的运行框架、应用状态、工具与校验器接起来，使每次尝试可执行、可判分；NeMo RL用群组相对策略优化（GRPO）组织采样批次与模型更新。结果口径：在support-workflow-v1数据集上训练后，20个留出任务的成功率从50%升到85%，7个此前失败的任务转为通过、没有任何任务回退。文中的对比样例很能说明\"能力\"与\"合规于流程\"的差距：原模型找对了客户、填对了细节，却在保存时把优先级留成普通（Normal）而不是紧急（Urgent）；后训练模型会先把优先级设成紧急再保存，因此通过校验器。两点限定：这是NVIDIA自家教程与自家数据集上的结果，页面同时标注该页摘要\"含AI生成成分\"；跨领域泛化未测。\n\nGoogle（datePublished 2026-11-30T15:00:00Z，上海23:00）发布的是一条设置层面的变化：在Search Services History页面，你可以保留历史记录功能开启，同时选择让\"在搜索服务（含Google搜索、Maps与Shopping）中的未来活动\"不再用于训练生成式AI模型；页面明确该设置\"将在未来数月内全球陆续推送\"。原文里最要紧的是\"future activity\"这个词——它是退出机制的作用边界：不追溯已发生的数据，也不等于删除既有记录。这与\"关掉历史记录\"是两条不同的路径，前者保留功能而只切断训练用途。\n\n一条工程细节收在同一个主题下：claude-code v2.1.333（GitHub API published_at 2026-11-30T22:30:49Z，上海12-01 06:30）为`/code-review`加上REVIEW.md支持——本地评审遵循仓库默认分支根目录下的REVIEW.md；同一版还加了\"只停掉工作流中某一个正在运行的子代理、其余继续\"、429响应中新增`spend_limit_reached`错误码、`CLAUDE_CODE_DISABLE_POWERSHELL_PARSER_OVERLAP=1`（阻止慢的PowerShell解析器与重试同时跑），以及被新进程恢复的子代理会收到提示：早先未推送的文件改动可能已经丢失。检查规则从对话里的口头约定，变成版本库里一个可diff的文件——这与Copilot\"仓库上下文决定该查什么\"是同一件事的两种实现。\n\n来源：GitHub Blog：More agents, fewer blind spots: Inside GitHub Copilot code review（datePublished 2026-11-30T17:30:00Z，上海12-01 01:30）；NVIDIA Technical Blog：Post-Train NVIDIA Nemotron 3.5 Super VL for Specialized Computer-Use Agents（2026-11-30T17:00:00Z，上海12-01 01:00）；AWS What's New：AWS CloudFormation and CDK expand AWS-managed proactive controls for data protection and business continuity（pubDate 2026-11-30T06:00:00Z，上海14:00）；AWS What's New：AWS Quick now catches what changes in your work and follows up the way you would (Preview)（pubDate 2026-11-30T02:51:00Z，上海10:51）；Google Blog：We're rolling out a new model training control for Search Services History.（datePublished 2026-11-30T15:00:00Z，上海23:00）；GitHub Release：anthropics/claude-code v2.1.333（published_at 2026-11-30T22:30:49Z，上海12-01 06:30）\n\n## Business Daily\n### NVIDIA把出口管制合规做成组织架构：强制Fleet Intelligence、三个新职位与一个还没定的人选\n\nNVIDIA（RSS pubDate 2026-11-30T14:00:00Z，上海22:00；页面日期November 30, 2026）宣布扩展国家安全与出口管制合规项目。文告把合规问题分成三层。技术层：为打击走私与转移，NVIDIA将对非美国新云厂商（Neocloud）强制启用Fleet Intelligence——这是一款可让客户为美国商务部工业与安全局（BIS）审计核验产品身份与位置的工具，2025年推出，页面称当前已覆盖超过100,000颗在役数据中心GPU且数字仍在增长；同时继续在客户现场做发运后核查，确认产品停放在被允许的地点。规则层：NVIDIA表示正在全球实施美国商务部新的远程访问规则，并支持国会推动为这些规则立法。组织层：在董事会新设的国家安全与出口管制监督委员会之下，创设首席合规官（向CEO与董事会汇报，统管包括出口管制与贸易合规在内的公司合规），首席安全官改为直接向CEO汇报，并任命一位全球情报/国家安全副总裁（GINS）领导新的国家安全团队，负责产品、服务与客户的国家安全风险评估。\n\n引用这类消息要盯住两个状态差异。第一，首席合规官一句后面紧跟\"NVIDIA is evaluating external candidates for the role\"——职位新设不等于人已到位；GINS一句则写\"has a new vice president\"，是已到任的表述。第二，\"超过100,000颗GPU覆盖\"与\"分阶段到2030年上线\"都是公司口径，前者是产品遥测与审计能力的自述，后者是规划口径。可核验的部分在于Fleet Intelligence的设计目标是把身份与位置交给BIS审计——这是一种把合规能力产品化的做法：合规不再只是流程文件，而是可被第三方调取的数据接口。对同业与监管而言，这类自述可核验工具的出现，意味着出口管制讨论的重心正在从\"能不能查\"移到\"由谁来查、以什么频率查\"。\n\n### NVIDIA与四家伙伴在以色列建AI工厂：超过200,000颗GPU、分阶段到2030年\n\nNVIDIA同日发布另一条文告（RSS pubDate 2026-11-30T17:00:00Z，上海12-01 01:00）：与Crusoe、Highrise AI、Nebius、SDS AI一起在以色列部署AI工厂，标题与提要给出的规模口径是\"more than 200,000 NVIDIA GPUs\"，涉及Blackwell与Rubin两代GPU，配套NVIDIA Grace与Vera CPU、Spectrum-X以太网与Quantum-X800 InfiniBand网络，以及NVIDIA软件栈，分阶段上线至2030年。用途表述为支持大规模训练与推理，并扩大以色列本地（startup、企业与研究者）的AI算力供给，重点方向包括网络安全、医疗与生命科学、机器人与企业应用。文告同时把这件事讲成\"本地产生智能\"（create intelligence locally）的基础设施叙事。\n\n需要保留的限定词有三个。\"超过200,000\"是上限口径的合计，不是已交付数量；\"分阶段到2030年\"意味着这是一条跨年度的部署计划，中途受电力、审批与供应链影响的概率不能忽略；参与方是四家公司各自建设、NVIDIA提供系统，与\"NVIDIA自建数据中心\"是两种不同的资产与风险结构。把这条与前一条放在一起读更有意思：同一天的两份文告，一份讲\"GPU怎么管住\"，一份讲\"GPU往哪里铺\"——出口管制合规能力的强化与新一轮产能落地是同时发生的。\n\n来源：NVIDIA Newsroom：NVIDIA Announces Expanded National Security and Export Controls Compliance Programs（RSS pubDate 2026-11-30T14:00:00Z，上海22:00）；NVIDIA Newsroom：NVIDIA and Partners Power Israel's AI Infrastructure Buildout（RSS pubDate 2026-11-30T17:00:00Z，上海12-01 01:00）\n\n## Macro Observation\n### 中国11月PMI：生产在扩张线上，需求原地不动，价格分项塌了七个百分点\n\n国家统计局服务业调查中心与中国物流与采购联合会11月30日09:30发布《2026年11月中国采购经理指数运行情况》（经季节调整）。制造业PMI 49.4%，比上月上升0.1个百分点，仍在50%临界点之下；构成它的五个分类指数方向分裂——生产50.5%（+0.7，高于临界点）、供应商配送时间50.1%（−0.1，高于临界点，且该指数为逆指标），新订单49.4%（与上月持平）、原材料库存47.8%（−0.6）、从业人员48.3%（−0.1）均低于临界点。价格两项回落幅度最大：主要原材料购进价格49.5%（10月为56.8%，月比月回落7.3个百分点），出厂价格46.3%（10月51.7%，回落5.4个百分点），双双跌到临界点以下。其他分项里，新出口订单48.9%（+0.2）、进口46.8%（−0.2）、采购量48.5%（−0.4）、产成品库存48.9%（+1.4）、在手订单45.5%（+1.4）、生产经营活动预期52.6%（−0.8）。\n\n分企业规模看，11月出现反向组合：大型企业PMI 49.6%（−0.6），中型49.8%（+1.4）、小型47.8%（+0.3）——制造业景气略有回升主要由中小型企业贡献，大型企业读数回落。非制造业商务活动指数49.7%（与上月持平），其中建筑业49.5%（+1.5）、服务业49.7%（−0.3）；非制造业的新订单45.7%（+1.3）、投入品价格49.1%（−2.4）、销售价格47.7%（−1.8）、从业人员45.8%（−0.2）、业务活动预期54.8%（+0.1）。综合PMI产出指数50.0%（+0.3），页面解释为\"我国企业生产经营活动景气水平总体有所回升\"，但读数恰好压在临界点上。\n\n这份数据最值得记录的是它的形状，而不是方向。第一，价格分项的回落是本期幅度最大的一件事：购进价格从56.8跌到49.5、出厂价格从51.7跌到46.3——上个月还在临界点之上的两个价格指数，一个月后双双跌破50，说明上游涨价压力在一个月内基本退掉；但出厂价格降幅（−5.4）小于购进价格（−7.3），价差收窄意味着中下游企业利润端的改善仍要看需求能否接住。第二，\"生产扩张、需求持平\"的组合与上月结构一致：生产50.5在扩张线上，新订单49.4原地不动，产成品库存48.9（+1.4）与在手订单45.5（+1.4）双双上行——库存与在手订单同向上升，是两个方向相反的信号同时出现，读者不宜只挑一条支持自己的判断。第三，预期分项52.6（−0.8）仍在扩张区间但回落，与综合产出指数50.0（+0.3）构成\"总体略好、信心略降\"。这条消息也补齐了上一刊期的口子：11-30刊因09:30晚于当日09:00截点而未采用该数据，本期按原文逐值核对后收录。\n\n来源：国家统计局：2026年11月中国采购经理指数运行情况（页面披露时间2026-11-30 09:30）\n\n## Signal Dashboard\n- **Copilot代码评审分三档：**Lite（4×GPT-5.6 Luna＋投票）、Balanced（3×GPT-6.1 Sol＋GPT-6 Astra聚合）、Max（4×Sol＋2×Claude Opus 5.5＋2×Astra＋Sol聚合）；线上精确率69/75/73%、召回57/61/67%、中位成本0.19/1.18/7.90美元、严重级发现的被处理率59.9/70.0/76.3%；140万个合并请求与3万次内部评审用于实验，文末称\"当前快照\"。\n- **CloudFormation与CDK新增88条主动控制：**面向人写的模板与部署用AI代理；\"资源是否仍在使用\"类在每个账户默认以警告模式，阻断模式在资源变更前拦下；删除仍在接流量的DynamoDB表会在变更集里报出表名；结果见控制台、DescribeEvents API与`cdk deploy`；每条可单独开关，StackSets统一下发。\n- **AWS Quick主动跟进的预览版：**从问答＋信息流扩展到主动盯变更并按紧急程度分流；页面称无需用户设置、在公司已有权限内工作、显示来源、未经批准不发送；在AWS Quick可用的全部区域预览，管理员登记申请。\n- **NVIDIA Nemotron 3.5 Super VL后训练教程：**NeMo Gym接运行框架、应用状态、工具与校验器，NeMo RL用GRPO；support-workflow-v1上20个留出任务成功率50%→85%，7个此前失败任务转通过、0回退；页面标注摘要含AI生成成分。\n- **Google搜索历史训练退出开关：**可保留Search Services History开启，同时让搜索服务中的\"未来活动\"不再用于训练生成式AI模型；设置\"在未来数月内\"全球推送；不追溯已有数据、也不等于删除。\n- **NVIDIA出口管制合规架构：**对非美新云厂商强制启用Fleet Intelligence（2025年推出，自述覆盖超过100,000颗在役数据中心GPU）；继续发运后现场核查；全球实施商务部新远程访问规则并支持立法；新设首席合规官（\"正在评估外部候选人\"＝人选未定）、首席安全官直接向CEO汇报、全球情报与国家安全副总裁领导新国家安全团队。\n- **中国11月PMI：**制造业49.4（+0.1）、生产50.5（+0.7）、新订单49.4（持平）、购进价格49.5（10月56.8）、出厂价格46.3（10月51.7）、综合产出50.0（+0.3）、非制造业49.7（持平，建筑49.5+1.5/服务49.7−0.3）、预期52.6（−0.8）；大型49.6（−0.6）、中型49.8（+1.4）、小型47.8（+0.3）。\n- **NVIDIA以色列AI工厂：**Crusoe、Highrise AI、Nebius、SDS AI部署超过200,000颗Blackwell与Rubin GPU，配Grace/Vera CPU、Spectrum-X以太网与Quantum-X800 InfiniBand，分阶段上线至2030年。\n\n## Deep Insight\n### 检查层的三笔账：独立性、默认值与作用范围\n\n把\"检查\"内置进流程，听起来是一件只有好处的事。本期五条产品与政策消息，恰好把它的三笔成本各摊开了一部分。\n\n第一笔是统计学的账。GitHub给出的推导是：单个代理发现某缺陷的概率为p时，n个独立代理中至少一个发现的概率是 1 − (1 − p)^n；p=0.6时跑两次到84%、跑三次到94%。这个式子的力量全在\"独立\"两个字上，而正文也承认了另一面：重复跑同一个模型，到第三轮之后收益递减——同一个模型的盲点是相关的，多跑几次只是把同一个错误重复摊开。所以真正买到的不是\"更多代理\"，而是\"相关性更低的代理组合\"：Max档的配置里同时出现Sol、Opus与Astra三种模型，再让第四个模型做聚合。线上数字把这个取舍量化了：从Lite到Max，召回从57%升到67%、每条评审的发现从1.24条升到2.01条，中位成本从0.19美元到7.90美元——多出来的10个百分点召回，价格约是42倍。任何声称\"多代理就更可靠\"的方案，都需要回答同一道题：你的代理之间到底有多独立，以及为此付出的单价。\n\n第二笔是默认值的账。AWS CloudFormation/CDK那88条主动控制里，最值得注意的不是数量，而是它没有把默认设成\"拦住\"。\"资源是否仍在使用\"这类数据保护控制在每个账户默认以警告模式——报告问题但让部署继续；要真正阻断，需要客户把它改成阻断，或者用StackSets在组织范围内统一下发。这是一个非常成熟的取舍：一刀切的强阻断会把误报的代价转嫁给全部客户，全默认放行又让最危险的删除动作无人看守。AWS选择的路线是把选择权按控制项粒度交给客户，同时把\"默认先看得见\"作为公共底座。与之呼应的是AWS Quick的\"未经批准不发送\"——同一种设计原则的另一面：主动行为可以前移，但不可逆的动作要留在人手里。这里也埋着一个风险：警告模式下的报告，如果没有人读，就会变成一种\"已经尽到注意义务\"的错觉。检查层带来的安全感，和它带来的实际拦截率，是两件事。\n\n第三笔是作用范围的账。Google那条设置里最关键的两个词是\"未来活动\"与\"数月内全球推送\"：退出开关切断的是今后产生的数据流向训练的路径，不追溯已经发生的部分，也不等于删除既有记录；而功能要几个月才铺到全球。这三层限定如果只被写成\"谷歌现在可以不用于训练了\"，读者就会把一项范围有限的控制理解成一项已完成的治理。同样，NVIDIA文告里的\"正在评估外部候选人\"（首席合规官）与\"已覆盖超过100,000颗GPU\"（Fleet Intelligence）之间，也隔着\"制度是否已经在运转\"的距离——组织架构先搭起来、人选后到，是这类合规建设的常态写法；把它读成\"治理已到位\"就超出了文告能给的支持。\n\n宏观侧的数字给这三笔账补了一句现实约束。11月PMI里，生产50.5在扩张线之上，新订单49.4原地不动，购进价格一个月从56.8跌到49.5、出厂价格从51.7跌到46.3。涨价压力基本退去，但需求没接住生产的扩张；库存与在手订单双双+1.4，说明东西造出来了、订单却没跟上。在这样一组数字旁边，\"检查层\"的价值被重新定义：产能越可见，闲置越容易被看出来；流程越可审计，成本越难藏。企业把评审、拦截、来源披露做进默认设置的同时，也在接受一个结果——被检查的不只是错误，还有那些本来靠信息不对称才显得合理的开支。\n\n本期所有消息连起来是一条可操作的判据：先问默认值（开还是关、警告还是阻断），再问范围（未来还是历史、新增还是存量、哪些区域），最后问有没有可核验的数字（覆盖率、成本、耗时、误报率）。三者都答得出的，\"内置检查\"才是真的；只答得出第一句的，多半是产品页上的一句承诺。\n\n## Tomorrow Watch\n1. **Copilot各档的可用范围与计费口径。**博客只给了性能快照与\"会随新模型更新每档\"的说法，未写各档在哪些订阅层级、按什么计费规则开放：关注GitHub文档侧的正式说明，以及各档在真实仓库上的误报反馈。\n2. **AWS Quick从预览版到正式可用。**当前为\"全部AWS Quick可用区域的预览＋管理员登记申请\"：关注是否出现默认发送策略、来源展示的具体形态，以及是否有区域/租户限制。\n3. **CloudFormation主动控制的阻断模式采用率。**默认警告模式意味着实际拦截取决于客户是否改设置：关注后续是否公布启用阻断模式的组织比例、以及新增控制条目对部署时延的影响。\n4. **NVIDIA首席合规官人选与Fleet Intelligence覆盖数。**职位已创设但\"正在评估外部候选人\"，GPU覆盖为\"超过100,000颗、仍在增长\"的公司自述：关注任命公告与后续披露的口径更新，以及国会为远程访问规则立法的进展。\n5. **Google训练退出开关的实际到达时间。**原文为\"未来数月内全球推送\"：关注自己所在区域是否已出现该设置项，以及它与\"Web与应用活动\"其他控制的关系说明。\n6. **下一期PMI与11月经济数据的发布安排。**本月读数已入档，工业增加值、社零与固定资产投资等月度数据的发布时间以统计局官方公告为准，本期未核其日程，留待后续刊期核对。\n\n## One Chart\n图取自国家统计局11月30日09:30发布的《2026年11月中国采购经理指数运行情况》（经季节调整），画的是十项月比月变动（单位：个百分点），不是指数水平本身：制造业PMI +0.1、生产 +0.7、新订单 0.0、建筑业商务活动 +1.5、综合PMI产出指数 +0.3、非制造业商务活动 0.0、服务业商务活动 −0.3、非制造业投入品价格 −2.4、出厂价格 −5.4、主要原材料购进价格 −7.3。形状比方向更有信息量：一根向右上的是生产与建筑业，贴着零线的是新订单与非制造业商务活动（持平），向右下最长的是两个价格分项。也就是说，11月的\"景气略有回升\"来自生产端的加速，而价格分项的回落是全部条中最长的一根——上游涨价压力在一个月内基本退掉。购进与出厂两条由表2的披露水平相减得到（56.8→49.5、51.7→46.3），其余为正文直述的\"比上月上升/下降X个百分点\"，因此状态一律标为\"来源披露\"。\n\n这张图不能读成什么：所有条形都在讲变化，没有一条讲水平——49.4%的制造业PMI仍在50%临界点之下，+0.1不代表回到扩张区间；指数本身是扩散指数，50%为临界点而非均值；生产、订单、价格的分类指数经季节调整，与同比、环比的工业增加值口径不可混用；图中不含企业规模（大型−0.6、中型+1.4、小型+0.3）与预期分项（52.6、−0.8）；价格分项的回落幅度大，部分来自上年同期的高基数与大宗价格波动，单月数据不足以判定趋势；建筑业+1.5也需与后续月份连看才能区分季节性。\n\n中国2026年11月PMI分项的月比月变动（个百分点，经季节调整）\n\n来源：国家统计局：2026年11月中国采购经理指数运行情况（页面披露时间2026-11-30 09:30）\n\n## Quote of the Day\n> \"Now, if on the stage, I mean on the platform, where there is the greatest opportunity for deception and disguise, truth yet prevails, provided it is made plain and brought into the light of day, what ought to be the case with friendship which is wholly weighed in the scales of truth?\"\n>\n> **中文译文：**“倘若在舞台上——我是说在讲台上——那里最容得下欺骗与伪装，真相只要能明白说出、摊到日光之下，尚且能够得胜；那么一件从头到尾都用真实的天平来称量的友谊，又该当如何？”\n>\n> **白话释义：**连最讲究表演的场合，真话只要讲清楚、摆在明处都还站得住；何况友谊这种本该只用诚实来衡量的关系。\n>\n> **人物与出处：**西塞罗（Marcus Tullius Cicero，公元前106年—前43年），古罗马政治家、演说家与哲学家；本句出自其《论友谊》（Laelius de Amicitia，公元前44年）第97节。本期引用的英文为W. A. Falconer英译（洛布古典丛书，Harvard University Press，1923年），逐字取自Perseus CTS电子文本，可在Perseus馆藏的Falconer英译XML定位核对；上方中文为本期自译，不引自已刊中译本。西塞罗谈的是友谊与公共演说中的坦诚，与AI、代码评审或当日任何事件无关——下面的编辑解读是本期自己的推论，不是作者原意。\n>\n> **编辑解读：**这句修辞的结构是\"退一步的比较\"：先在最容易作假的地方（讲台）证明真相仍有胜算，再推出更该如此之处（友谊）。本期消息里到处是同一套动作：CloudFormation把\"这张表还在接流量\"这件事写进变更集、AWS Quick显示它的来源、NVIDIA的Fleet Intelligence把GPU身份与位置交给BIS审计、Copilot把三档的误报率与成本印在同一页——都是\"摊到日光之下\"的做法。区别在于是否留下可核验的数字：本期唯一把成本、耗时与召回同时登出来的就是GitHub那条，其余多为自述口径。西塞罗的前提是\"真相被明白说出\"，而不是\"真相被声明存在\"——把它当作编辑标准来用，就是一句问话：这条消息里，哪一部分是可以被别人查的？\n\n## Action Items\n1. **把\"多代理\"换算成单价与相关性。**引用Copilot三档数字时同时记下：Lite/Balanced/Max召回57/61/67%、中位成本0.19/1.18/7.90美元、Max耗时中位约12分钟；若自家要做类似方案，先测两个代理的错误相关性（同一缺陷是否被同一原因漏掉），再决定用投票还是代理式聚合——同模型重复到第三轮就递减，这是互补模型的定价依据。\n2. **按控制项粒度检查部署护栏。**在CloudFormation与CDK里把88条主动控制逐条设为警告或阻断：先在关键栈先开警告模式收集两周误报，再对删除类动作（DynamoDB表、S3桶、数据库实例）改阻断；用StackSets在多账户统一下发，并把DescribeEvents或`cdk deploy`输出的检查结果接进值班告警——没人读的警告报告不产生防护。\n3. **把评审约定写成仓库里的文件。**Copilot说\"仓库上下文决定该查什么\"、claude-code v2.1.333让`/code-review`遵循默认分支根目录的REVIEW.md：在默认分支建一份REVIEW.md，列本团队反复踩的坑、允许的例外与严重度定义，并把\"某个子代理可单独停止\"\"被新进程恢复的子代理可能丢改动\"这两条纳入值班手册。\n4. **给主动式AI工具设三句话边界。**借鉴AWS Quick的写法检查自家智能体：显示来源、未经批准不发送、只在已有权限内工作；对任何会改数据或对外发送的动作，保留可回滚的变更集或草稿态，并记录哪些人有权把警告改成阻断。\n5. **读PMI时把水平与变化分开记账。**本期图形是月比月变动：价格分项从临界点之上跌到之下（购进56.8→49.5、出厂51.7→46.3）属于方向变化，而制造业PMI 49.4仍在收缩区间——两者不能合成\"景气回升\"一句；把水平、变动、预期三项分栏记账，并与12月数据连看再判定价格回落是否成为趋势。\n\nCopilot代码评审 多代理评审 代理式聚合 ReviewBench GPT-6.1 Sol GPT-6 Astra Claude Opus 5.5 成本与召回的取舍 Nemotron 3.5 Super VL NeMo Gym NeMo RL GRPO 计算机使用智能体 CloudFormation主动控制 AWS CDK 变更集 警告与阻断模式 DynamoDB删除拦截 StackSets AWS Quick 主动跟进 未经批准不发送 Search Services History 模型训练退出开关 未来活动 REVIEW.md claude-code v2.1.333 出口管制合规 Fleet Intelligence BIS审计 首席合规官 新云厂商 远程访问规则 以色列AI工厂 Blackwell与Rubin 中国制造业PMI 购进价格与出厂价格 综合PMI产出指数 经季节调整 西塞罗《论友谊》\n“倘若在舞台上——我是说在讲台上——那里最容得下欺骗与伪装，真相只要能明白说出、摊到日光之下，尚且能够得胜；那么一件从头到尾都用真实的天平来称量的友谊，又该当如何？”\nNow, if on the stage, I mean on the platform, where there is the greatest opportunity for deception and disguise, truth yet prevails, provided it is made plain and brought into the light of day, what ought to be the case with friendship which is wholly weighed in the scales of truth?\n西塞罗（Marcus Tullius Cicero，公元前106年—前43年），古罗马政治家、演说家与哲学家；本句出自其《论友谊》（Laelius de Amicitia，公元前44年）第97节\n制造业PMI月比月变动 0.1 个百分点（2026年11月比10月，经季节调整） 比上月上升0.1，水平49.4仍低于50%临界点 制造业生产指数月比月变动 0.7 个百分点（2026年11月比10月，经季节调整） 比上月上升0.7，水平50.5高于临界点 制造业新订单指数月比月变动 0.0 个百分点（2026年11月比10月，经季节调整） 与上月持平，水平49.4低于临界点 非制造业商务活动指数月比月变动 0.0 个百分点（2026年11月比10月，经季节调整） 与上月持平，水平49.7低于临界点 建筑业商务活动指数月比月变动 1.5 个百分点（2026年11月比10月，经季节调整） 比上月上升1.5，水平49.5仍低于临界点 综合PMI产出指数月比月变动 0.3 个百分点（2026年11月比10月，经季节调整） 比上月上升0.3，水平50.0恰在临界点 服务业商务活动指数月比月变动 -0.3 个百分点（2026年11月比10月，经季节调整） 比上月下降0.3，水平49.7 非制造业投入品价格指数月比月变动 -2.4 个百分点（2026年11月比10月，经季节调整） 比上月下降2.4，水平49.1 制造业出厂价格指数月比月变动 -5.4 个百分点（2026年11月比10月，经季节调整） 由10月51.7降至46.3，为披露水平之差 制造业主要原材料购进价格指数月比月变动 -7.3 个百分点（2026年11月比10月，经季节调整） 由10月56.8降至49.5，为披露水平之差 中国制造业PMI 49.4 指数（%，经季节调整，2026年11月） 比上月+0.1个百分点，仍低于50%临界点；景气水平略有回升 生产指数 50.5 指数（%，经季节调整，2026年11月） 比上月+0.7，高于临界点 新订单指数 49.4 指数（%，经季节调整，2026年11月） 与上月持平，低于临界点 原材料库存指数 47.8 指数（%，经季节调整，2026年11月） 比上月−0.6，低于临界点 制造业从业人员指数 48.3 指数（%，经季节调整，2026年11月） 比上月−0.1，用工景气度略有下降 供应商配送时间指数 50.1 指数（%，经季节调整，2026年11月） 比上月−0.1，逆指标且仍高于临界点 主要原材料购进价格指数 49.5 指数（%，经季节调整，2026年11月） 10月为56.8，月比月回落7.3个百分点 出厂价格指数 46.3 指数（%，经季节调整，2026年11月） 10月为51.7，月比月回落5.4个百分点 生产经营活动预期指数 52.6 指数（%，经季节调整，2026年11月） 比上月−0.8，仍处扩张区间 新出口订单指数 48.9 指数（%，经季节调整，2026年11月） 比上月+0.2；进口46.8（−0.2）、采购量48.5（−0.4） 产成品库存指数 48.9 指数（%，经季节调整，2026年11月） 比上月+1.4；在手订单45.5（+1.4） 大型企业PMI 49.6 指数（%，经季节调整，2026年11月） 比上月−0.6 中型企业PMI 49.8 指数（%，经季节调整，2026年11月） 比上月+1.4 小型企业PMI 47.8 指数（%，经季节调整，2026年11月） 比上月+0.3 非制造业商务活动指数 49.7 指数（%，经季节调整，2026年11月） 与上月持平；建筑业49.5（+1.5）、服务业49.7（−0.3） 非制造业销售价格指数 47.7 指数（%，经季节调整，2026年11月） 比上月−1.8；投入品价格49.1（−2.4） 综合PMI产出指数 50.0 指数（%，经季节调整，2026年11月） 比上月+0.3，企业生产经营活动景气水平总体有所回升 Copilot代码评审Lite线上精确率 69 %（GitHub线上口径，按评审档位） Balanced为75%、Max为73%；对应召回57%、61%、67% Copilot代码评审Max线上召回率 67 %（GitHub线上口径，按评审档位） Lite 57%、Balanced 61%；三档F1为62、67、69 Copilot代码评审Max中位成本 7.9 美元/次评审（GitHub线上中位数） Lite为0.19、Balanced为1.18；Max均值9.27美元，约为Lite的42倍 Copilot代码评审Max中位耗时 12 分钟（GitHub线上中位数） Lite与Balanced约4分钟；Max的90分位约20分钟 Copilot代码评审Max每条评审平均发现数 2.01 条/次评审（GitHub线上均值） 其中高严重度0.75条；Lite为1.24条、Balanced为1.14条 Copilot代码评审Max的严重级发现被处理率 76.3 %（GitHub线上口径，严重级发现） Lite 59.9%、Balanced 70.0%；中度问题为63.3%、67.7%、74.4% ReviewBench混模型临界缺陷捕获率（每处合并请求3美元处） 66.2 %（GitHub离线基准，$3/PR价格点） 单模型上限为61.3%，混模型高4.9个百分点 Copilot分层实验涉及的PR数量 1400000 个PR（含外部仓库，9月16日至10月7日） 用于设计与调试Lite与Balanced；Max用3万次GitHub与微软内部评审 Nemotron 3.5 Super VL后训练后留出任务成功率 85 %（support-workflow-v1的20个留出任务，NVIDIA教程口径） 基线50%；7个此前失败任务转为通过、0个回退 CloudFormation与CDK新增AWS自管主动控制数 88 条（AWS自管主动控制，新增） 面向人工模板与AI代理部署；资源是否仍在使用类默认以警告模式，可逐条设阻断 NVIDIA在以色列部署的GPU数量 200000 颗（文告口径为\"超过\"，分阶段至2030年） Crusoe、Highrise AI、Nebius与SDS AI建设，非已交付数量 Fleet Intelligence覆盖的数据中心GPU数量 100000 颗（文告口径为\"超过\"，在役） 2025年推出，NVIDIA自述数量仍在增长 以色列AI工厂上线年份 2030 年（分阶段上线的截止年份） 文告称coming online in phases through 2030"
+}
