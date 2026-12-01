@@ -1,0 +1,492 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T07:40:46+08:00",
+  "model": "Qoder",
+  "mode": "model",
+  "thesis": "12月1日，前沿能力被定成开放权重加每任务1.41美元的商品，同时智能体的身份、预算与拦截被做成平台默认值：能力溢价收窄，可核验的归因与问责成为稀缺项。",
+  "summary": "亚马逊发布开放权重模型Amazon Ergo：总参数1.1万亿、每token激活550亿，上下文100万token；Bedrock每100万token输入1美元、缓存输入0.03美元、输出3美元，AI SWE每任务14.3分钟/1.41美元；DeepSWE pass@1为74.2（第2，首位Kimi K3.1 Pro 77.9），但Terminal-Bench Science 0.1仅21.3、排名第4，且官方在GDPval-AA 86.2、Ultra Long Horizon 20.5、Code Quality 32.1、Briefcase-AA Elo 1615上标注的是“开放权重组内最佳”而非全表第一；权重免费可商用，AWS同日条目写明不在中国提供。transformers v5.25.0在半小时后接入Ergo并把Kernels设为默认依赖。治理侧同日连发：IAM智能体与工作负载身份（预览）、Agent Registry车队视图（含影子智能体与一键隔离）、Bedrock Gateway按日周月美元上限与智能路由（称可比质量下成本低40%—50%）、AgentCore成本可见性并把评测器降价10倍/3倍、Continuum在安装前拦截恶意开源包与MCP服务器。硬件侧EC2 P7-VeraRubin较P6e-GB300为2.3倍算力、2.4倍带宽、EFAv5最高115.2Tbps；OpenAI把Daybreak Red/Blue放上Bedrock（ExploitGym 48.5%对32.1%）并提供最高2,500万美元AWS抵扣金；NVIDIA公布Nemotron 4家族与Model Risk Bench（分类体系由Artificial Analysis独立施加）并与Cerebras做分工推理。制度侧：美联储开放FedNow中介转账的跨境段，SEC对摩根士丹利三家实体的Regulation SBSR程序违规给出谴责但不罚款，欧元区11月通胀速报3.7%（能源21.0→18.1，核心2.4）；蔚来Q3营收同比+55.8%而Q4交付指引同比−19.1%至−16.7%，比亚迪单月销量同比为正但年内累计−1.44%，财政部12月2日10:35招标600亿元91天贴现国债。",
+  "relative_html": "2026/12/2026-12-02/Daily%20Intelligence.html",
+  "topics": [
+    "Amazon Ergo",
+    "开放权重",
+    "混合专家模型",
+    "DeepSWE",
+    "FMR-Bench",
+    "每任务成本",
+    "智能体身份",
+    "SPIFFE",
+    "Agent Registry",
+    "影子智能体",
+    "Bedrock Gateway",
+    "智能路由",
+    "AgentCore 成本可见性",
+    "软件供应链安全",
+    "恶意包拦截",
+    "MCP 服务器",
+    "EC2 P7-VeraRubin",
+    "NVIDIA Vera Rubin",
+    "Daybreak",
+    "ExploitGym",
+    "Nemotron 4",
+    "Model Risk Bench",
+    "分工推理",
+    "GitHub 容量上限",
+    "欧元区通胀速报",
+    "FedNow 中介转账",
+    "Regulation SBSR",
+    "摩根士丹利",
+    "蔚来第三季度业绩",
+    "比亚迪产销快报",
+    "记账式贴现国债"
+  ],
+  "quote": {
+    "english": "Trust not this horse, O Troy, whate'er it bode! I fear the Greeks, though gift on gift they bear.",
+    "speaker": "维吉尔（Publius Vergilius Maro，公元前70年—前19年），古罗马诗人；本句出自史诗《埃涅阿斯纪》第二卷，是特洛伊祭司拉奥孔警告城人不要把木马拖入城中的台词。本期引用的英文为Theodore C. Williams译本（Boston: Houghton Mifflin，1910年），逐字取自Perseus CTS电子文本第二卷的分块",
+    "chinese": "“特洛伊啊，莫信这匹马，无论它预示着什么！／我怕希腊人，哪怕他们带着礼物。”",
+    "source_url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/HEAD/data/phi0690/phi003/phi0690.phi003.perseus-eng2.xml"
+  },
+  "markets": [
+    {
+      "name": "DeepSWE pass@1｜Kimi K3.1 Pro",
+      "value": 77.9,
+      "unit": "pass@1得分（DeepSWE，越高越好）",
+      "status": "亚马逊官方页面披露值，本期未复测；分数为公开第三方基准，名次为页面标注",
+      "source_url": "https://www.aboutamazon.com/news/aws/amazon-ergo"
+    },
+    {
+      "name": "DeepSWE pass@1｜Amazon Ergo",
+      "value": 74.2,
+      "unit": "pass@1得分（DeepSWE，越高越好）",
+      "status": "亚马逊官方页面披露值，本期未复测；分数为公开第三方基准，名次为页面标注",
+      "source_url": "https://www.aboutamazon.com/news/aws/amazon-ergo"
+    },
+    {
+      "name": "DeepSWE pass@1｜Claude Opus 5.5",
+      "value": 71.3,
+      "unit": "pass@1得分（DeepSWE，越高越好）",
+      "status": "亚马逊官方页面披露值，本期未复测；分数为公开第三方基准，名次为页面标注",
+      "source_url": "https://www.aboutamazon.com/news/aws/amazon-ergo"
+    },
+    {
+      "name": "DeepSWE pass@1｜GPT-6 Astra",
+      "value": 71.2,
+      "unit": "pass@1得分（DeepSWE，越高越好）",
+      "status": "亚马逊官方页面披露值，本期未复测；分数为公开第三方基准，名次为页面标注",
+      "source_url": "https://www.aboutamazon.com/news/aws/amazon-ergo"
+    },
+    {
+      "name": "DeepSWE pass@1｜GLM 5.3",
+      "value": 69.5,
+      "unit": "pass@1得分（DeepSWE，越高越好）",
+      "status": "亚马逊官方页面披露值，本期未复测；分数为公开第三方基准，名次为页面标注",
+      "source_url": "https://www.aboutamazon.com/news/aws/amazon-ergo"
+    },
+    {
+      "name": "DeepSWE pass@1｜GPT-5.5",
+      "value": 69.2,
+      "unit": "pass@1得分（DeepSWE，越高越好）",
+      "status": "亚马逊官方页面披露值，本期未复测；分数为公开第三方基准，名次为页面标注",
+      "source_url": "https://www.aboutamazon.com/news/aws/amazon-ergo"
+    },
+    {
+      "name": "DeepSWE pass@1｜Inkling 2 Small",
+      "value": 67.3,
+      "unit": "pass@1得分（DeepSWE，越高越好）",
+      "status": "亚马逊官方页面披露值，本期未复测；分数为公开第三方基准，名次为页面标注",
+      "source_url": "https://www.aboutamazon.com/news/aws/amazon-ergo"
+    },
+    {
+      "name": "DeepSWE pass@1｜Claude Opus 4.8",
+      "value": 60.1,
+      "unit": "pass@1得分（DeepSWE，越高越好）",
+      "status": "亚马逊官方页面披露值，本期未复测；分数为公开第三方基准，名次为页面标注",
+      "source_url": "https://www.aboutamazon.com/news/aws/amazon-ergo"
+    },
+    {
+      "name": "DeepSWE pass@1｜Mistral Large 4",
+      "value": 59.1,
+      "unit": "pass@1得分（DeepSWE，越高越好）",
+      "status": "亚马逊官方页面披露值，本期未复测；分数为公开第三方基准，名次为页面标注",
+      "source_url": "https://www.aboutamazon.com/news/aws/amazon-ergo"
+    },
+    {
+      "name": "DeepSWE pass@1｜Muse Spark Open",
+      "value": 56.6,
+      "unit": "pass@1得分（DeepSWE，越高越好）",
+      "status": "亚马逊官方页面披露值，本期未复测；分数为公开第三方基准，名次为页面标注",
+      "source_url": "https://www.aboutamazon.com/news/aws/amazon-ergo"
+    },
+    {
+      "name": "DeepSWE pass@1｜Beam",
+      "value": 42.0,
+      "unit": "pass@1得分（DeepSWE，越高越好）",
+      "status": "亚马逊官方页面披露值，本期未复测；分数为公开第三方基准，名次为页面标注",
+      "source_url": "https://www.aboutamazon.com/news/aws/amazon-ergo"
+    },
+    {
+      "name": "Ergo 在Bedrock的输入价格",
+      "value": 1.0,
+      "unit": "美元/100万token",
+      "status": "亚马逊官方页面披露的挂牌价",
+      "source_url": "https://www.aboutamazon.com/news/aws/amazon-ergo"
+    },
+    {
+      "name": "Ergo 在Bedrock的缓存输入价格",
+      "value": 0.03,
+      "unit": "美元/100万token",
+      "status": "亚马逊官方页面披露的挂牌价",
+      "source_url": "https://www.aboutamazon.com/news/aws/amazon-ergo"
+    },
+    {
+      "name": "Ergo 在Bedrock的输出价格",
+      "value": 3.0,
+      "unit": "美元/100万token",
+      "status": "亚马逊官方页面披露的挂牌价",
+      "source_url": "https://www.aboutamazon.com/news/aws/amazon-ergo"
+    },
+    {
+      "name": "Ergo 在AI SWE的每任务耗时",
+      "value": 14.3,
+      "unit": "分钟（AI SWE每任务均值，Amazon口径）",
+      "status": "官方页面均值，页面称快50%",
+      "source_url": "https://www.aboutamazon.com/news/aws/amazon-ergo"
+    },
+    {
+      "name": "Ergo 在AI SWE的每任务成本",
+      "value": 1.41,
+      "unit": "美元（AI SWE每任务均值，Amazon口径）",
+      "status": "官方页面均值，页面称约低10%",
+      "source_url": "https://www.aboutamazon.com/news/aws/amazon-ergo"
+    },
+    {
+      "name": "FMR-Bench AI SWE pass@1｜Ergo",
+      "value": 65.4,
+      "unit": "pass@1得分（FMR-Bench AI SWE，自建基准）",
+      "status": "亚马逊自建基准披露值，标注为开放权重组内最佳",
+      "source_url": "https://www.aboutamazon.com/news/aws/amazon-ergo"
+    },
+    {
+      "name": "Terminal-Bench Science 0.1 pass@1｜Ergo",
+      "value": 21.3,
+      "unit": "pass@1得分（Terminal-Bench Science 0.1）",
+      "status": "官方页面披露值，Ergo在该表排名第4",
+      "source_url": "https://www.aboutamazon.com/news/aws/amazon-ergo"
+    },
+    {
+      "name": "Bedrock智能路由的成本降幅下限",
+      "value": 40.0,
+      "unit": "%（可比质量下推理成本降幅，AWS口径）",
+      "status": "官方口径下限，受控预览阶段",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-gateway-smart-routing-gated-preview/"
+    },
+    {
+      "name": "Bedrock智能路由的成本降幅上限",
+      "value": 50.0,
+      "unit": "%（可比质量下推理成本降幅，AWS口径）",
+      "status": "官方口径上限，受控预览阶段",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-gateway-smart-routing-gated-preview/"
+    },
+    {
+      "name": "Amazon Inspector累计提交的恶意包报告数",
+      "value": 195000.0,
+      "unit": "条（累计提交至OpenSSF恶意包数据库）",
+      "status": "AWS页面称超过19.5万条、占该库全部报告80%以上",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-software-supply-chain-preview/"
+    },
+    {
+      "name": "P7-VeraRubin算力倍数",
+      "value": 2.3,
+      "unit": "倍（对比P6e-GB300，AWS口径）",
+      "status": "官方发布口径，正式可用",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-p7-verarubin-rubin-available/"
+    },
+    {
+      "name": "P7-VeraRubin显存带宽倍数",
+      "value": 2.4,
+      "unit": "倍（对比P6e-GB300，AWS口径）",
+      "status": "官方发布口径，正式可用",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-p7-verarubin-rubin-available/"
+    },
+    {
+      "name": "P7-VeraRubin的EFAv5互联带宽",
+      "value": 115.2,
+      "unit": "Tbps（每UltraServer上限，AWS口径）",
+      "status": "官方给出的上限值",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-p7-verarubin-rubin-available/"
+    },
+    {
+      "name": "Daybreak Red在ExploitGym的得分",
+      "value": 48.5,
+      "unit": "%（ExploitGym，AWS披露口径）",
+      "status": "AWS供稿披露值，页面称相对GPT-5.6 Cyber提升51%",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-daybreak-red-6-cyber-blue-6-sol-luna-on-amazon-bedrock/"
+    },
+    {
+      "name": "欧元区调和消费者物价指数年率",
+      "value": 3.7,
+      "unit": "%（同比，2026年11月速报）",
+      "status": "速报值，完整数据2026年12月17日发布",
+      "source_url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap"
+    },
+    {
+      "name": "欧元区通胀核心年率（剔除能源食品酒类烟草）",
+      "value": 2.4,
+      "unit": "%（同比，2026年11月速报）",
+      "status": "速报值，10月为2.6%",
+      "source_url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap"
+    },
+    {
+      "name": "欧元区能源分项年率",
+      "value": 18.1,
+      "unit": "%（同比，2026年11月速报）",
+      "status": "速报值，10月为21.0%",
+      "source_url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap"
+    },
+    {
+      "name": "蔚来第三季度总营收",
+      "value": 33954.6,
+      "unit": "亿元人民币（2026年第三季度）",
+      "status": "公司披露值，同比+55.8%、环比+5.7%",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1736541/000110465926133029/tm2630826d1_ex99-1.htm"
+    },
+    {
+      "name": "蔚来第三季度毛利率",
+      "value": 17.2,
+      "unit": "%（2026年第三季度总毛利率）",
+      "status": "公司披露值，去年同期13.9%、上一季18.4%",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1736541/000110465926133029/tm2630826d1_ex99-1.htm"
+    },
+    {
+      "name": "蔚来第四季度交付指引下限",
+      "value": 101000.0,
+      "unit": "辆（2026年第四季度指引）",
+      "status": "公司指引区间下限，对应同比约−19.1%",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1736541/000110465926133029/tm2630826d1_ex99-1.htm"
+    },
+    {
+      "name": "蔚来第四季度交付指引上限",
+      "value": 104000.0,
+      "unit": "辆（2026年第四季度指引）",
+      "status": "公司指引区间上限，对应同比约−16.7%",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1736541/000110465926133029/tm2630826d1_ex99-1.htm"
+    },
+    {
+      "name": "比亚迪11月新能源汽车销量",
+      "value": 500170.0,
+      "unit": "辆（2026年11月，快报口径）",
+      "status": "产销快报值，公告注明未经审核",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-12-02/1225701659.PDF"
+    },
+    {
+      "name": "比亚迪1—11月累计销量同比",
+      "value": -1.44,
+      "unit": "%（2026年1—11月累计同比）",
+      "status": "快报口径，去年同期为4,182,038辆",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-12-02/1225701659.PDF"
+    },
+    {
+      "name": "比亚迪11月出口销量",
+      "value": 172834.0,
+      "unit": "辆（2026年11月，快报口径）",
+      "status": "产销快报值，公告注明未经审核",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-12-02/1225701659.PDF"
+    },
+    {
+      "name": "财政部贴现国债招标面值总额",
+      "value": 600.0,
+      "unit": "亿元（2026年记账式贴现七十八期面值总额）",
+      "status": "招标要素，中标价格12月2日10:35后确定",
+      "source_url": "http://zwgls.mof.gov.cn/ywgg/202612/t20261201_4005659.htm"
+    },
+    {
+      "name": "GitHub每组织仓库软上限",
+      "value": 25000.0,
+      "unit": "个（每组织，2027年1月5日起）",
+      "status": "软上限，达限后横幅与邮件提醒",
+      "source_url": "https://github.blog/changelog/2026-12-01-upcoming-github-platform-updates-to-protect-the-customer-experience/"
+    },
+    {
+      "name": "GitHub每组织仓库硬上限",
+      "value": 50000.0,
+      "unit": "个（每组织，2027年1月5日起）",
+      "status": "硬上限，不删除既有资源即无法继续增加",
+      "source_url": "https://github.blog/changelog/2026-12-01-upcoming-github-platform-updates-to-protect-the-customer-experience/"
+    }
+  ],
+  "sources": {
+    "ai": [
+      {
+        "title": "亚马逊发布开放权重模型Amazon Ergo：1.1万亿总参数/55亿激活，Bedrock每百万token 1/0.03/3美元，AI SWE每任务14.3分钟1.41美元",
+        "summary": "亚马逊官方新闻稿（结构化 datePublished 2026-12-01T17:45:05.191Z＝上海12-02 01:45）。架构与规格：混合专家转换器，总参数1.1万亿、每token激活550亿，上下文100万token、最大输出12.8万token。基准（全部为公司披露值）：自建FMR-Bench AI SWE pass@1 Ergo 65.4，Kimi K3.1 Pro 58.6、Inkling 2 Small 51.3、GLM 5.3 44.3、Mistral Large 4 39.4、Muse Spark Open 28.1、Beam 26.4；闭源对照Opus 5.5 85.3、GPT-6 Astra 80.8、GPT-5.5 55.3、Opus 4.8 40.8；DeepSWE pass@1 Ergo 74.2（第2，首位Kimi K3.1 Pro 77.9，其后Opus 5.5 71.3、GPT-6 Astra 71.2、GLM 5.3 69.5、GPT-5.5 69.2、Inkling 2 Small 67.3、Opus 4.8 60.1、Mistral Large 4 59.1、Muse Spark Open 56.6、Beam 42.0）；Terminal-Bench Science 0.1 Ergo 21.3（第4，GPT-6 Astra 67.9、Opus 5.5 61.2、Kimi K3.1 Pro 35.7）；AutomationBench-AA 70.0†（Kimi K3.1 Pro 73.3†）；GDPval-AA 1.0加权分86.2、Ultra Long Horizon pass@1 20.5、Code Quality rubric 32.1、Briefcase-AA 1.1 Elo 1615†，页面标注均为“开放权重最佳分”但同表存在更高对照分。价格与性能：Bedrock每100万token输入1美元/缓存输入0.03美元/输出3美元，输出速度400+token/s，零数据保留、Nitro零运维访问；AI SWE每任务14.3分钟/1.41美元，页面称较Kimi K3.1 Pro（21.7分钟/1.58美元）快50%、成本约低10%；Turbo模式在Trainium3SR上2,200token/s（约5倍），限量预览、定价后定。工程自述：基础设施从零搭建11个月，预训练goodput 96%、容错且逐位确定、无损失尖峰；按公司估计基座算力效率为Kimi K2 Base的19.6倍（代码）与5.9倍（文档）。留出文本NPB：代码Ergo基座0.1559 vs Kimi K3.1 Pro 0.1564、Kimi K3 0.1564、Ergo 0.1568、DeepSeek V4 Pro 0.1626、基线Kimi K2 Base 0.1664；文档Kimi K3 0.4299 vs Ergo基座0.4301，页面注明评测集已与训练数据去重。安全与授权：由专业机构在Amazon Frontier Model Safety Framework下评测攻击性网络行动、CBRN、失控与有害操纵，发布AI Service Card，承诺Frontier Model Safety Report；自托管客户自负评测与运行时管控；权重在Hugging Face的Amazon-FMR/Ergo，以Amazon Ergo Open-Weights License免费授权（可运行、微调、修改、再分发、商用，受可接受使用政策约束），SGLang/vLLM首日支持，可用于Claude Code、Codex、OpenCode、Kiro与SageMaker AI。限制：全部分数与效率倍数均为厂商口径，本期未复测；Hugging Face站点在本环境连接超时，权重仓库以官方页面所载链接为据。",
+        "url": "https://www.aboutamazon.com/news/aws/amazon-ergo",
+        "published": "2026-12-02",
+        "source": "Amazon（aboutamazon.com 官方新闻稿）",
+        "primary": true
+      },
+      {
+        "title": "AWS：Amazon Ergo上线Bedrock——零数据保留、输出知识产权免责、美国境内跨区路由白名单，并写明不在中国提供",
+        "summary": "AWS What's New（供稿流 Tue 01 Dec 2026 16:00 GMT＝上海12-02 00:00；页面 Posted on: Dec 1, 2026，另有 postDateTime 字段可核对）。要点：可在SageMaker AI用开箱配方或自有流程微调；Bedrock运行时为零数据保留＋零运维人员访问（受自动滥用检测约束），提示词与输出不用于训练，AWS人员不可访问客户数据；对正式可用的亚马逊自研模型（含Ergo）的输出提供知识产权免责；美国境内跨区推理仅在北弗吉尼亚、俄勒冈、北加利福尼亚与俄亥俄之间路由，Global配置可能路由至启用该模型的任意区域（含欧盟与亚太）；原文写明“Amazon Ergo is not available in China.”限制：条款与服务范围随区域与预览阶段变化，免责范围限于正式可用模型。",
+        "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/",
+        "published": "2026-12-01",
+        "source": "AWS What's New（官方服务公告）",
+        "primary": true
+      },
+      {
+        "title": "transformers v5.25.0发布：接入Ergo、PI0.5、MiniCPM5与Param2Moe，Kernels成为默认依赖",
+        "summary": "Hugging Face transformers官方GitHub Release（published_at 2026-12-01T18:05:19Z＝上海12-02 02:05，距Ergo公布不足半小时）。新增模型支持：Ergo（合并请求#51575）、Aleph Alpha的Kolibri1_1、MiniCPM5-15B-A2.5B（15B总参数/2.5B激活、GGQA注意力、首层稠密前馈、160选16路由专家）、Physical Intelligence的PI0.5（视觉—语言—动作模型：机器人状态离散为256桶写入文本提示，去噪步长采用自适应RMSNorm）、BharatGen Param2Moe（17B/激活2.4B、64选6专家加2共享、23种语言）、LLaVA-OneVision-1.5、Ovis2.5。工程变更：Kernels成为默认依赖（自动安装、from_pretrained默认启用，惠及RMSNorm与RoPE算子）。意义：开放权重从发布到可用工具的间隔被压缩到小时级。限制：发布说明为仓库维护者撰写，性能未在该页给出。",
+        "url": "https://github.com/huggingface/transformers/releases/tag/v5.25.0",
+        "published": "2026-12-02",
+        "source": "Hugging Face transformers（GitHub Releases）",
+        "primary": true
+      },
+      {
+        "title": "OpenAI在AWS re:Invent宣布合作扩展：Daybreak Red/Blue上Bedrock、Bedrock Managed Agents公开预览、最高2500万美元AWS抵扣金",
+        "summary": "OpenAI官方页面（标题“OpenAI and AWS expand partnership at re:Invent”，页面标注OpenAI December 1, 2026；官方供稿流时刻2026-12-01T16:30Z＝上海12-02 00:30；正文归类Company/Security）。要点：Daybreak Red: GPT-6 Cyber与Daybreak Blue: GPT-6 Sol/GPT-6 Luna可在Amazon Bedrock调用；GPT-6.2 Cyber即将推出；Bedrock Managed Agents for OpenAI进入公开预览；Codex可在Amazon Bedrock使用；激励为最高2,500万美元由OpenAI出资的AWS抵扣金、基础服务领域合格客户每家50,000美元、2027-03-31到期；机构案例为摩根大通用Cyber系列做红队与渗透测试、AWS工程内部使用Codex。姊妹条目（AWS供稿，同日16:00 GMT）给出ExploitGym 48.5%对GPT-5.6 Cyber 32.1%（相对提升51%）。限制：抵扣金有合格条件与到期日，页面未给适用范围细则。",
+        "url": "https://openai.com/index/openai-aws-reinvent-2026",
+        "published": "2026-12-02",
+        "source": "OpenAI（官方新闻页）",
+        "primary": true
+      },
+      {
+        "title": "AWS：Daybreak Red GPT-6 Cyber与Daybreak Blue GPT-6 Sol/Luna正式在Bedrock向合格客户开放，ExploitGym得分48.5%",
+        "summary": "AWS What's New（供稿流 Tue 01 Dec 2026 16:00 GMT＝上海12-02 00:00；postDateTime 2026-12-01T16:00:00Z）。要点：合格客户今日起可在Bedrock调用三款Daybreak模型；Daybreak Blue提供带授权防御工作护栏的GPT-6 Sol与GPT-6 Luna，覆盖漏洞发现、安全代码评审、恶意软件分析与补丁验证；Daybreak Red: GPT-6 Cyber是GPT-6 Astra的专用变体，ExploitGym 48.5%（衡量模型能否利用指定漏洞），较GPT-5.6 Cyber的32.1%相对提升51%，并强调在既定任务边界内主动发现漏洞。限制：48.5%为供货方转述的模型方口径，本期未见独立复测；“合格客户”条件未在页面展开。",
+        "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-daybreak-red-6-cyber-blue-6-sol-luna-on-amazon-bedrock/",
+        "published": "2026-12-01",
+        "source": "AWS What's New（官方服务公告）",
+        "primary": true
+      },
+      {
+        "title": "AWS：EC2 P7-VeraRubin UltraServer与P7-Rubin实例正式可用，单NVLink域72颗Rubin GPU、EFAv5最高115.2Tbps",
+        "summary": "AWS What's New（供稿流 Tue 01 Dec 2026 08:00 GMT＝上海12-01 16:00）。要点：P7-VeraRubin UltraServer采用NVIDIA Vera Rubin NVL72（单机架72颗Rubin GPU同处一个NVLink域），较P6e-GB300提供2.3倍GPU算力与2.4倍显存带宽，EFAv5互联最高115.2Tbps；P7-Rubin实例含8颗Rubin GPU，较P6-B300为2.6倍算力与2倍显存带宽，页面明确目标负载为约1万亿参数推理模型与强化学习后训练；安全表述为Nitro系统下包括AWS在内无人可访问工作负载、含EFA流量在内全部数据默认加密；获取方式为EC2 Capacity Blocks for ML；首发美国东部（北弗吉尼亚）与美国西部（俄勒冈）及AWS AI Factories。限制：倍数均为AWS自述对比同代上一代实例，未给测试方法与工作负载。",
+        "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-p7-verarubin-rubin-available/",
+        "published": "2026-12-01",
+        "source": "AWS What's New（官方服务公告）",
+        "primary": true
+      },
+      {
+        "title": "AWS：IAM新增对智能体与工作负载身份的支持（预览），遵循SPIFFE、短时JWT与自动续期X.509、可在CloudTrail审计",
+        "summary": "AWS What's New（供稿流 Tue 01 Dec 2026 08:00 GMT＝上海12-01 16:00）。要点：在既有IAM角色体系内为每个智能体建立可验证身份，可在IAM策略中引用、在CloudTrail中审计；遵循SPIFFE这一面向工作负载身份的开源标准；AWS在服务证明“自己是什么”之后签发身份；凭证为短时JWT加自动续期X.509证书；可扩展至百万级身份；配套IAM Credential Broker（预览）与Enterprise-Managed Authorization for AWS Sign-In；支持EKS、AgentCore Runtime与Gateway。意义：把“谁在调用”从自述改为可核验断言，使权限与审计可挂在智能体粒度上。限制：预览阶段，能力覆盖与区域范围页面未逐项列出。",
+        "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-agent-workload-identity/",
+        "published": "2026-12-01",
+        "source": "AWS What's New（官方服务公告）",
+        "primary": true
+      },
+      {
+        "title": "AWS Agent Registry新增车队视图：跨组织智能体清单、风险信号、一键隔离，并显示EKS上的影子智能体（预览）",
+        "summary": "AWS What's New（postDateTime 2026-12-01T16:00:00Z＝上海12-02 00:00）。要点：车队视图给平台管理员一张覆盖整个AWS组织的智能体清单，含风险信号、一键隔离与发现策略；Registry自动发现AgentCore运行时与AgentCore网关上的智能体，车队视图新增覆盖Amazon Quick、Amazon EKS与AWS DevOps Agent（声明EKS智能体需在其部署中加入保留标签）；通过与AWS Continuum集成，可显示Amazon EKS上的影子智能体（行为像智能体但从未注册的工作负载，预览）；每条记录展示其运行的工作负载身份（来自AWS IAM Workload Identity，预览）以及成本与用量（预览）；管理员可把组织自有风险数据写入记录并用于上线审批工作流；一键或API隔离会终止运行中会话并阻止新会话，直至恢复；车队视图在提供Agent Registry的所有区域正式可用。限制：影子智能体识别、身份列与成本列均为预览能力，误判率与覆盖范围未披露。",
+        "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-agent-registry-fleet-view-governance/",
+        "published": "2026-12-01",
+        "source": "AWS What's New（官方服务公告）",
+        "primary": true
+      },
+      {
+        "title": "AWS：Amazon Bedrock Gateway与智能路由进入受控预览——按用户/组管控模型、设日周月美元上限、每次请求落S3，官方称可比质量下推理成本低40%至50%",
+        "summary": "AWS What's New（供稿流 Tue 01 Dec 2026 08:00 GMT＝上海12-01 16:00）。要点：Gateway按用户与组管控可访问的模型，按日/周/月设置美元支出上限，与Okta、Entra ID与IAM集成，可配回退模型，每次请求记录调用者/模型/成本并写入S3，Bedrock模型的提示词保持在AWS内；智能路由在质量与成本之间自动选择模型，官方口径为“与始终使用同族最强模型相比，可比质量下推理成本低40%至50%”，并支持先在真实流量上运行影子模式。限制：受控预览，需申请；40%—50%为AWS给出的区间口径，未附第三方复测与任务构成。",
+        "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-gateway-smart-routing-gated-preview/",
+        "published": "2026-12-01",
+        "source": "AWS What's New（官方服务公告）",
+        "primary": true
+      },
+      {
+        "title": "AWS：AgentCore新增跨智能体与车队成本可见性，内置评测器降价10倍、自定义评测器降价3倍",
+        "summary": "AWS What's New（供稿流 Tue 01 Dec 2026 16:00 GMT＝上海12-02 00:00）。要点：提供近实时的成本估算，可按单个智能体、会话与账户聚合，并把成本按会话/trace/span拆分到模型推理、计算、内存、网关与工具五类；支持CloudWatch告警；首发覆盖美国3个区域。同批公布评测器定价调整：内置评测器价格较此前降低10倍，自定义评测器降低3倍。意义：把“智能体跑一次多贵”从月底账单变成可实时干预的量。限制：近实时程度与计费口径细节未在页面展开，区域覆盖有限。",
+        "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-agent-fleet-cost-visibility/",
+        "published": "2026-12-01",
+        "source": "AWS What's New（官方服务公告）",
+        "primary": true
+      },
+      {
+        "title": "AWS Continuum推出软件供应链防护（公开预览）：安装前拦截恶意开源包与MCP服务器，称Inspector累计提交超19.5万条恶意包报告",
+        "summary": "AWS What's New（供稿流 Tue 01 Dec 2026 16:00 GMT＝上海12-02 00:00）。要点：在安装环节之前拦截恶意开源包与MCP服务器，采用行为检测引擎判断包实际执行的动作而非声明；页面称Amazon Inspector已向OpenSSF Malicious Packages数据库提交超过195,000条恶意包报告，占该库全部报告的80%以上；另提供基于Amazon Linux 2027的secure-by-design容器镜像（Python、Node.js、Java、Go），为受控预览。限制：19.5万条与80%为AWS自述，本期未取得OpenSSF侧独立计数；公开预览阶段的规则覆盖与误报率未披露。",
+        "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-software-supply-chain-preview/",
+        "published": "2026-12-01",
+        "source": "AWS What's New（官方服务公告）",
+        "primary": true
+      },
+      {
+        "title": "NVIDIA公布Nemotron 4家族首员与Model Risk Bench：称token速度提升5倍、与微软共建并由Artificial Analysis独立施加分类体系",
+        "summary": "NVIDIA Newsroom（页面标注December 1, 2026；本期未取得钟点，按日期级披露）。要点：Nemotron 4 Super为该家族首款，称token速度提升至5倍并保持前沿智能体精度，2027年初推出；Nemotron 3.5 Decision为可开放后训练的决策模型；Model Risk Bench与微软共建，页面写明由Artificial Analysis在其安全指数中独立施加该分类体系，ALICE贡献7套开放对抗评测数据集；另有BioNeMo上的CodonFM 5B、面向DoorDash/Expedia/PayPal反欺诈与推荐的Kumo、GR00T 2 world-action模型、面向乘用车以外场景的Alpamayo 2 Edge。限制：5倍为NVIDIA口径且发布时间为“2027年初”，本期无法核其实测方法；页面未给发布钟点。",
+        "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
+        "published": "2026-12-01",
+        "source": "NVIDIA Newsroom（官方新闻稿）",
+        "primary": true
+      },
+      {
+        "title": "NVIDIA与Cerebras多年期合作：GB300 NVL72做提示词处理、CS-3做token生成，由Dynamo协调，2027路线图含CS-4/CS-5",
+        "summary": "NVIDIA Newsroom（页面标注December 1, 2026；本期未取得钟点）。要点：双方进行多年期合作，把推理流水线拆段——NVIDIA GB300 NVL72负责提示词处理（prefill），Cerebras CS-3负责token生成（decode），由NVIDIA Dynamo在两阶段之间协调；2027年路线图扩展到Vera Rubin NVL72加CS-4/CS-5，并探索NVLink Fusion与MGX；今年内在Cerebras Cloud提供，客户自建数据中心的部署已开始。限制：页面未给吞吐、延迟或成本的具体对比数值，属架构级公告。",
+        "url": "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference",
+        "published": "2026-12-01",
+        "source": "NVIDIA Newsroom（官方新闻稿）",
+        "primary": true
+      },
+      {
+        "title": "GitHub Changelog：2027年1月5日起对组织/企业层级设容量上限（仓库25000软限/50000硬限等）",
+        "summary": "GitHub Changelog（结构化 datePublished 2026-12-01T21:10:28Z＝上海12-02 05:10）。要点：每组织的仓库数与用户数上限为25,000（软）/50,000（硬），每组织团队数25,000/50,000，每企业的组织数500/1,000，每企业的用户数50,000/100,000；达软限时出现横幅并发送邮件通知，达硬限时在不删除既有资源的前提下无法继续增加；本地部署的GitHub Enterprise Server不适用。意义：把平台容量治理写成带生效日的公开规则，组织有约一个月余的可见提前期。限制：公告未给出超限组织的迁移辅助方案与例外申请通道。",
+        "url": "https://github.blog/changelog/2026-12-01-upcoming-github-platform-updates-to-protect-the-customer-experience/",
+        "published": "2026-12-01",
+        "source": "GitHub Changelog（官方变更日志）",
+        "primary": true
+      },
+      {
+        "title": "GitHub Changelog：组织级模型定向规则（预览）关闭，2027年1月12日迁移剩余规则并移除该功能",
+        "summary": "GitHub Changelog（结构化 datePublished 2026-12-01T22:10:45Z＝上海12-02 06:10）。要点：按团队允许或禁用具体模型的组织级规则关闭预览；2026-12-01起尚未启用该功能的用户不能再开始使用；2027-01-12 GitHub把剩余规则迁移为“某模型被启用即按组织置为Enabled”，随后移除该特性；此前由企业以团队模式统一管理的规则实际已不生效。限制：迁移后管控粒度由团队级变为组织级，公告未给出等效替代方案。",
+        "url": "https://github.blog/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview/",
+        "published": "2026-12-01",
+        "source": "GitHub Changelog（官方变更日志）",
+        "primary": true
+      }
+    ],
+    "business_macro": [
+      {
+        "title": "Eurostat：欧元区11月调和消费者物价指数年率速报3.7%（10月4.0%），能源分项由21.0%回落至18.1%，核心2.4%",
+        "summary": "Eurostat euro-indicators官方页面（结构化 datePublished 2026-12-01T10:00:00Z＝上海12-01 18:00）。要点：欧元区年通胀率11月为3.7%，10月4.0%，月率−0.6个百分点；分项年率能源18.1%（10月21.0%）、服务3.1%（3.3%）、食品酒类烟草1.7%（1.5%）、非能源工业品1.1%（1.2%）；剔除能源为2.2，剔除能源与未加工食品为2.1，剔除能源/食品/酒类/烟草为2.4（10月2.6），核心月率−0.7；9月至7月欧元区年率分别为3.8、3.2、2.9，去年11月为2.1。国别估算：德国2.7（月率−0.6）、法国3.2、意大利5.6、西班牙4.1、比利时5.1、荷兰3.0、奥地利3.1。口径说明：自2026-01-01起欧元区口径由EA20扩为EA21（保加利亚纳入，采用链式基期指数）；本期为速报值，完整数据12月17日发布。限制：速报值可能被修订，跨口径历史对比需重算。",
+        "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap",
+        "published": "2026-12-01",
+        "source": "Eurostat（欧盟统计局官方速报）",
+        "primary": true
+      },
+      {
+        "title": "美联储发布FedNow中介转账最终规则：允许与代理行交易以处理跨境支付的国际部分，刊登后第30天生效",
+        "summary": "美联储官方新闻（Federal Reserve Board press release，供稿流 Tue 01 Dec 2026 21:00 GMT＝上海12-02 05:00；页面标注 Last Update: December 01, 2026）。要点：最终规则与2026年4月提案一致，允许FedNow参与机构通过中介（含代理行）处理跨境支付中的国际部分；此前一笔FedNow转账只能包含两家美国银行；规则于《联邦公报》刊登后第30天生效；页面附《联邦公报》通知、Regulation J文本与董事会备忘录链接。意义：把实时支付在跨境段的参与资格写入规则，缩短清算链条中的“断点”。限制：刊登日期决定生效日，本期尚未取得《联邦公报》刊登时刻。",
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+        "published": "2026-12-01",
+        "source": "Federal Reserve Board（官方新闻稿）",
+        "primary": true
+      },
+      {
+        "title": "SEC对摩根士丹利三家场外衍生品交易商就Regulation SBSR报告违规达成和解：责令停止违法并谴责，因配合与整改未处民事罚款",
+        "summary": "SEC新闻稿2026-119（供稿流 Tue 01 Dec 2026 16:00:52 -0500＝上海12-02 05:00；页面标注 Last Reviewed or Updated: Dec. 1, 2026，正文落款 Washington D.C., Dec. 1, 2026）。要点：被指控对象为Morgan Stanley Capital Services LLC、Morgan Stanley & Co. International PLC与Morgan Stanley Europe SE；按命令认定，2021年11月至2024年6月期间其未建立、维护并执行足以保证向场外衍生品交易报告库准确报送价格与名义本金、并及时更正错误交易报告的政策与程序，违反《交易法》Rule 905(a)与901(h)，并故意违反Rule 906(c)；摩根士丹利在不承认认定的前提下同意cease-and-desist（责令停止违法）与censure（谴责）；因配合与整改（含主动识别并报告额外问题）未处民事罚款。执行部门复杂金融工具单元主管Eric Werner表示SBSR是重要的投资者保护机制，提供复杂市场的透明度并支持风险监测与不当行为识别。限制：和解不含罚款金额，页面未披露违规报告的具体条数与规模。",
+        "url": "https://www.sec.gov/newsroom/press-releases/2026-119-sec-charges-morgan-stanley-entities-security-based-swap-reporting-violations",
+        "published": "2026-12-01",
+        "source": "SEC（美国证券交易委员会官方新闻稿）",
+        "primary": true
+      },
+      {
+        "title": "蔚来第三季度业绩：总营收339.546亿元（同比+55.8%）、毛利率17.2%、净亏损收窄至0.328亿元；第四季度交付指引101,000—104,000辆对应同比−19.1%至−16.7%",
+        "summary": "NIO Inc. Form 6-K附件exhibit 99.1（EDGAR accession 0001104659-26-133029，Filing Date 2026-12-01，Accepted 2026-12-01 06:41:18 ET＝上海18:41；新闻稿落款 SHANGHAI, China, December 1, 2026；另有一份仅含交付量的6-K，Accepted 06:05:08 ET）。要点：第三季度总营收339.546亿元人民币（50.645亿美元），同比+55.8%、环比+5.7%；毛利58.544亿元（8.732亿美元），同比+93.6%、环比−0.9%；毛利率17.2%（去年同期13.9%、上一季18.4%）；汽车毛利率17.2%（14.7%/18.5%）；经营亏损7.502亿元（去年同期35.215亿元、上一季3.472亿元），调整后经营利润1.205亿元（非公认会计准则，去年同期为亏损27.761亿元、上一季为2.069亿元）；净亏损0.328亿元（490万美元），归属普通股股东净亏损2.287亿元（3,410万美元；去年同期36.608亿元、上一季7.216亿元），调整后归属普通股股东利润8.287亿元（1.236亿美元）；期末现金及等价物、受限现金、短期投资与长期定期存款合计630亿元（94亿美元）。季度交付109,178辆；10月34,246辆、11月34,323辆；截至11月30日年内累计368,870辆、历史累计1,366,462辆；前三季交付/营收/毛利同比+49%/+73%/+185%；公司称连续四个季度非公认会计准则经营利润为正。第四季度指引：交付101,000—104,000辆（同比约−19.1%至−16.7%）、营收294.05—305.95亿元（同比约−15.1%至−11.7%）；9月28日与吉利系部分子公司就换电与充电业务签署最终协议。限制：财务数据未经审计；指引为公司当前估计，页面自述可能变动。",
+        "url": "https://www.sec.gov/Archives/edgar/data/1736541/000110465926133029/tm2630826d1_ex99-1.htm",
+        "published": "2026-12-01",
+        "source": "SEC EDGAR（蔚来6-K法定披露）",
+        "primary": true
+      },
+      {
+        "title": "财政部：2026年记账式贴现（七十八期）国债，91天期、竞争性招标面值总额600亿元，12月2日10:35至11:35招标",
+        "summary": "财政部国库司公告页（发布日期2026年12月01日，未给钟点；文号财办债〔2026〕255号，财政部办公厅落款2026年11月19日；收文方含中央结算公司、中国结算、外汇交易中心与沪深北三家交易所）。要点：本期国债为期限91天的贴现债，竞争性招标面值总额600亿元，甲类成员可追加投标；发行价格通过竞争性招标确定，以低于票面金额的价格贴现发行；招标时间2026年12月2日上午10:35至11:35；采用修正的多重价格招标方式、标的为价格；通过财政部北京证券交易所政府债券发行系统发行；标位变动幅度0.002元，投标剔除、中标剔除与每一承销团成员投标标位差分别为60个、50个和50个标位；中标承销团成员12月3日前缴款，12月3日分销、开始计息，12月7日起上市交易，2027年3月4日（节假日顺延）按面值偿还。限制：公告为发行安排，不含中标价格与隐含利率；本期研究截止在招标开始之前，结果留待后续刊期核对。",
+        "url": "http://zwgls.mof.gov.cn/ywgg/202612/t20261201_4005659.htm",
+        "published": "2026-12-01",
+        "source": "中华人民共和国财政部（官方公告）",
+        "primary": true
+      },
+      {
+        "title": "比亚迪2026年11月产销快报：新能源汽车销量500,170辆、出口172,834辆，1—11月累计销量同比−1.44%（纯电动+9.30%、插电混动−12.99%）",
+        "summary": "比亚迪股份有限公司产销快报（公告编号2026-049，巨潮资讯网法定披露PDF，文件挂网日期2026-12-02，董事会落款2026年12月1日；本期以官方PDF逐字提取）。要点：新能源汽车本月产量500,229辆（去年同期474,175辆），本年累计产量4,127,279辆，对比上年同期4,117,552辆，累计+0.24%；本月销量500,170辆（480,186辆），本年累计销量4,121,914辆，对比上年同期4,182,038辆，累计−1.44%；乘用车销量493,087辆（累计−1.84%），其中纯电动322,520辆（累计+9.30%）、插电混动170,567辆（累计−12.99%）；商用车销量7,083辆（累计+30.66%）；本月出口172,834辆。限制：公告明确上述数字未经审核、未经审计师确认，可能予以调整；快报不含收入与利润数据。",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-12-02/1225701659.PDF",
+        "published": "2026-12-02",
+        "source": "比亚迪（深交所法定披露，巨潮资讯网）",
+        "primary": true
+      }
+    ]
+  },
+  "search_text": "Daily Intelligence 2026-12-02\n能力变便宜、身份变贵的一天。Amazon Ergo开放权重：1.1万亿总参数/55亿激活、上下文100万token、Bedrock每百万token 1/0.03/3美元、AI SWE每任务14.3分钟/1.41美元、DeepSWE pass@1 74.2（第2）而Terminal-Bench Science 0.1仅21.3（第4），权重免费可商用但AWS同日条目写明不在中国提供；transformers v5.25.0在半小时后接入并把Kernels设为默认依赖。同批治理：IAM智能体与工作负载身份（SPIFFE、短时JWT＋X.509、CloudTrail审计）、Agent Registry车队视图（风险信号、成本与身份列、一键隔离、EKS影子智能体预览）、Bedrock Gateway美元额度与智能路由（称成本低40%—50%）、AgentCore成本可见性（评测器降价10倍/3倍）、Continuum安装前拦截恶意包与MCP服务器（称Inspector贡献超19.5万条、占80%以上）。硬件：EC2 P7-VeraRubin 2.3倍算力/2.4倍带宽/EFAv5 115.2Tbps，P7-Rubin面向约1万亿参数推理与RL后训练。OpenAI把Daybreak Red/Blue放上Bedrock（ExploitGym 48.5% vs 32.1%）并给最高2,500万美元抵扣金；NVIDIA公布Nemotron 4与Model Risk Bench（Artificial Analysis独立施加分类）并与Cerebras分工推理。GitHub公布2027-01-05容量上限与组织模型定向规则的1月12日迁移。制度侧：FedNow中介转账最终规则（刊登后30天生效）、SEC对摩根士丹利SBSR程序违规谴责且不罚款、欧元区11月HICP速报3.7%（能源21.0→18.1、核心2.4、口径扩为EA21）；蔚来Q3营收339.546亿元同比+55.8%、毛利率17.2%，Q4交付指引同比−19.1%至−16.7%；比亚迪11月销量500,170辆、累计−1.44%、出口172,834辆；财政部12月2日10:35招标600亿元91天贴现国债。引语为维吉尔《埃涅阿斯纪》第二卷Williams英译对句。"
+}
