@@ -1,0 +1,355 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T07:16:12+08:00",
+  "model": "Qoder",
+  "mode": "model",
+  "thesis": "12 月 2 日，三家厂商把同一条线写进条款。代表个人行动的智能体随订阅赠送。代表组织行动的智能体按动作计量。三家都给出了计费起始日。Salesforce 要求至少提前 30 天书面通知。OpenAI 的 dots 企业版从 2027-01-14 起计费。AWS 的代码变更评审免费到 2027-02-02。稀缺的不是模型能力，是可计量的动作单位。",
+  "summary": "Salesforce 把智能体分成个人与组织两类。个人智能体随版本赠送，组织智能体从第一个动作起用 Flex Credits 计量。内含额度按版本为 12,500、5,000、500、200 次每用户每月，最高档是最低档的 62.5 倍。标准动作 0.01 美元，高级动作 0.10 美元，触发记录级 Flow 的简单更新按高级计。计量今天不开始，至少提前 30 天书面通知。OpenAI 的 dots 企业版免费到 2027-01-13，2027-01-14 起计费。AWS Ops Agent 代码变更评审免费到 2027-02-02，之后静态分析与验证测试分档计费。OpenAI 研究显示窗口内前沿模型周请求增到 3.5 倍，全部请求增到 1.4 倍，19 个部门的相关系数为 0.34。Salesforce 三季度营收 116.30 亿美元同比增 13%，经营现金流减 29%，自由现金流减 33%。澳大利亚三季度实际 GDP 环比增 0.3%，家庭储蓄率降到 5.1%。",
+  "relative_html": "2026/12/2026-12-03/Daily%20Intelligence.html",
+  "topics": [
+    "智能体计价单位",
+    "个人智能体与组织智能体",
+    "Flex Credits",
+    "内含动作额度",
+    "标准动作与高级动作",
+    "记录级 Flow",
+    "MCP 工具计费",
+    "智能体注册",
+    "Agentic Security",
+    "Premium Agentic Security",
+    "Salesforce in Claude",
+    "计费起始日",
+    "30 天书面通知",
+    "dots",
+    "ChatGPT Plus",
+    "ChatGPT Wallet",
+    "OpenAI 经济研究",
+    "前沿模型请求倍数",
+    "GDPval",
+    "相关系数 0.34",
+    "Salesforce 插件",
+    "Marketing Cloud",
+    "Revenue Cloud",
+    "Tableau 插件",
+    "Slack Voice",
+    "Daybreak",
+    "AWS AI Factories",
+    "本地部署前沿模型",
+    "Nitro 零运维访问",
+    "Ops Agent",
+    "代码变更风险评审",
+    "静态分析与验证测试",
+    "Salesforce 第三季度业绩",
+    "AWU",
+    "经营现金流",
+    "自由现金流",
+    "加速股票回购",
+    "澳大利亚国民账户",
+    "家庭储蓄率",
+    "公司自定义计数"
+  ],
+  "quote": {
+    "english": "The best management is a true science, resting upon clearly defined laws, rules, and principles, as a foundation.",
+    "speaker": "弗雷德里克·温斯洛·泰勒（Frederick Winslow Taylor，1856—1915），美国机械工程师，曾任美国机械工程师学会主席",
+    "chinese": "“最好的管理是一门真正的科学，它建立在明确定义的法则、规则与原则之上。”",
+    "source_url": "https://archive.org/stream/principlesofscie00tayl/principlesofscie00tayl_djvu.txt"
+  },
+  "markets": [
+    {
+      "name": "Salesforce内含动作额度｜Max与Agentforce 1",
+      "value": 12500,
+      "unit": "次/用户/月",
+      "status": "官方定价说明披露值，计量尚未开始，生效前至少30天书面通知",
+      "source_url": "https://www.salesforce.com/news/stories/agents-pricing-packaging-update/"
+    },
+    {
+      "name": "Salesforce内含动作额度｜Core与Advanced",
+      "value": 5000,
+      "unit": "次/用户/月",
+      "status": "官方定价说明披露值，额度在全体持牌用户间合并计算并每月重置",
+      "source_url": "https://www.salesforce.com/news/stories/agents-pricing-packaging-update/"
+    },
+    {
+      "name": "Salesforce内含动作额度｜Enterprise与Unlimited",
+      "value": 500,
+      "unit": "次/用户/月",
+      "status": "官方定价说明披露值，超额部分按动作类型另计",
+      "source_url": "https://www.salesforce.com/news/stories/agents-pricing-packaging-update/"
+    },
+    {
+      "name": "Salesforce内含动作额度｜Starter与Pro Suite",
+      "value": 200,
+      "unit": "次/用户/月",
+      "status": "官方定价说明披露值，公司称典型MCP测试用户每月少于200次动作",
+      "source_url": "https://www.salesforce.com/news/stories/agents-pricing-packaging-update/"
+    },
+    {
+      "name": "Salesforce标准动作单价",
+      "value": 0.01,
+      "unit": "美元/动作（2个Flex Credit）",
+      "status": "官方定价说明披露值，指对单个对象的一次增删改查含元数据",
+      "source_url": "https://www.salesforce.com/news/stories/agents-pricing-packaging-update/"
+    },
+    {
+      "name": "Salesforce高级动作单价",
+      "value": 0.1,
+      "unit": "美元/动作（20个Flex Credit）",
+      "status": "官方定价说明披露值，跨对象或触发Flow与Apex按此计",
+      "source_url": "https://www.salesforce.com/news/stories/agents-pricing-packaging-update/"
+    },
+    {
+      "name": "Salesforce计量提前通知期",
+      "value": 30,
+      "unit": "天（书面通知，最少）",
+      "status": "官方定价说明承诺的下限，计量今日不开始",
+      "source_url": "https://www.salesforce.com/news/stories/agents-pricing-packaging-update/"
+    },
+    {
+      "name": "Salesforce第三季度总营收",
+      "value": 11630,
+      "unit": "百万美元",
+      "status": "8-K附件披露值，同比增13%，含Informatica 470百万美元",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000258/crm-q3fy27xexhibit991.htm"
+    },
+    {
+      "name": "Salesforce第三季度订阅与支持收入",
+      "value": 11100,
+      "unit": "百万美元",
+      "status": "8-K附件披露值，同比增14%，含Informatica 454百万美元",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000258/crm-q3fy27xexhibit991.htm"
+    },
+    {
+      "name": "Salesforce当期剩余履约义务",
+      "value": 33.6,
+      "unit": "十亿美元",
+      "status": "8-K附件披露值，同比增14%，固定汇率增15%",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000258/crm-q3fy27xexhibit991.htm"
+    },
+    {
+      "name": "Salesforce剩余履约义务总额",
+      "value": 65.3,
+      "unit": "十亿美元",
+      "status": "8-K附件披露值，同比增10%",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000258/crm-q3fy27xexhibit991.htm"
+    },
+    {
+      "name": "Salesforce第三季度GAAP经营利润率",
+      "value": 22.8,
+      "unit": "%",
+      "status": "8-K附件披露值，全年GAAP指引下调到20.0%",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000258/crm-q3fy27xexhibit991.htm"
+    },
+    {
+      "name": "Salesforce第三季度非GAAP经营利润率",
+      "value": 36.4,
+      "unit": "%",
+      "status": "8-K附件披露值，非公认会计准则口径，全年指引维持34.3%",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000258/crm-q3fy27xexhibit991.htm"
+    },
+    {
+      "name": "Salesforce第三季度GAAP摊薄每股收益",
+      "value": 2.47,
+      "unit": "美元/股",
+      "status": "8-K附件披露值，同比增13%，同期流通股减少14%",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000258/crm-q3fy27xexhibit991.htm"
+    },
+    {
+      "name": "Salesforce第三季度非GAAP摊薄每股收益",
+      "value": 4.14,
+      "unit": "美元/股",
+      "status": "8-K附件披露值，同比增27%，非公认会计准则口径",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000258/crm-q3fy27xexhibit991.htm"
+    },
+    {
+      "name": "Salesforce第三季度经营现金流",
+      "value": 1634,
+      "unit": "百万美元",
+      "status": "8-K附件披露值，去年同期2316百万美元，同比减29%",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000258/crm-q3fy27xexhibit991.htm"
+    },
+    {
+      "name": "Salesforce第三季度自由现金流",
+      "value": 1466,
+      "unit": "百万美元",
+      "status": "8-K附件披露值，去年同期2177百万美元，同比减33%",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000258/crm-q3fy27xexhibit991.htm"
+    },
+    {
+      "name": "Salesforce第三季度利息支出",
+      "value": 467,
+      "unit": "百万美元",
+      "status": "8-K附件披露值，去年同期67百万美元",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000258/crm-q3fy27xexhibit991.htm"
+    },
+    {
+      "name": "Salesforce非流动债务余额",
+      "value": 39295,
+      "unit": "百万美元",
+      "status": "8-K附件披露值，2026-01-31为10439百万美元，前九个月发债24842百万美元",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000258/crm-q3fy27xexhibit991.htm"
+    },
+    {
+      "name": "Salesforce第三季度AWU",
+      "value": 7.2,
+      "unit": "十亿次（平台离散任务）",
+      "status": "公司自定义计数，指智能体与AI功能在生产环境执行的离散任务数",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000258/crm-q3fy27xexhibit991.htm"
+    },
+    {
+      "name": "Salesforce年内累计AWU",
+      "value": 15.2,
+      "unit": "十亿次（平台离散任务）",
+      "status": "公司自定义计数，二季度重述为4.0十亿次、一季度1.8十亿次",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000258/crm-q3fy27xexhibit991.htm"
+    },
+    {
+      "name": "Salesforce Data 360季度摄入记录",
+      "value": 177,
+      "unit": "万亿条",
+      "status": "8-K附件披露值，同比增461%，其中零拷贝146万亿条同比增873%",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000258/crm-q3fy27xexhibit991.htm"
+    },
+    {
+      "name": "Salesforce第四季度营收指引中值",
+      "value": 12.215,
+      "unit": "十亿美元",
+      "status": "公司指引区间12.14至12.29十亿美元的中值，同比增8%至10%",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000258/crm-q3fy27xexhibit991.htm"
+    },
+    {
+      "name": "OpenAI前沿模型周请求增长倍数",
+      "value": 3.5,
+      "unit": "倍（每活跃企业用户）",
+      "status": "OpenAI经济研究披露值，窗口2026-04-20至2026-11-22",
+      "source_url": "https://openai.com/index/the-demand-for-frontier-intelligence"
+    },
+    {
+      "name": "OpenAI全部请求增长倍数",
+      "value": 1.4,
+      "unit": "倍（每活跃企业用户）",
+      "status": "OpenAI经济研究披露值，与3.5倍同分母不同分子",
+      "source_url": "https://openai.com/index/the-demand-for-frontier-intelligence"
+    },
+    {
+      "name": "OpenAI能力与用量份额相关系数",
+      "value": 0.34,
+      "unit": "相关系数（19个部门）",
+      "status": "OpenAI经济研究披露值，GDPval能力增长对用量份额增长，原文未做因果识别",
+      "source_url": "https://openai.com/index/the-demand-for-frontier-intelligence"
+    },
+    {
+      "name": "OpenAI研究部门用量份额倍数",
+      "value": 1.18,
+      "unit": "倍（相对各部门平均）",
+      "status": "OpenAI经济研究披露值，样本为ChatGPT Business与Enterprise",
+      "source_url": "https://openai.com/index/the-demand-for-frontier-intelligence"
+    },
+    {
+      "name": "澳大利亚三季度实际GDP环比",
+      "value": 0.3,
+      "unit": "%（经季节调整链式物量）",
+      "status": "统计局发布值，参考年2024—25年度，同比增1.9%",
+      "source_url": "https://www.abs.gov.au/statistics/economy/national-accounts/australian-national-accounts-national-income-expenditure-and-product/latest-release"
+    },
+    {
+      "name": "澳大利亚三季度名义GDP环比",
+      "value": 2.1,
+      "unit": "%（现价）",
+      "status": "统计局发布值，同比增5.3%",
+      "source_url": "https://www.abs.gov.au/statistics/economy/national-accounts/australian-national-accounts-national-income-expenditure-and-product/latest-release"
+    },
+    {
+      "name": "澳大利亚三季度贸易条件环比",
+      "value": 2.3,
+      "unit": "%",
+      "status": "统计局发布值，净出口对实际增长为负贡献",
+      "source_url": "https://www.abs.gov.au/statistics/economy/national-accounts/australian-national-accounts-national-income-expenditure-and-product/latest-release"
+    },
+    {
+      "name": "澳大利亚三季度家庭储蓄率",
+      "value": 5.1,
+      "unit": "%（储蓄占可支配收入）",
+      "status": "统计局发布值，前值5.3%",
+      "source_url": "https://www.abs.gov.au/statistics/economy/national-accounts/australian-national-accounts-national-income-expenditure-and-product/latest-release"
+    },
+    {
+      "name": "澳大利亚三季度人均GDP同比",
+      "value": 0.5,
+      "unit": "%（实际）",
+      "status": "统计局发布值，每小时工作产出同比增0.6%",
+      "source_url": "https://www.abs.gov.au/statistics/economy/national-accounts/australian-national-accounts-national-income-expenditure-and-product/latest-release"
+    }
+  ],
+  "sources": {
+    "ai": [
+      {
+        "title": "OpenAI经济研究《The demand for frontier intelligence》：窗口内每活跃企业用户前沿模型周请求增到3.5倍、全部请求1.4倍，19个部门能力与用量份额相关系数0.34",
+        "summary": "OpenAI官方研究页（页面标注 December 2, 2026，归类 Research；官方供稿流 pubDate Wed, 02 Dec 2026 20:00:00 GMT＝上海12-03 04:00）。作者 Elliott Mokski 与 Suproteem Sarkar。样本为 ChatGPT Business 与 Enterprise 的付费企业用户。窗口 2026-04-20 至 2026-11-22：每活跃企业用户的前沿模型周请求数增到3.5倍，同口径全部请求数增到1.4倍，两个倍数分母相同分子不同。口径定义：前沿模型指大型推理模型，GPT-5.5-Thinking 与 GPT-6-Astra 计入，GPT-5.5-Instant 与 GPT-6-Luna 不计入；研究的三次发布为4月 GPT-5.5、7月 GPT-5.6、9月初 GPT-6。部门层面：研究部门用量份额为各部门平均的1.18倍，覆盖19个部门，GDPval 能力增长与用量份额增长的相关系数为0.34。限制：相关系数不构成因果识别，原文未给因果设计；样本限于两类付费企业套餐，不能外推到免费用户或全行业；倍数为窗口首尾对比，未给逐周序列。",
+        "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+        "published": "2026-12-02",
+        "source": "OpenAI（官方经济研究页）",
+        "primary": true
+      },
+      {
+        "title": "OpenAI把dots推广到全球ChatGPT Plus：Enterprise免费到2027-01-13、2027-01-14起计费，同期上线ChatGPT Wallet并扩到欧洲经济区与英国瑞士",
+        "summary": "OpenAI官方产品页（页面标注 December 2, 2026，归类 Product；官方供稿流 pubDate Wed, 02 Dec 2026 00:00:00 GMT＝上海12-02 08:00）。要点：dots 面向全球 ChatGPT Plus 用户开放，此前已在 Plus、Pro、Business Standard 与 Business Premium 提供，Enterprise 默认开启；可用范围扩到欧洲经济区、英国与瑞士。计费边界：Plus、Pro 与 Business 订阅内含 dots 且用量额度临时放宽；Enterprise 免费至 2027-01-13，2027-01-14 开始计费；由 dots 发起的 Codex 与 ChatGPT Work 任务仍计入既有套餐额度。支付：ChatGPT Wallet 合作方为 American Express、Chase、Mastercard 与 Visa，限美国 Plus 与 Pro 用户，每笔购买需用户批准，卡片信息对 dots 与商家均不可见。触达渠道含 ChatGPT、Slack、Apple CarPlay 语音，符合条件的 Pro 用户可用 iMessage 与 RCS。另建 dots 隐私中心并发布系统卡。限制：临时放宽的额度未给具体数值与收回时间；Enterprise 计费单价与计量单位页面未公布。",
+        "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+        "published": "2026-12-02",
+        "source": "OpenAI（官方产品公告）",
+        "primary": true
+      },
+      {
+        "title": "OpenAI与Salesforce扩大合作：增强版插件进入测试并新增Marketing Cloud与Revenue Cloud工作流，Salesforce向全员提供ChatGPT Enterprise与Codex",
+        "summary": "OpenAI官方公司页（页面标注 December 2, 2026，归类 Company；官方供稿流 pubDate Wed, 02 Dec 2026 01:05:00 GMT＝上海12-02 09:05）。要点：增强版 Salesforce 插件进入 beta，新增 Marketing Cloud 与 Revenue Cloud 工作流以及新的 Sales Cloud 技能，Tableau 插件现已可用；Salesforce 向全体开发者与知识工作者提供 ChatGPT Enterprise 与 Codex；OpenAI 模型此前已支撑 Agentforce、Fin、Listen Labs 与 Qualified，双方合作始于2023年；Slack Voice 由 GPT-Live 驱动，GovSlack 需等 Bedrock 政府区域可用；Salesforce 以伙伴与客户双重身份加入 Daybreak；广告主可用 Salesforce Data 360 衡量 ChatGPT Ads 转化。权限口径：ChatGPT 工作区管理员控制插件访问与写操作，Salesforce 施加已连接账户权限、业务规则与审批，记录更新需用户在屏幕上确认。限制：beta 阶段的功能覆盖与正式可用日期未逐项给出；采购金额与席位数未披露。",
+        "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+        "published": "2026-12-02",
+        "source": "OpenAI（官方公司公告）",
+        "primary": true
+      },
+      {
+        "title": "AWS AI Factories支持在客户自有数据中心运行Anthropic Claude与OpenAI前沿模型：走Bedrock接口，Nitro对Trainium与NVIDIA GPU提供零运维访问",
+        "summary": "AWS What's New（页面 Posted on: Dec 2, 2026；官方供稿流 pubDate Wed, 02 Dec 2026 08:00 GMT＝上海12-02 16:00）。要点：客户可在自己的数据中心内运行 Anthropic Claude 与 OpenAI 模型，推理由 Amazon Bedrock 提供，接口与云上一致；目标负载为安全、监管与数据主权要求严格的工作；安全表述给到硬件层，AWS Nitro System 对 AWS Trainium 与 NVIDIA GPU 提供零运维访问，任何人包括 AWS 运维人员与模型提供方都不能访问客户敏感数据；模型可用范围随地区不同。限制：页面未逐区列出可用模型清单，本期不推断中国区可用性；未给本地部署的性能、价格与最小硬件规模。",
+        "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/",
+        "published": "2026-12-02",
+        "source": "AWS What's New（官方服务公告）",
+        "primary": true
+      },
+      {
+        "title": "AWS Ops Agent代码变更风险分析正式可用：按分支配置静态分析与验证测试两档，2027-02-02前不额外收费、之后两档分别计费",
+        "summary": "AWS What's New（页面 Posted on: Dec 2, 2026；官方供稿流 pubDate Wed, 02 Dec 2026 16:00 GMT＝上海12-03 00:00）。要点：Ops Agent 原名 DevOps Agent，其代码变更风险分析能力正式可用，在部署前基于学习到的代码依赖关系与应用拓扑评审生产风险；检查项含可观测性指标与告警是否被破坏、IAM 与资源策略是否阻断调用、数据流是否失败；评审深度按分支配置，静态分析更快更便宜，验证测试更深并可确认发现，配置文件为 .aws-code-review.yaml，深度也可在对话中或通过 MCP 选择，验证测试环境支持 AWS KMS 客户托管密钥；覆盖 Ops Agent 可用的全部商业区域。计费：2027-02-02 之前不额外收费，之后静态分析与验证测试作为两个独立项目按不同费率计费。变更：预览期的 release readiness review 已改名，release testing 自 2026-12-02 起移除。限制：两档的具体费率未公布；风险判定的准确率与误报率未披露。",
+        "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ops-agent-code-change-analysis/",
+        "published": "2026-12-02",
+        "source": "AWS What's New（官方服务公告）",
+        "primary": true
+      }
+    ],
+    "business_macro": [
+      {
+        "title": "Salesforce第三季度业绩（截至2026-10-31）：营收116.30亿美元同比增13%，经营现金流16.34亿美元同比减29%、自由现金流14.66亿美元同比减33%，非流动债务392.95亿美元",
+        "summary": "SEC EDGAR 8-K 附件 EX-99.1（CIK 0001108524，accession 0001108524-26-000258，事项 2.02 与 9.01，Accepted 2026-12-02 16:06:37 ET＝上海12-03 05:06:37）。季度截至 2026-10-31。营收：总营收11,630百万美元对上年10,259百万美元，同比增13%，固定汇率亦13%，含 Informatica 470百万美元；订阅与支持11,100百万美元对9,726百万美元，同比增14%，含 Informatica 454百万美元；cRPO 33.6十亿美元同比增14%（固定汇率15%），RPO 65.3十亿美元同比增10%。利润：GAAP 经营利润率22.8%、非GAAP 36.4%；GAAP 摊薄每股收益2.47美元同比增13%，非GAAP 4.14美元同比增27%。现金流：经营现金流1,634百万美元对2,316百万美元同比减29%，自由现金流1,466百万美元对2,177百万美元同比减33%。资产负债：利息支出467百万美元对67百万美元；非流动债务39,295百万美元对2026-01-31的10,439百万美元，前九个月发债24,842百万美元；完成250亿美元加速股票回购最终结算，累计回购1.33亿股使流通股减少14%，库存股59,652百万美元对32,228百万美元，季度派息366百万美元。智能体与平台运营：三季度 AWU 7.2十亿次、年内累计15.2十亿次（二季度重述4.0、一季度1.8），AWU 定义为平台上智能体与AI功能在生产环境执行的离散任务数；MCP 服务器周调用环比增超6倍；Slackbot 月活超200万环比增75%；Data 360 摄入177万亿条记录同比增461%，其中零拷贝146万亿条同比增873%，处理非结构化数据26TB；新签额超100万美元客户超220家同比增27%，超1,000万美元8家同比增167%；Max 版溢价约占 Sales 与 Service Cloud 许可6%，环比增约30%。指引：四季度营收12.14—12.29十亿美元同比增8%—10%；全年46.25—46.40十亿美元同比增11%—12%，中值上调75百万美元（固定汇率175百万美元）；全年 GAAP 经营利润率下调至20.0%，非GAAP 维持34.3%；资本开支约占营收1.5%。另定 2026-12-07 11:30 太平洋时间开变现说明会。限制：财务数据未经审计；指引为公司当前估计；文件未拆分每股收益增长中经营改善与股数减少各自的贡献。",
+        "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000258/crm-q3fy27xexhibit991.htm",
+        "published": "2026-12-02",
+        "source": "SEC EDGAR（Salesforce 8-K 法定披露附件）",
+        "primary": true
+      },
+      {
+        "title": "Salesforce智能体计价与打包说明：个人智能体随版本赠送、组织智能体按Flex Credits计量，内含额度12,500/5,000/500/200次每用户每月，标准动作0.01美元、高级动作0.10美元",
+        "summary": "Salesforce 官方新闻故事《How Agents Will Work with Salesforce, and What It Will Cost》，作者 Patrick Stokes 与 Rohan Kumar（页面结构化 datePublished 2026-12-02T21:05:00+00:00＝上海12-03 05:05）。分类：个人智能体代表一个人行动，Starter、Pro Suite、Enterprise、Unlimited、Core、Advanced 与 Max 版均内含且不额外收费；组织智能体代表整个组织行动，从第一个动作起用 Flex Credits 计量。内含额度（每用户每月动作次数）：Max 与 Agentforce 1 为12,500，Core 与 Advanced 为5,000，Enterprise 与 Unlimited 为500，Starter 与 Pro Suite 为200；额度在全体持牌用户间合并计算并每月重置，最高档为最低档的62.5倍。单价：标准动作2积分合0.01美元，指对单个对象的一次增删改查含元数据；高级动作20积分合0.10美元，指跨对象操作、触发 Flow 或 Apex、调用业务流程接口；一次简单更新若触发记录级 Flow 按高级动作计。MCP 四工具：Discover 与 Describe 在合理使用范围内始终免费，Dispatch 与只读 Dispatch 计数，失败请求不计数，该计数与既有 API 限额分开跟踪。用量底数：在1,000家最活跃的 MCP beta 客户中典型用户每月少于200次动作；Agentforce、Slackbot、Fin 与 Qualified 不在此计量表内。治理：智能体注册强制并取代 External Client App，不允许把智能体伪装成普通集成；Agentic Security 进入每个合格版本，Premium Agentic Security 含时间线追踪、对话审计与向 Datadog、Dynatrace 或 SIEM 的 OpenTelemetry 输出，Max 与 Shield 内含、其他版本为附加项。时间表：计量今日不开始，至少提前30天书面通知；12-08 个人智能体与注册正式可用，既有个人智能体须在 2027-03-08 前注册；12-14 Salesforce in Claude 计划正式可用，beta 连接可用到3月初；2027-01-21 Premium Agentic Security 计划正式可用；2027年2月组织与合作伙伴智能体计划正式可用。沙箱、临时组织与 Developer Edition 保持免费。点名合作伙伴为 Anthropic、OpenAI、Microsoft 与 AWS。限制：计量生效日取决于书面通知，页面未给确定日期；组织智能体正式可用只给到月份；超额费率与积分套餐折扣未在该页展开。",
+        "url": "https://www.salesforce.com/news/stories/agents-pricing-packaging-update/",
+        "published": "2026-12-02",
+        "source": "Salesforce（官方新闻故事）",
+        "primary": true
+      },
+      {
+        "title": "澳大利亚统计局9月季度国民账户：实际GDP经季节调整环比增0.3%、同比增1.9%，家庭储蓄率由5.3%降至5.1%，贸易条件环比升2.3%",
+        "summary": "澳大利亚统计局国民账户最新发布页（Release date and time 02/12/2026 11:30am AEDT＝上海12-02 08:30）。口径：链式物量参考年 2024—25 年度。原文逐字：The Australian economy rose 0.3% in seasonally adjusted chain volume measures. In nominal terms, GDP rose 2.1%. The terms of trade rose 2.3%. Household saving to income ratio fell to 5.1% from 5.3%. 同比：实际GDP增1.9%，人均GDP增0.5%，市场部门增加值增2.5%，实际国民净可支配收入增1.5%，每小时工作产出增0.6%，实际单位劳动成本降0.2%，现价GDP增5.3%。前四季环比：2025年9月0.4%、12月0.8%，2026年3月0.3%、6月0.5%。统计局解释逐字：GDP rose 0.3% this quarter and by 1.9% since September 2025. The quarterly growth reflects modest household consumption and slowing wage growth. Business investment grew strongly, although largely supported by imports of capital equipment. 行业面：19个行业中12个增加值上升，净出口对增长为负贡献，利润由矿业领先，劳动报酬增长放缓。下次发布 2027-03-03。限制：季度国民账户会被后续修订；企业投资由进口资本设备支撑，进口在支出法中为减项，不能把投资强劲直接读成国内产出扩张。",
+        "url": "https://www.abs.gov.au/statistics/economy/national-accounts/australian-national-accounts-national-income-expenditure-and-product/latest-release",
+        "published": "2026-12-02",
+        "source": "Australian Bureau of Statistics（官方统计发布）",
+        "primary": true
+      }
+    ]
+  },
+  "search_text": "Daily Intelligence 2026-12-03\n# Daily Intelligence｜2026-12-03\n\n- **新闻研究截止：**2026-12-03 07:00:16（Asia/Shanghai）。窗口为 12-02 07:00:16 至 12-03 07:00:16。\n- **本轮生成时间：**2026-12-03 07:13（Asia/Shanghai）。检索、写稿与校验在同一轮完成，没有沿用旧稿。\n\n各来源的披露时刻，括号内已换算成上海时间。\n\n- OpenAI 三篇页面：官方供稿流分别给出 12-02 00:00Z、01:05Z、20:00Z。上海时间是 08:00、09:05 与 12-03 04:00。\n- AWS 两条 What's New 条目：供稿流给出 12-02 08:00Z 与 16:00Z。上海时间是 16:00 与 12-03 00:00。页面均标注 Dec 2, 2026。\n- Salesforce 定价说明：页面结构化 `datePublished` 为 12-02 21:05Z，上海 12-03 05:05。\n- Salesforce 业绩 8-K：EDGAR 收件 12-02 16:06:37 ET，上海 12-03 05:06。\n- 澳大利亚统计局：页面标注 02/12/2026 11:30am AEDT，上海 12-02 08:30。\n\n本期与上一刊期的区别如下。已比对 12-02、12-01 两期正文与 `data.json`，并对 161 期档案做 URL 与引语去重。本期 8 条来源在档案中没有重复。12-02 写的是 Amazon Ergo 开放权重与智能体治理默认值。\n\n本期写智能体的计价单位、内含额度与计费起始日。另有 OpenAI 的企业使用研究、dots 扩量与 AWS 本地部署两条新稿。它们属不同功能页与不同新闻稿。\n\n未采用的材料分两类。第一类是窗口外，供稿时刻早于 12-02 07:00:16（上海）。\n\n- AgentCore Harness 接入 Amazon Ergo。\n- AWS Assurance 正式可用。\n- Claude 托管智能体在 Bedrock 预览。\n- AgentCore Runtime 支持 Strands 与 Box。\n\n第二类是增量不足或已用。下列材料已在 12-02 期刊出，本期不重复。\n\n- OpenAI 与 AWS 的 re:Invent 合作、Continuum 供应链预览。\n- AgentCore 车队成本、Agent Registry 车队视图。\n- Eurostat 通胀速报、美联储 FedNow 规则、财政部贴现债。\n\n另有 10 条 AWS 12-02 条目只在供稿流见到标题与时刻。本期未逐页核验，不据以立稿。它们包括 Ops Agent 的网络版预览、FinOps 能力与领域专长。\n\n本期未能访问以下官方入口。AWS What's New 的月度汇总页返回 404，改用官方供稿流。Salesforce 投资者关系页返回 403，改用 SEC EDGAR 的 8-K 附件。\n\nEurostat 的 euro-indicators 入口返回 2022 年旧列表，本期不采用。澳大利亚统计局的最新统计列表页返回 404，其媒体稿连接失败。本期改用国民账户最新发布页。美联储 12-02 无新稿，页面标注 Last Update: December 01, 2026。\n\n## Today's Thesis\n12 月 2 日，三家厂商把同一条线写进条款。代表个人行动的智能体随订阅赠送。代表组织行动的智能体按动作计量。三家都给出了计费起始日。\n\nSalesforce 要求至少提前 30 天书面通知。OpenAI 的 dots 企业版从 2027-01-14 起计费。AWS 的代码变更评审免费到 2027-02-02。稀缺的不是模型能力，是可计量的动作单位。\n\n## Executive Summary\n**计量一侧。** Salesforce 把智能体分成两类。个人智能体代表一个人行动，随版本赠送。组织智能体代表整个组织行动，从第一个动作起计量。内含额度按版本分四档，最高档是最低档的 62.5 倍。\n\n**需求一侧。** OpenAI 发布企业使用研究。窗口为 4 月 20 日至 11 月 22 日。每活跃企业用户的前沿模型周请求数增到 3.5 倍。同一批用户的全部请求数增到 1.4 倍。19 个部门里，能力增长与用量份额增长的相关系数为 0.34。\n\n**部署一侧。** AWS 把 Anthropic 与 OpenAI 模型放进客户自己的数据中心。推理走 Bedrock 接口，Nitro 系统给出零运维访问。Ops Agent 的代码变更风险评审正式可用，分静态分析与验证测试两档。\n\n**财务一侧。** Salesforce 三季度营收 116.30 亿美元，同比增 13%。经营现金流 16.34 亿美元，同比减 29%。自由现金流 14.66 亿美元，同比减 33%。非流动债务从 104.39 亿美元增到 392.95 亿美元。\n\n**宏观一侧。** 澳大利亚三季度实际 GDP 环比增 0.3%，同比增 1.9%。家庭储蓄率从 5.3% 降到 5.1%。统计局写明企业投资增长主要由资本设备进口支撑。\n\n## AI Daily\n### OpenAI 企业使用研究：前沿请求 3.5 倍，相关系数 0.34\nOpenAI 经济研究团队发布《The demand for frontier intelligence》。作者为 Elliott Mokski 与 Suproteem Sarkar。样本是 ChatGPT Business 与 Enterprise 的付费企业用户。\n\n窗口是 2026-04-20 至 2026-11-22。每活跃企业用户的前沿模型周请求数增到 3.5 倍。同一口径下的全部请求数增到 1.4 倍。两个倍数的分母相同，分子不同。\n\n\"前沿模型\"在该文里指大型推理模型。GPT-5.5-Thinking 与 GPT-6-Astra 计入。GPT-5.5-Instant 与 GPT-6-Luna 不计入。研究的三次发布分别是 4 月的 GPT-5.5、7 月的 GPT-5.6 与 9 月初的 GPT-6。\n\n部门差异也给了数字。研究部门的用量份额是平均值的 1.18 倍。覆盖 19 个部门。GDPval 能力增长与用量份额增长的相关系数为 0.34。\n\n这个系数是本条最有用的数字。它说明能力提升只解释用量变化的一小部分。剩下的部分要由工作流程、权限与培训解释。原文未给因果识别，本期也不作因果解读。\n\n原文：OpenAI 经济研究\n\n### dots 进入 Plus：企业版 2027-01-14 起计费\nOpenAI 把 dots 推广到全球 ChatGPT Plus 用户。此前已在 Plus、Pro、Business Standard 与 Business Premium 提供。Enterprise 版默认开启。可用范围扩到欧洲经济区、英国与瑞士。\n\n计费边界写得很清楚。Plus、Pro 与 Business 订阅内含 dots，用量额度临时放宽。Enterprise 版免费到 2027-01-13，2027-01-14 开始计费。由 dots 发起的 Codex 与 ChatGPT Work 任务仍计入既有套餐额度。\n\n支付侧同期上线 ChatGPT Wallet。合作方为 American Express、Chase、Mastercard 与 Visa。范围限美国 Plus 与 Pro 用户。每笔购买都要用户批准。卡片信息对 dots 与商家均不可见。\n\n触达渠道也扩了。用户可在 ChatGPT、Slack、Apple CarPlay 语音里调用。符合条件的 Pro 用户可用 iMessage 与 RCS。OpenAI 另建 dots 隐私中心，并发布系统卡。\n\n原文：OpenAI\n\n### OpenAI 与 Salesforce：插件扩到营销云与收入云\n两家公司宣布扩大合作。增强版 Salesforce 插件进入测试，新增 Marketing Cloud 与 Revenue Cloud 工作流。Sales Cloud 也加了新技能。Tableau 插件现已可用。\n\n采购方向是双向的。Salesforce 向全体开发者与知识工作者提供 ChatGPT Enterprise 与 Codex。OpenAI 模型此前已支撑 Agentforce、Fin、Listen Labs 与 Qualified。双方合作始于 2023 年。\n\nSlack Voice 由 GPT-Live 驱动。GovSlack 要等 Bedrock 的政府区域可用。Salesforce 同时以伙伴与客户身份加入 Daybreak 计划。广告主可用 Salesforce Data 360 衡量 ChatGPT Ads 的转化。\n\n权限留在原系统里。ChatGPT 工作区管理员控制插件访问与写操作。Salesforce 施加已连接账户的权限、业务规则与审批。记录更新要用户在屏幕上确认。\n\n原文：OpenAI\n\n### AWS AI Factories：前沿模型进客户机房\nAWS 宣布在 AI Factories 上提供本地部署的前沿模型。客户可在自己的数据中心运行 Anthropic Claude 与 OpenAI 模型。推理通过 Amazon Bedrock 提供，接口与云上一致。\n\n目标负载是安全、监管与数据主权要求严格的工作。安全表述给到硬件层。AWS Nitro System 对 AWS Trainium 与 NVIDIA GPU 提供零运维访问。任何人包括 AWS 运维与模型提供方都不能访问客户敏感数据。\n\n模型可用范围按地区不同。页面未逐区列出清单。本期不推断中国区可用性。\n\n原文：AWS What's New\n\n### AWS Ops Agent：代码变更风险评审正式可用\nOps Agent 原名 DevOps Agent。其代码变更风险分析能力正式可用。它在部署前评审代码变更对生产环境的风险。判据是学习到的代码依赖关系与应用拓扑。\n\n检查项分三类。可观测性指标与告警是否会被破坏。IAM 与资源策略是否会阻断调用。数据流是否会失败。\n\n评审深度按分支配置。静态分析更快、更便宜。验证测试更深，能确认发现的问题。配置文件是 `.aws-code-review.yaml`。深度也可在对话里或通过 MCP 选择。验证测试环境支持 AWS KMS 客户托管密钥。\n\n计费给了明确日期。2027-02-02 之前不额外收费。之后静态分析与验证测试按两个独立项目计费，费率不同。预览期的 release readiness review 已改名。release testing 自 2026-12-02 起移除。\n\n原文：AWS What's New\n\n## Business Daily\n### Salesforce 三季度：营收增 13%，经营现金流减 29%\nSalesforce 通过 SEC 递交 8-K，附件为三季度业绩新闻稿。季度截至 2026-10-31。总营收 116.30 亿美元，去年同期 102.59 亿美元，同比增 13%。按固定汇率计也是 13%。其中 Informatica 贡献 4.70 亿美元。\n\n订阅与支持收入 111.00 亿美元，同比增 14%。其中 Informatica 贡献 4.54 亿美元。当期剩余履约义务 336 亿美元，同比增 14%，固定汇率增 15%。剩余履约义务总额 653 亿美元，同比增 10%。\n\n利润口径分两套。GAAP 经营利润率 22.8%，非 GAAP 为 36.4%。GAAP 摊薄每股收益 2.47 美元，同比增 13%。非 GAAP 为 4.14 美元，同比增 27%。\n\n现金流与利润方向相反。经营现金流 16.34 亿美元，去年同期 23.16 亿美元，同比减 29%。自由现金流 14.66 亿美元，去年同期 21.77 亿美元，同比减 33%。\n\n资产负债表解释了部分原因。利息支出 4.67 亿美元，去年同期 0.67 亿美元。非流动债务 392.95 亿美元，1 月 31 日为 104.39 亿美元。前九个月发债 248.42 亿美元。\n\n回购规模也给了数字。公司完成 250 亿美元加速股票回购的最终结算。累计回购 1.33 亿股，流通股减少 14%。库存股 596.52 亿美元，1 月 31 日为 322.28 亿美元。季度派息 3.66 亿美元。\n\n智能体用量单列。三季度 AWU 为 72 亿次，年内累计 152 亿次。二季度重述为 40 亿次，一季度 18 亿次。AWU 指平台上智能体与 AI 功能在生产环境执行的离散任务数。\n\n其他运营数字如下。MCP 服务器周调用量环比增超 6 倍。Slackbot 月活超 200 万，环比增 75%。Data 360 摄入 177 万亿条记录，同比增 461%。其中零拷贝摄入 146 万亿条，同比增 873%。\n\n大单结构也在变。新签额超 100 万美元的客户超 220 家，同比增 27%。超 1,000 万美元的 8 家，同比增 167%。Max 版溢价约占 Sales 与 Service Cloud 许可的 6%，环比增约 30%。\n\n指引要分开读。四季度营收 121.4 亿至 122.9 亿美元，同比增 8% 至 10%。全年 462.5 亿至 464.0 亿美元，同比增 11% 至 12%。全年中值上调 0.75 亿美元，固定汇率上调 1.75 亿美元。\n\n利润率指引一处下调一处持平。全年 GAAP 经营利润率下调到 20.0%。非 GAAP 维持 34.3%。资本开支约占营收 1.5%。公司另定 12 月 7 日 11:30（太平洋时间）开变现说明会。\n\n原文：SEC EDGAR 8-K 附件\n\n### Salesforce 智能体计价：四档额度，两种动作单价\nSalesforce 同日发布智能体的计价与打包说明。作者为 Patrick Stokes 与 Rohan Kumar。它把智能体分成两类，边界是代表谁行动。\n\n个人智能体代表一个人行动。Starter、Pro Suite、Enterprise、Unlimited、Core、Advanced 与 Max 版均内含，不额外收费。组织智能体代表整个组织行动，从第一个动作起用 Flex Credits 计量。\n\n内含额度按版本分四档，单位是每用户每月的动作次数。\n\n- Max 与 Agentforce 1 为 12,500 次。\n- Core 与 Advanced 为 5,000 次。\n- Enterprise 与 Unlimited 为 500 次。\n- Starter 与 Pro Suite 为 200 次。\n\n额度在全体持牌用户之间合并计算，每月重置。最高档是最低档的 62.5 倍。\n\n动作单价分两种。标准动作 2 个积分，合 0.01 美元。它指对单个对象的一次增删改查，含元数据。高级动作 20 个积分，合 0.10 美元。它指跨对象操作、触发 Flow 或 Apex、调用业务流程接口。\n\n分类口径里有一条容易漏。一次简单更新若触发记录级 Flow，按高级动作计。单价差 10 倍来自这里，不来自模型大小。\n\nMCP 的四个工具单独说明。Discover 与 Describe 在合理使用范围内始终免费。Dispatch 与只读 Dispatch 计数。失败请求不计数。该计数与既有 API 限额分开跟踪。\n\n公司给了一个用量底数。在 1,000 家最活跃的 MCP 测试客户里，典型用户每月少于 200 次动作。Agentforce、Slackbot、Fin 与 Qualified 不在这个计量表内。\n\n注册成为强制项。智能体注册取代 External Client App。把智能体伪装成普通集成不被允许。Agentic Security 进入每个合格版本。Premium 版含时间线追踪、对话审计与 OpenTelemetry 输出。\n\n时间表逐项列出。计量今天不开始，至少要提前 30 天书面通知。12 月 8 日个人智能体与注册正式可用。既有个人智能体须在 2027-03-08 前完成注册。\n\n12 月 14 日 Salesforce in Claude 计划正式可用。2027-01-21 Premium Agentic Security 计划正式可用。2027 年 2 月组织与合作伙伴智能体计划正式可用。沙箱、临时组织与 Developer Edition 保持免费。点名的合作伙伴是 Anthropic、OpenAI、Microsoft 与 AWS。\n\n原文：Salesforce 定价说明\n\n## Macro Observation\n### 澳大利亚三季度：实际增 0.3%，储蓄率降到 5.1%\n澳大利亚统计局发布 9 月季度国民账户。链式物量参考年为 2024—25 年度。实际 GDP 经季节调整环比增 0.3%。同比增 1.9%。名义 GDP 环比增 2.1%，同比增 5.3%。\n\n分项同比数据如下。人均 GDP 增 0.5%。市场部门增加值增 2.5%。实际国民净可支配收入增 1.5%。\n\n每小时工作产出增 0.6%。实际单位劳动成本降 0.2%。贸易条件环比升 2.3%。家庭储蓄率从 5.3% 降到 5.1%。\n\n统计局对增长的解释逐字如下。季度增长反映温和的家庭消费与放缓的工资增长。企业投资增长强劲，但主要由资本设备进口支撑。\n\n行业面 19 个行业里有 12 个增加值上升。净出口对增长是负贡献。利润由矿业领先。劳动报酬增长在放缓。\n\n前四个季度的环比值可作对照。2025 年 9 月 0.4%，12 月 0.8%。2026 年 3 月 0.3%，6 月 0.5%。本季 0.3% 处在该区间下沿。下次发布定在 2027-03-03。\n\n原文：澳大利亚统计局\n\n### 计量单位不是宏观指标\n本期出现三种新的计数单位。Salesforce 的 AWU 是平台执行的离散任务数。Flex Credits 的动作按对象数与是否触发流程分类。OpenAI 的口径是每活跃用户的周请求数。\n\n三者都由公司定义，也都只覆盖自家平台。它们不能相加，也不能与国民账户口径对接。澳大利亚统计局的每小时工作产出有明确的国民账户定义。智能体动作数没有对应的统计标准。\n\n引用时的取舍是明确的。公司计数可用于同比与环比自比。跨公司比较需要先对齐定义。把它读成生产率提升，本期没有证据。\n\n## Signal Dashboard\n- **额度档位：** Salesforce 内含动作按版本为 12,500、5,000、500、200 次每用户每月。最高档是最低档的 62.5 倍。\n- **动作单价：** 标准动作 2 积分合 0.01 美元。高级动作 20 积分合 0.10 美元。触发记录级 Flow 的简单更新按高级计。\n- **计费起始日：** Salesforce 计量需提前至少 30 天书面通知。dots 企业版 2027-01-14 起计费。Ops Agent 代码评审免费到 2027-02-02。\n- **需求倍数：** OpenAI 窗口内前沿模型周请求增到 3.5 倍，全部请求增到 1.4 倍。19 个部门的相关系数为 0.34。\n- **用量底数：** Salesforce 三季度 AWU 72 亿次，年内累计 152 亿次。MCP 周调用环比增超 6 倍。Data 360 摄入 177 万亿条记录。\n- **现金流缺口：** Salesforce 营收同比增 13%，经营现金流减 29%，自由现金流减 33%。利息支出从 0.67 亿增到 4.67 亿美元。\n- **债务与回购：** 非流动债务 392.95 亿美元，年初 104.39 亿美元。前九个月发债 248.42 亿美元。累计回购 1.33 亿股，流通股减 14%。\n- **宏观数字：** 澳大利亚实际 GDP 环比 0.3%、同比 1.9%。人均同比 0.5%。储蓄率 5.1%，前值 5.3%。贸易条件环比升 2.3%。\n\n## Deep Insight\n本期消息按\"计量单位\"重排，会看到一条清晰的产业动作。三家厂商在同一天把智能体工作的计价单位写成了条款。\n\n**第一件事是定义权。** Salesforce 不只给价格，它先定义什么算一个动作。对单个对象的一次增删改查是标准动作。跨对象操作或触发 Flow 是高级动作。两者单价差 10 倍。\n\n这条分类把定价权放进了平台侧。客户的一次简单更新可能因为触发流程而变成高级动作。客户能否事前判断，取决于它是否读得懂自己的 Flow 依赖。AWS 的静态分析与验证测试两档同理。深度选择权在配置文件里，费率差在账单上。\n\n**第二件事是免费期的作用。** 三家都给了日期，而不是\"稍后公布\"。Salesforce 说计量至少要提前 30 天书面通知。OpenAI 说 Enterprise 免费到 2027-01-13。AWS 说代码评审免费到 2027-02-02。\n\n免费期有两重作用。它把用量做大，也把计费口径锁定。客户在免费期形成的工作流，到期后很难迁移。日期公开的好处是可核对。读者应把这三个日期记进日历，而不是记进印象。\n\n**第三件事是需求证据的强度。** OpenAI 的 3.5 倍与 1.4 倍来自同一批用户。分母相同，分子不同。这说明增量集中在推理档，不是全体使用量普涨。\n\n更有用的是 0.34 这个相关系数。它覆盖 19 个部门，衡量能力增长与用量份额增长的关系。0.34 意味着能力提升只解释一小部分差异。原文未做因果识别，本期也不推断因果。\n\n把这条与计价条款放在一起，结论是谨慎的。厂商在需求尚未被能力充分解释时，先把计量单位定了下来。单位先于需求成熟，这是本期最值得记录的顺序。\n\n**第四件事是现金流的反证。** Salesforce 营收创高，AWU 与 MCP 调用量都在快增。同一份文件里经营现金流减 29%，自由现金流减 33%。利息支出从 0.67 亿增到 4.67 亿美元。\n\n债务从 104.39 亿增到 392.95 亿美元，前九个月发债 248.42 亿美元。回购 1.33 亿股使流通股减少 14%。每股收益增长里有多少来自经营改善，有多少来自股数减少，文件没有拆分。本期也不替它拆。\n\n澳大利亚的数据提供了另一种对照。实际 GDP 环比增 0.3%，企业投资靠进口设备支撑。家庭储蓄率降到 5.1%。增长与储蓄下降同时出现，说明当期消费靠减少储蓄维持。\n\n**本期不做的事。** 没有把 62.5 倍的额度差读成能力差，它只是打包差。没有把 AWU 的 152 亿次读成生产率，它是公司自定义计数。没有把 3.5 倍读成因果结论。也没有把 Salesforce 的每股收益增长全部归因于经营改善。\n\n## Tomorrow Watch\n1. **Salesforce 的 30 天通知何时发出。** 计量今天不开始。关注书面通知的发出日与生效日差。12 月 7 日的变现说明会可能给出首个口径。\n2. **12 月 8 日注册正式可用后的存量迁移。** 既有个人智能体须在 2027-03-08 前注册。关注未注册智能体的处置方式与误判申诉。\n3. **高级动作的实际占比。** 触发 Flow 的简单更新按 20 积分计。关注客户账单里高级动作的比例，以及它与 0.10 美元单价的乘积。\n4. **dots 企业版计费前的用量变化。** 免费期到 2027-01-13。关注临时放宽的额度是否收回，以及 Codex 任务如何与既有套餐额度合并计算。\n5. **Ops Agent 两档费率的公布。** 2027-02-02 后静态分析与验证测试分开计费。关注费率差与验证测试环境的运行成本。\n6. **OpenAI 研究的后续口径。** 关注 0.34 的相关系数是否按部门分层重算。也关注样本是否扩到 ChatGPT Business 与 Enterprise 之外。\n7. **澳大利亚 12 月季度数据。** 下次国民账户发布在 2027-03-03。关注储蓄率是否继续下行，以及进口设备支撑的投资能否延续。\n\n## One Chart\n图取自 Salesforce 12-02 发布的智能体计价说明。四档内含额度按每用户每月的动作次数排列。\n\n- Max 与 Agentforce 1 为 12,500 次。\n- Core 与 Advanced 为 5,000 次。\n- Enterprise 与 Unlimited 为 500 次。\n- Starter 与 Pro Suite 为 200 次。\n\n要看的是跨度，不是均值。最高档与最低档相差 62.5 倍。中间两档相差 10 倍。这个形状说明额度是按版本分层赠送的，不是按用量估算的。\n\n公司给的用量底数可作对照。在 1,000 家最活跃的 MCP 测试客户里，典型用户每月少于 200 次动作。该数字低于最低档额度。多数用户可能用不完内含额度。\n\n这张图不能读成什么。它只覆盖内含额度，不覆盖超额单价。超额部分按标准动作 0.01 美元、高级动作 0.10 美元计。图里没有动作类型这根轴。\n\n额度在全体持牌用户之间合并计算，每月重置。所以人均额度不等于人均可用量。重度用户可以先用掉别人的份额。\n\n渲染器显示的状态是 reported，意思是来源披露的数字。计量尚未开始，生效前至少要有 30 天书面通知。\n\nSalesforce四档内含智能体动作额度相差62.5倍，最低档200次高于典型用户月用量\n\n来源：Salesforce 定价说明。页面结构化披露时刻为 2026-12-02T21:05:00Z，即上海 2026-12-03 05:05。\n\n## Quote of the Day\n> \"The best management is a true science, resting upon clearly defined laws, rules, and principles, as a foundation.\"\n>\n> **中文译文：**\"最好的管理是一门真正的科学，它建立在明确定义的法则、规则与原则之上。\"\n>\n> **白话释义：**管理要靠写清楚的规则，不靠临场判断。规则先定义，动作才能计量。\n>\n> **人物与出处：**弗雷德里克·温斯洛·泰勒（Frederick Winslow Taylor，1856—1915），美国机械工程师，曾任美国机械工程师学会主席。本句出自《科学管理原理》（The Principles of Scientific Management）引言。该书 1911 年首次出版，原文为提交美国机械工程师学会的论文。\n>\n> **须披露的限制：**本句在原文里是第三项写作目的的宾语从句。原句为 \"Third. To prove that the best management is a true science, resting upon clearly defined laws, rules, and principles, as a foundation.\"。本期截取表语部分，并按引文惯例把首字母大写。核验用的是 Internet Archive 的 Harper & Brothers 扫描印本。版权页印 1911 年，题名页印 1913 年。1911 年初版纸本本期未逐页比对。可在Internet Archive 全文定位核对，位置在引言第 7 页。\n>\n> **编辑解读：**泰勒的主张是先把规则写清楚，再谈效率。本期三家厂商做的正是这件事。Salesforce 先定义什么算一个动作，再给积分单价。AWS 先分静态分析与验证测试两档，再定费率。OpenAI 先定义什么算前沿模型，再统计请求倍数。\n>\n> 定义先于计量，计量先于账单。这个顺序在 1911 年是管理主张，在 2026 年是产品条款。差别在于谁来写定义。泰勒写的是工厂的作业规则，厂商写的是自家平台的计费口径。\n>\n> 读者要留意的正是这一点。定义权在平台侧时，客户的成本由平台的分类规则决定。一次简单更新触发 Flow 就按高级动作计，这是本期最具体的例子。泰勒谈的是工厂管理，与智能体计价没有历史关联。上面的推论是本期编辑的用法。\n\n## Action Items\n1. **先给智能体动作分类，再谈预算。** 把自家流程按对象数与是否触发自动化分成两栏。对照 Salesforce 的标准与高级定义，标出哪些更新会触发记录级流程。单价差 10 倍来自分类，不来自模型。分类表要在计量生效前定稿，否则账单来了无从申辩。\n2. **把三个计费日期记进日历。** Salesforce 计量需提前至少 30 天书面通知。dots 企业版 2027-01-14 起计费。Ops Agent 代码评审免费到 2027-02-02。给每个日期设两次提醒，一次在生效前 30 天，一次在前 7 天。免费期形成的工作流到期后很难迁移。\n3. **按人建额度台账，不按部门。** Salesforce 的额度在全体持牌用户间合并计算，每月重置。照此记录每个人的动作数与类型，先看均值与离散度。典型用户每月少于 200 次是厂商给的底数，不能当作自家上限。重度用户会先用掉别人的份额。\n4. **引用公司计数时带上定义。** AWU 指平台上智能体与 AI 功能执行的离散任务数。Flex Credits 的动作按对象数与流程触发分类。OpenAI 的倍数分母是活跃企业用户。记录时同时写下定义、窗口与平台范围。缺一项就不要跨公司比较。\n5. **读业绩稿时把利润与现金流分栏。** 本期 Salesforce 营收增 13%，经营现金流减 29%。按营收、利润率、经营现金流、自由现金流、利息支出、债务余额、股数变化七栏记录。每股收益增长要同时看股数变化。1.33 亿股回购使流通股减少 14%，这一项不能省略。"
+}
