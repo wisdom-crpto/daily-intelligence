@@ -1,0 +1,442 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T07:21:23+08:00",
+  "model": "Qoder",
+  "mode": "model",
+  "thesis": "12 月 9 日的五条主线说的是同一件事：瓶颈换了位置。STRATA 把天气模拟的限制从内存读写搬到矩阵算力，Aurora 把检索排序从应用层搬进数据库，Cloudflare 把网页被发现的门槛从爬虫抓取搬到网络侧记录，OpenAI 把漏洞排查从人力比对搬到模型辅助的二进制分析。企业侧同构：蓝思科技的现金要约拿到国家发改委批准，补充商务备案仍在审查；天顺风能签下约 4.7 亿元海工订单，收入要等项目开工。海关数据里保税物流累计增长 43.6%，一般贸易只增长 14.1%。瓶颈搬迁不等于瓶颈消失。读今天的消息，先问新的限制条件在哪里，再看它有没有确定的生效日。",
+  "summary": "本期窗口为 12-08 07:00:05 至 12-09 07:00:05（上海时间），11 条一手来源，AI 侧 6 条、商业与宏观 5 条。AI 侧：Google 把 Nano Banana 3 接入搜索（上海 12-09 01:00），OpenAI 公开用 Codex 协助分析 Exchange 与 SharePoint 共用的 NemesIIS 缺陷链（上海 12-09 02:00），NVIDIA 发布 STRATA 天气模拟器（自述能效比 SCREAM 高 50 倍以上），AWS 在预览环境支持 Aurora PostgreSQL 19 与 pg_textsearch 的 BM25 排序，Cloudflare 宣布 2027-01-15 起向全部站点开放页面洞察共享。商业与宏观侧：海关总署公布前 11 个月进出口 49.8 万亿元、同比增长 20.8%，保税物流累计增长 43.6%，原油进口量减少 13.7%；蓝思科技收购巨腾国际取得国家发改委批准、补充商务备案仍在审查；天顺风能签 17 套基础桩与导管架订单约 4.7 亿元；央行披露票据市场座谈会。美联储 12 月会议截至截点未公布声明。",
+  "relative_html": "2026/12/2026-12-09/Daily%20Intelligence.html",
+  "topics": [
+    "瓶颈搬迁",
+    "搜索分发",
+    "Nano Banana 3",
+    "AI Mode",
+    "漏洞协调披露",
+    "NemesIIS",
+    "二进制分析",
+    "CISA 通报",
+    "天气模拟器",
+    "STRATA",
+    "能耗效率口径",
+    "内存受限转算力受限",
+    "Aurora PostgreSQL 19",
+    "pg_textsearch",
+    "BM25 排序",
+    "混合检索",
+    "data groups",
+    "Cloudflare 站点洞察",
+    "2027-01-15 生效",
+    "重复爬虫请求",
+    "货物贸易同比",
+    "保税物流增速",
+    "一般贸易增速",
+    "原油实物量口径",
+    "金额与数量分口径",
+    "有条件全面现金要约",
+    "国家发改委批准",
+    "补充商务备案审查",
+    "先决条件豁免",
+    "海工订单",
+    "收入确认待开工",
+    "内部统计未经审计",
+    "票据市场基础设施",
+    "票交所十周年",
+    "美联储议息日程",
+    "SEP 未公布",
+    "官方入口不可达",
+    "美元计价表未取到",
+    "荀子劝学",
+    "善假于物"
+  ],
+  "quote": {
+    "english": "假舆马者，非利足也，而致千里；假舟楫者，非能水也，而绝江河。君子生非异也，善假于物也。",
+    "speaker": "荀况（约公元前 313—前 238），战国末期思想家，后世称荀子",
+    "chinese": "借助车马的人，并不是脚力好，却能到达千里之外。借助船只的人，并不是会游泳，却能渡过江河。君子的天性并没有什么不同，只是善于借助外物。",
+    "source_url": "https://www.quanxue.cn/ct_rujia/xunzi/xunzi01.html"
+  },
+  "markets": [
+    {
+      "name": "进出口总值累计同比",
+      "value": 20.8,
+      "unit": "%",
+      "status": "海关总署公布值，2026 年 1 至 11 月人民币金额同比",
+      "source_url": "http://www.customs.gov.cn/customs/2026-12/08/article_2026120808513927532.html"
+    },
+    {
+      "name": "出口累计同比",
+      "value": 18.1,
+      "unit": "%",
+      "status": "海关总署公布值，累计人民币金额同比",
+      "source_url": "http://www.customs.gov.cn/customs/2026-12/08/article_2026120808513927532.html"
+    },
+    {
+      "name": "进口累计同比",
+      "value": 24.6,
+      "unit": "%",
+      "status": "海关总署公布值，累计人民币金额同比",
+      "source_url": "http://www.customs.gov.cn/customs/2026-12/08/article_2026120808513927532.html"
+    },
+    {
+      "name": "一般贸易累计同比",
+      "value": 14.1,
+      "unit": "%",
+      "status": "海关总署公布值，按贸易方式分的累计金额同比",
+      "source_url": "http://www.customs.gov.cn/customs/2026-12/08/article_2026120808513927532.html"
+    },
+    {
+      "name": "加工贸易累计同比",
+      "value": 29.5,
+      "unit": "%",
+      "status": "海关总署公布值，按贸易方式分的累计金额同比",
+      "source_url": "http://www.customs.gov.cn/customs/2026-12/08/article_2026120808513927532.html"
+    },
+    {
+      "name": "保税物流累计同比",
+      "value": 43.6,
+      "unit": "%",
+      "status": "海关总署公布值，按贸易方式分的累计金额同比",
+      "source_url": "http://www.customs.gov.cn/customs/2026-12/08/article_2026120808513927532.html"
+    },
+    {
+      "name": "东盟贸易累计同比",
+      "value": 24.8,
+      "unit": "%",
+      "status": "海关总署公布值，累计人民币金额同比",
+      "source_url": "http://www.customs.gov.cn/customs/2026-12/08/article_2026120808513927532.html"
+    },
+    {
+      "name": "欧盟贸易累计同比",
+      "value": 8.9,
+      "unit": "%",
+      "status": "海关总署公布值，累计人民币金额同比",
+      "source_url": "http://www.customs.gov.cn/customs/2026-12/08/article_2026120808513927532.html"
+    },
+    {
+      "name": "美国贸易累计同比",
+      "value": 8.6,
+      "unit": "%",
+      "status": "海关总署公布值，累计人民币金额同比",
+      "source_url": "http://www.customs.gov.cn/customs/2026-12/08/article_2026120808513927532.html"
+    },
+    {
+      "name": "一带一路贸易累计同比",
+      "value": 19.4,
+      "unit": "%",
+      "status": "海关总署公布值，对共建一带一路国家累计金额同比",
+      "source_url": "http://www.customs.gov.cn/customs/2026-12/08/article_2026120808513927532.html"
+    },
+    {
+      "name": "机电产品出口累计同比",
+      "value": 25.9,
+      "unit": "%",
+      "status": "海关总署公布值，出口重点商品累计金额同比",
+      "source_url": "http://www.customs.gov.cn/customs/2026-12/08/article_2026120808513927532.html"
+    },
+    {
+      "name": "原油进口数量累计同比",
+      "value": -13.7,
+      "unit": "%",
+      "status": "海关总署公布值，实物量同比，非金额口径",
+      "source_url": "http://www.customs.gov.cn/customs/2026-12/08/article_2026120808513927532.html"
+    },
+    {
+      "name": "11 月进出口单月同比",
+      "value": 27.8,
+      "unit": "%",
+      "status": "海关总署公布值，单月人民币金额同比",
+      "source_url": "http://www.customs.gov.cn/customs/2026-12/08/article_2026120808513927532.html"
+    },
+    {
+      "name": "11 月出口单月同比",
+      "value": 23.4,
+      "unit": "%",
+      "status": "海关总署公布值，单月人民币金额同比",
+      "source_url": "http://www.customs.gov.cn/customs/2026-12/08/article_2026120808513927532.html"
+    },
+    {
+      "name": "11 月进口单月同比",
+      "value": 34.3,
+      "unit": "%",
+      "status": "海关总署公布值，单月人民币金额同比",
+      "source_url": "http://www.customs.gov.cn/customs/2026-12/08/article_2026120808513927532.html"
+    },
+    {
+      "name": "机电产品进口累计同比",
+      "value": 35.8,
+      "unit": "%",
+      "status": "海关总署公布值，进口重点商品累计金额同比",
+      "source_url": "http://www.customs.gov.cn/customs/2026-12/08/article_2026120808513927532.html"
+    },
+    {
+      "name": "进出口总值累计",
+      "value": 49.8,
+      "unit": "万亿元人民币",
+      "status": "海关总署公布值，2026 年 1 至 11 月累计",
+      "source_url": "http://www.customs.gov.cn/customs/2026-12/08/article_2026120808513927532.html"
+    },
+    {
+      "name": "出口累计",
+      "value": 28.87,
+      "unit": "万亿元人民币",
+      "status": "海关总署公布值，2026 年 1 至 11 月累计",
+      "source_url": "http://www.customs.gov.cn/customs/2026-12/08/article_2026120808513927532.html"
+    },
+    {
+      "name": "进口累计",
+      "value": 20.93,
+      "unit": "万亿元人民币",
+      "status": "海关总署公布值，2026 年 1 至 11 月累计",
+      "source_url": "http://www.customs.gov.cn/customs/2026-12/08/article_2026120808513927532.html"
+    },
+    {
+      "name": "11 月进出口总值",
+      "value": 4.99,
+      "unit": "万亿元人民币",
+      "status": "海关总署公布值，单月",
+      "source_url": "http://www.customs.gov.cn/customs/2026-12/08/article_2026120808513927532.html"
+    },
+    {
+      "name": "11 月出口",
+      "value": 2.89,
+      "unit": "万亿元人民币",
+      "status": "海关总署公布值，单月",
+      "source_url": "http://www.customs.gov.cn/customs/2026-12/08/article_2026120808513927532.html"
+    },
+    {
+      "name": "11 月进口",
+      "value": 2.1,
+      "unit": "万亿元人民币",
+      "status": "海关总署公布值，单月",
+      "source_url": "http://www.customs.gov.cn/customs/2026-12/08/article_2026120808513927532.html"
+    },
+    {
+      "name": "一般贸易累计",
+      "value": 29.75,
+      "unit": "万亿元人民币",
+      "status": "海关总署公布值，按贸易方式分",
+      "source_url": "http://www.customs.gov.cn/customs/2026-12/08/article_2026120808513927532.html"
+    },
+    {
+      "name": "加工贸易累计",
+      "value": 10.03,
+      "unit": "万亿元人民币",
+      "status": "海关总署公布值，按贸易方式分",
+      "source_url": "http://www.customs.gov.cn/customs/2026-12/08/article_2026120808513927532.html"
+    },
+    {
+      "name": "保税物流累计",
+      "value": 8.48,
+      "unit": "万亿元人民币",
+      "status": "海关总署公布值，按贸易方式分",
+      "source_url": "http://www.customs.gov.cn/customs/2026-12/08/article_2026120808513927532.html"
+    },
+    {
+      "name": "原油进口累计数量",
+      "value": 4.5,
+      "unit": "亿吨",
+      "status": "海关总署公布值，实物量累计",
+      "source_url": "http://www.customs.gov.cn/customs/2026-12/08/article_2026120808513927532.html"
+    },
+    {
+      "name": "民营企业进出口累计",
+      "value": 28.2,
+      "unit": "万亿元人民币",
+      "status": "海关总署公布值，按外贸主体分",
+      "source_url": "http://www.customs.gov.cn/customs/2026-12/08/article_2026120808513927532.html"
+    },
+    {
+      "name": "天顺风能汕尾红海湾三海工订单金额",
+      "value": 4.7,
+      "unit": "亿元",
+      "status": "公司公告的内部统计口径，未经审计，收入确认待开工进度",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-12-08/1225713106.PDF"
+    },
+    {
+      "name": "中广核汕尾红海湾三规划装机容量",
+      "value": 506.4,
+      "unit": "兆瓦",
+      "status": "公告披露的规划值，项目建设方为中广核新能源投资（汕尾）有限公司",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-12-08/1225713106.PDF"
+    },
+    {
+      "name": "汕尾红海湾三拟装 16.7MW 机组台数",
+      "value": 12,
+      "unit": "台",
+      "status": "公告披露的拟安装数量，公司未中标该部分基础桩",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-12-08/1225713106.PDF"
+    },
+    {
+      "name": "汕尾红海湾三拟装 18MW 机组台数",
+      "value": 17,
+      "unit": "台",
+      "status": "公告披露的拟安装数量，公司承接这 17 台对应的基础桩与导管架",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-12-08/1225713106.PDF"
+    },
+    {
+      "name": "蓝思科技要约已达成或豁免的先决条件数",
+      "value": 4,
+      "unit": "项",
+      "status": "联合公告披露，条件 1、7、10、12 已达成或豁免，其余仍未达成",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-12-08/1225714233.PDF"
+    },
+    {
+      "name": "STRATA 网格间距",
+      "value": 4.9,
+      "unit": "公里",
+      "status": "博客披露的模型设定值",
+      "source_url": "https://developer.nvidia.com/blog/run-global-kilometer-scale-weather-simulations-with-50x-more-energy-efficiency/"
+    },
+    {
+      "name": "STRATA 时间步长",
+      "value": 10,
+      "unit": "分钟",
+      "status": "博客披露的模型设定值",
+      "source_url": "https://developer.nvidia.com/blog/run-global-kilometer-scale-weather-simulations-with-50x-more-energy-efficiency/"
+    },
+    {
+      "name": "STRATA 能耗效率相对 SCREAM 的倍数",
+      "value": 50,
+      "unit": "倍",
+      "status": "博客自述的下限比较值，指能效而非绝对耗电量",
+      "source_url": "https://developer.nvidia.com/blog/run-global-kilometer-scale-weather-simulations-with-50x-more-energy-efficiency/"
+    },
+    {
+      "name": "STRATA 训练用的 SCREAM 输出天数",
+      "value": 17,
+      "unit": "天",
+      "status": "博客披露值，取局部图块构造训练样本",
+      "source_url": "https://developer.nvidia.com/blog/run-global-kilometer-scale-weather-simulations-with-50x-more-energy-efficiency/"
+    },
+    {
+      "name": "STRATA 验证推演时长",
+      "value": 24,
+      "unit": "小时",
+      "status": "博客披露值，公里级结构保留结论的检验区间",
+      "source_url": "https://developer.nvidia.com/blog/run-global-kilometer-scale-weather-simulations-with-50x-more-energy-efficiency/"
+    },
+    {
+      "name": "Cloudflare 试点站点占网络比例",
+      "value": 1,
+      "unit": "%",
+      "status": "博客披露的约数，指参与研究试点的站点份额",
+      "source_url": "https://blog.cloudflare.com/ai-discovery/"
+    },
+    {
+      "name": "Cloudflare 披露的重复具名爬虫请求比例",
+      "value": 30,
+      "unit": "%",
+      "status": "博客披露的 2026 年 11 月下限值，指重复抓取同一份数据",
+      "source_url": "https://blog.cloudflare.com/ai-discovery/"
+    },
+    {
+      "name": "Aurora 预览支持的 PostgreSQL 大版本",
+      "value": 19,
+      "unit": "版",
+      "status": "AWS 条目披露的预览版本号，正式生产版本另待发布",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-postgresql-19-rds-database-preview/"
+    },
+    {
+      "name": "上海票据交易所成立年数",
+      "value": 10,
+      "unit": "年",
+      "status": "央行新闻稿披露的座谈会场合背景值",
+      "source_url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026120819273095979/index.html"
+    }
+  ],
+  "sources": {
+    "ai": [
+      {
+        "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+        "summary": "Google 把自研图像模型 Nano Banana 3 接入搜索的图像创建与编辑入口，列出四项改进，面向已登录且年满 18 岁用户在所有支持 AI Mode 的地区逐步推出。RSS 时间 12-08 17:00 UTC，即上海 12-09 01:00。改进幅度为博客自述。",
+        "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+        "published": "2026-12-09",
+        "source": "Google Blog",
+        "primary": true
+      },
+      {
+        "title": "Scaling a coordinated response to critical vulnerabilities",
+        "summary": "OpenAI 记述用 Codex 分析 Microsoft Exchange Server 与 SharePoint Server 共用的 NemesIIS 缺陷链，与 Searchlight Cyber 联合上报微软并通报 CISA。页面标注 12-08 18:00 UTC，即上海 12-09 02:00。两项测试的前置条件不同。",
+        "url": "https://openai.com/index/vulnerability-response-with-ai",
+        "published": "2026-12-09",
+        "source": "OpenAI",
+        "primary": true
+      },
+      {
+        "title": "Run Global Kilometer-Scale Weather Simulations with 50x More Energy Efficiency",
+        "summary": "NVIDIA 开发者博客介绍 STRATA 自回归三维 AI 天气模拟器，4.9 公里网格、10 分钟步长，把内存受限的求解改写为算力密集的矩阵乘法，自述能效比 SCREAM 高 50 倍以上。RSS 时间戳 2026-12-07T23:18:44Z，即上海 12-08 07:18:44；页面署名 Dec 08, 2026，小时与时区未标。",
+        "url": "https://developer.nvidia.com/blog/run-global-kilometer-scale-weather-simulations-with-50x-more-energy-efficiency/",
+        "published": "2026-12-08",
+        "source": "NVIDIA Developer Blog",
+        "primary": true
+      },
+      {
+        "title": "Amazon Aurora now supports PostgreSQL 19.0 in the Amazon RDS Database Preview Environment",
+        "summary": "AWS 在 RDS 数据库预览环境支持 Aurora PostgreSQL 19.0，含开源扩展 pg_textsearch 带来的 BM25 全文排序，可与 pgvector 在同一条 SQL 内组合，并支持 data groups。条目时间 12-08 17:00 UTC，即上海 12-09 01:00。预览环境不是正式版。",
+        "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-postgresql-19-rds-database-preview/",
+        "published": "2026-12-09",
+        "source": "AWS What's New",
+        "primary": true
+      },
+      {
+        "title": "Making sites using Cloudflare easier to find",
+        "summary": "Cloudflare 称约占其网络 1% 的站点参与试点，OpenAI 因此发现并索引数亿个此前未见过的公开页面；该能力自 2027-01-15 起对全部站点与套餐开放，可用开关关闭。条目时间 12-08 19:06:08Z，即上海 12-09 03:06:08。",
+        "url": "https://blog.cloudflare.com/ai-discovery/",
+        "published": "2026-12-09",
+        "source": "The Cloudflare Blog",
+        "primary": true
+      },
+      {
+        "title": "Amazon Connect Customer supports information extraction for customer emails",
+        "summary": "AWS 更新条目，Amazon Connect Customer 支持从客户邮件抽取字段供客服流程使用。条目时间 12-08 20:15 UTC，即上海 12-09 04:15，属既有产品功能扩展，本期作补充证据。",
+        "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-email-extraction/",
+        "published": "2026-12-09",
+        "source": "AWS What's New",
+        "primary": true
+      }
+    ],
+    "business_macro": [
+      {
+        "title": "前11个月我国货物贸易进出口增长20.8%",
+        "summary": "海关总署公布 2026 年 1 至 11 月货物贸易数据：进出口 49.8 万亿元人民币，增长 20.8%；11 月单月 4.99 万亿元，增长 27.8%；保税物流累计增长 43.6%，原油进口量减少 13.7%。页面标注发布时间 2026-12-08 11:00。美元计价表在本轮抓取中打不开，未引用。",
+        "url": "http://www.customs.gov.cn/customs/2026-12/08/article_2026120808513927532.html",
+        "published": "2026-12-08",
+        "source": "海关总署",
+        "primary": true
+      },
+      {
+        "title": "蓝思科技与巨腾国际联合公告：每月更新资料（有条件全面现金要约进展）",
+        "summary": "公告称就先决条件 8，国家发改委已批准，向国家级主管商务部门提交的补充备案审查仍在进行；条件 10 由要约人豁免，条件 1、7、10、12 已达成或豁免，其余未达成。文件落款香港 2026-12-08，页面只标到日，小时未披露。",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-12-08/1225714233.PDF",
+        "published": "2026-12-08",
+        "source": "巨潮资讯（港交所联合公告）",
+        "primary": true
+      },
+      {
+        "title": "天顺风能：关于签订海工订单的自愿性公告（公告编号 2026-097）",
+        "summary": "公告称全资子公司广东长风签署中广核汕尾红海湾三 17 套风机基础桩及导管架订单约 4.7 亿元，电场规划装机 506.4MW；公司提示收入受开工进度影响且数据为未经审计的内部统计。落款 2026-12-08，小时未披露。",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-12-08/1225713106.PDF",
+        "published": "2026-12-08",
+        "source": "巨潮资讯",
+        "primary": true
+      },
+      {
+        "title": "“十五五”票据市场基础设施建设与高质量发展座谈会在沪召开",
+        "summary": "中国人民银行新闻稿，12 月 8 日上海票据交易所召开成立十周年座谈会，副行长邹澜、上海市副市长贺青出席讲话，要求票据服务中小微企业并强化规范与风险防范。页面标注 2026-12-08 19:33:42。",
+        "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026120819273095979/index.html",
+        "published": "2026-12-08",
+        "source": "中国人民银行",
+        "primary": true
+      },
+      {
+        "title": "上海合作组织开发银行多边磋商第六次会议在巴基斯坦伊斯兰堡举行",
+        "summary": "财政部新闻稿，会议于 12 月 7 日至 8 日在伊斯兰堡举行。页面发布日期 2026-12-08，小时未披露。正文较短，未披露磋商文本要点与参与层级，本期仅作进展记录。",
+        "url": "https://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/202612/t20261208_4006144.htm",
+        "published": "2026-12-08",
+        "source": "财政部",
+        "primary": true
+      }
+    ]
+  },
+  "search_text": "# Daily Intelligence｜2026-12-09\n\n- **新闻研究截止：**2026-12-09 07:00:05（Asia/Shanghai）。窗口为 12-08 07:00:05 至 12-09 07:00:05。\n- **本轮生成时间：**2026-12-09 07:00 之后开始，检索、写稿与校验在同一轮完成。\n\n各来源披露时刻如下，均已换算成上海时间。\n\n- Google 图像模型接入搜索：博客时间 12-08 17:00 UTC，即上海 12-09 01:00。\n- OpenAI 漏洞响应文章：页面时间 12-08 18:00 UTC，即上海 12-09 02:00。\n- NVIDIA STRATA 博客：条目时间 12-07 23:18:44Z，即上海 12-08 07:18:44。\n- AWS Aurora PostgreSQL 19 预览：条目时间 12-08 17:00 UTC，即上海 12-09 01:00。\n- Cloudflare 站点洞察共享：条目时间 12-08 19:06:08Z，即上海 12-09 03:06:08。\n- AWS Amazon Connect 邮件抽取：条目时间 12-08 20:15 UTC，即上海 12-09 04:15。\n- 海关总署前 11 个月外贸数据：页面发布 12-08 11:00，统计期为 2026 年 1 至 11 月与 11 月单月。\n- 蓝思科技与巨腾国际联合公告：文件日期 12-08，小时未披露。\n- 天顺风能海工订单公告：文件日期 12-08，小时未披露。\n- 中国人民银行票据座谈会：页面时间 12-08 19:33:42，会议 12-08。\n- 财政部上合组织开发银行磋商：页面日期 12-08，会议 12-07 至 12-08。\n\n六条英文一手来源给到分钟级时刻。五条中文一手来源里，海关与央行给到分钟，其余两份公告只到日期。\n\n本期与前一刊期的区别：已完整阅读 12-08 与 12-07 两期正文、thesis、核心事件与全部来源 URL。\n本期 11 条来源链接与这两期无交集，标题无重复。新增事实包括海关 12-08 11:00 首次发布的外贸数据、\n蓝思 12 月月度进展（上一次为 11-06）、天顺新签海工订单、央行票据座谈会，以及六条 AI 侧公告。\n\n关键词：瓶颈搬迁、STRATA、4.9 公里网格、10 分钟步长、50 倍能效、pg_textsearch、BM25、混合检索、\ndata groups、Nano Banana 3、AI Mode、NemesIIS、Codex、二进制分析、CISA、Searchlight Cyber、\nCloudflare 站点洞察、2027-01-15、爬虫重复请求、货物贸易 49.8 万亿元、同比 20.8%、保税物流 43.6%、\n原油进口量 4.5 亿吨、减少 13.7%、蓝思科技、巨腾国际、全面现金要约、国家发改委、补充商务备案、\n先决条件 1、7、10、12、天顺风能、广东长风、汕尾红海湾三、506.4MW、4.7 亿元、未经审计、\n票据市场、上海票据交易所、邹澜、贺青、上合组织开发银行、伊斯兰堡、美联储 12 月会议、SEP、\n荀子、劝学、善假于物、口径区分、生效日与披露日。\n\n限制说明：huggingface.co、meta.ai、x.ai、mistral.ai 与多个开发者文档站请求超时；\ntsmc.com、census.gov、bls.gov、imf.org、oecd.org、opec.org 返回 403；\ncustoms.gov.cn 列表页返回 412，正文页需带 Referer 才打开，美元计价表未取得。\n美联储 12 月会议截至截点尚未公布声明。STRATA 的 50 倍为厂商自述能效比较值。"
+}
