@@ -1,0 +1,806 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T07:22:37+08:00",
+  "model": "Qoder",
+  "mode": "model",
+  "thesis": "今天六条主线给出的数字，测的不是同一层。马自达前脸方案把局部指标改善 12.8%，马自达复算整车后发现风阻上升。OpenAI 单次请求电耗中位 0.33 瓦时，均值 2.9 瓦时。11 月中国工业出厂价格同比涨 5.3%，消费价格只涨 0.6%。美联储把政策利率上调 25 个基点至 4% 至 4-1/4%，同时把 2027 年利率中位数从 4.1 上修到 4.6。NVIDIA 一次作业里 512 个进程中有 8 个配错，整作业慢 30%。比较之前先问这个数字测的是哪一层，是局部还是整体、单条还是全量、上游还是下游。层级错了，结论就跟着错。",
+  "summary": "本期窗口为 12-09 07:00:16 至 12-10 07:00:16（上海时间），18 条一手来源，AI 侧 5 条、商业与宏观 13 条。宏观侧：美联储把联邦基金利率目标区间上调 25 个基点至 4% 至 4-1/4%，声明以 12 对 0 通过，超额准备金利率 4.15%、一级信贷利率 4.25% 均自 12-10 生效；12 月 SEP 把 2027 年末利率中位数从 4.1 抬到 4.6，2026 年 GDP 增速中位数从 2.3 上调到 2.9。国家统计局公布 11 月 CPI 同比涨 0.6%、PPI 出厂同比涨 5.3%、购进涨 8.4%，采掘涨 22.8% 而加工只涨 3.0%。商业侧：工商银行、农业银行、中国人保同夜披露定增注册获批，三份募集说明书上限合计 2,750 亿元；财政部在港发行 90 亿元人民币国债，认购 3.59 倍。AI 侧：谷歌向 Ultra 订阅者开放第三方编码代理调用 Gemini 4 的试点，OpenAI 公布马自达多智能体设计记录与单次请求水电耗研究，Cloudflare 更新开源安全审计技能，NVIDIA 说明 NCCL 2.32 的运行时诊断。",
+  "relative_html": "2026/12/2026-12-10/Daily%20Intelligence.html",
+  "topics": [
+    "数字测的是哪一层",
+    "局部指标与整车结果",
+    "12.8% 局部改善",
+    "整车风阻上升",
+    "仿真与风洞分级",
+    "DrivAerML",
+    "代理模型误差",
+    "中位数与均值",
+    "右偏分布",
+    "现场水与上游水",
+    "美国站点口径",
+    "安全审计技能开销",
+    "修共同规则而非单条路径",
+    "Log4Shell",
+    "NCCL 2.32",
+    "运行时诊断",
+    "带宽校验",
+    "配置漂移",
+    "少数节点拖慢整作业",
+    "Gemini 4 试点",
+    "第三方编码代理",
+    "推理权限边界",
+    "2027-01-09 到期",
+    "联邦基金利率上调",
+    "12 对 0 表决",
+    "充足准备金",
+    "SEP 中位数",
+    "2027 年利率路径上修",
+    "生效日与披露日",
+    "CPI 与 PPI 裂口",
+    "购进涨得出厂涨得少",
+    "采掘与加工分层",
+    "定增注册批复",
+    "核心一级资本补充",
+    "财政部作为认购方",
+    "募集上限不等于募足",
+    "在港人民币国债",
+    "认购倍数",
+    "庄子秋水",
+    "官方入口不可达"
+  ],
+  "quote": {
+    "english": "井蛙不可以语于海者，拘于虚也；夏虫不可以语于冰者，笃于时也；曲士不可以语于道者，束于教也。",
+    "speaker": "庄周（约公元前 363—前 263），战国时期思想家，《庄子》一书的主要作者",
+    "chinese": "对井里的青蛙谈不上海，因为它被住处限制。对夏天的虫子谈不上冰，因为它被时令固着。对乡里的书生谈不上大道，因为他被所受的教育束缚。",
+    "source_url": "https://www.quanxue.cn/ct_daojia/zhuangzi/zhuangzi17.html"
+  },
+  "markets": [
+    {
+      "name": "联邦基金利率目标区间上限",
+      "value": 4.25,
+      "unit": "%",
+      "status": "美联储声明公布值，上调 25 个基点后的区间上限",
+      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+    },
+    {
+      "name": "本次利率调整幅度",
+      "value": 0.25,
+      "unit": "个百分点",
+      "status": "声明公布值，上调",
+      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+    },
+    {
+      "name": "声明表决同意票数",
+      "value": 12,
+      "unit": "票",
+      "status": "声明原文表述为 12 对 0 通过",
+      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+    },
+    {
+      "name": "2026 年实际 GDP 增速预测中位数",
+      "value": 2.9,
+      "unit": "%",
+      "status": "12 月 SEP 中位数，9 月为 2.3，按 fourth quarter 对 fourth quarter 计",
+      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm"
+    },
+    {
+      "name": "2027 年实际 GDP 增速预测中位数",
+      "value": 2.5,
+      "unit": "%",
+      "status": "12 月 SEP 中位数，9 月为 2.4",
+      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm"
+    },
+    {
+      "name": "2026 年失业率预测中位数",
+      "value": 4.1,
+      "unit": "%",
+      "status": "12 月 SEP 中位数，取当年 fourth quarter 均值",
+      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm"
+    },
+    {
+      "name": "2027 年失业率预测中位数",
+      "value": 4.2,
+      "unit": "%",
+      "status": "12 月 SEP 中位数，9 月为 4.1",
+      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm"
+    },
+    {
+      "name": "2026 年 PCE 通胀预测中位数",
+      "value": 3.7,
+      "unit": "%",
+      "status": "12 月 SEP 中位数，9 月同为 3.7",
+      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm"
+    },
+    {
+      "name": "2027 年 PCE 通胀预测中位数",
+      "value": 2.4,
+      "unit": "%",
+      "status": "12 月 SEP 中位数，9 月为 2.3",
+      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm"
+    },
+    {
+      "name": "2026 年核心 PCE 通胀预测中位数",
+      "value": 3.3,
+      "unit": "%",
+      "status": "12 月 SEP 中位数，9 月为 3.4",
+      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm"
+    },
+    {
+      "name": "2027 年核心 PCE 通胀预测中位数",
+      "value": 2.7,
+      "unit": "%",
+      "status": "12 月 SEP 中位数，9 月为 2.5",
+      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm"
+    },
+    {
+      "name": "2026 年末联邦基金利率预测中位数",
+      "value": 4.1,
+      "unit": "%",
+      "status": "12 月 SEP 中位数，口径为当年年末合适目标区间中点",
+      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm"
+    },
+    {
+      "name": "2027 年末联邦基金利率预测中位数",
+      "value": 4.6,
+      "unit": "%",
+      "status": "12 月 SEP 中位数，9 月为 4.1，口径为年末合适目标区间中点",
+      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm"
+    },
+    {
+      "name": "2028 年末联邦基金利率预测中位数",
+      "value": 4.1,
+      "unit": "%",
+      "status": "12 月 SEP 中位数，9 月为 3.9",
+      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm"
+    },
+    {
+      "name": "长期联邦基金利率预测中位数",
+      "value": 3.4,
+      "unit": "%",
+      "status": "12 月 SEP 中位数，9 月为 3.2",
+      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm"
+    },
+    {
+      "name": "提交预测的参与者人数",
+      "value": 18,
+      "unit": "位",
+      "status": "SEP 表 1 注披露，其中 1 位未提交 2028 与 2029 年数据",
+      "source_url": "https://www.federalreserve.gov/monetarypolicy/files/fomcprojtabl20261209.pdf"
+    },
+    {
+      "name": "超额准备金利率",
+      "value": 4.15,
+      "unit": "%",
+      "status": "操作说明公布值，生效日 2026-12-10",
+      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm"
+    },
+    {
+      "name": "一级信贷利率",
+      "value": 4.25,
+      "unit": "%",
+      "status": "操作说明公布值，生效日 2026-12-10",
+      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm"
+    },
+    {
+      "name": "常备隔夜回购利率",
+      "value": 4.25,
+      "unit": "%",
+      "status": "操作说明公布值",
+      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm"
+    },
+    {
+      "name": "常备隔夜逆回购利率",
+      "value": 4.0,
+      "unit": "%",
+      "status": "操作说明公布值",
+      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm"
+    },
+    {
+      "name": "常备隔夜逆回购单一对手方每日上限",
+      "value": 1600,
+      "unit": "亿美元",
+      "status": "操作说明公布值",
+      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm"
+    },
+    {
+      "name": "居民消费价格同比",
+      "value": 0.6,
+      "unit": "%",
+      "status": "统计局公布值，2026 年 11 月",
+      "source_url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261209_1966050.html"
+    },
+    {
+      "name": "居民消费价格环比",
+      "value": -0.2,
+      "unit": "%",
+      "status": "统计局公布值，2026 年 11 月",
+      "source_url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261209_1966050.html"
+    },
+    {
+      "name": "核心 CPI 同比",
+      "value": 0.8,
+      "unit": "%",
+      "status": "统计局公布值，剔除食品与能源",
+      "source_url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261209_1966050.html"
+    },
+    {
+      "name": "食品价格同比",
+      "value": -3.7,
+      "unit": "%",
+      "status": "统计局公布值，2026 年 11 月",
+      "source_url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261209_1966050.html"
+    },
+    {
+      "name": "鲜菜价格同比",
+      "value": -23.6,
+      "unit": "%",
+      "status": "统计局公布值，影响总水平约 0.47 个百分点",
+      "source_url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261209_1966050.html"
+    },
+    {
+      "name": "服务价格同比",
+      "value": 1.0,
+      "unit": "%",
+      "status": "统计局公布值，2026 年 11 月",
+      "source_url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261209_1966050.html"
+    },
+    {
+      "name": "CPI 累计平均同比",
+      "value": 0.9,
+      "unit": "%",
+      "status": "统计局公布值，2026 年 1 至 11 月平均",
+      "source_url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261209_1966050.html"
+    },
+    {
+      "name": "采掘工业出厂价格同比",
+      "value": 22.8,
+      "unit": "%",
+      "status": "统计局公布值，出厂价格分类",
+      "source_url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261209_1966049.html"
+    },
+    {
+      "name": "购进燃料动力价格同比",
+      "value": 21.8,
+      "unit": "%",
+      "status": "统计局公布值，购进价格分类",
+      "source_url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261209_1966049.html"
+    },
+    {
+      "name": "购进化工原料价格同比",
+      "value": 19.0,
+      "unit": "%",
+      "status": "统计局公布值，购进价格分类",
+      "source_url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261209_1966049.html"
+    },
+    {
+      "name": "购进有色金属材料及电线价格同比",
+      "value": 12.6,
+      "unit": "%",
+      "status": "统计局公布值，购进价格分类",
+      "source_url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261209_1966049.html"
+    },
+    {
+      "name": "原材料工业出厂价格同比",
+      "value": 11.6,
+      "unit": "%",
+      "status": "统计局公布值，出厂价格分类",
+      "source_url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261209_1966049.html"
+    },
+    {
+      "name": "购进价格总水平同比",
+      "value": 8.4,
+      "unit": "%",
+      "status": "统计局公布值，企业买入成本口径",
+      "source_url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261209_1966049.html"
+    },
+    {
+      "name": "购进纺织原料价格同比",
+      "value": 5.9,
+      "unit": "%",
+      "status": "统计局公布值，购进价格分类",
+      "source_url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261209_1966049.html"
+    },
+    {
+      "name": "出厂价格总水平同比",
+      "value": 5.3,
+      "unit": "%",
+      "status": "统计局公布值，企业卖出价格口径",
+      "source_url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261209_1966049.html"
+    },
+    {
+      "name": "生产资料出厂价格同比",
+      "value": 6.8,
+      "unit": "%",
+      "status": "统计局公布值，出厂价格分类",
+      "source_url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261209_1966049.html"
+    },
+    {
+      "name": "加工工业出厂价格同比",
+      "value": 3.0,
+      "unit": "%",
+      "status": "统计局公布值，出厂价格分类",
+      "source_url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261209_1966049.html"
+    },
+    {
+      "name": "生活资料出厂价格同比",
+      "value": -0.4,
+      "unit": "%",
+      "status": "统计局公布值，出厂价格中面向消费的部分",
+      "source_url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261209_1966049.html"
+    },
+    {
+      "name": "购进建筑材料及非金属价格同比",
+      "value": -1.0,
+      "unit": "%",
+      "status": "统计局公布值，购进价格分类",
+      "source_url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261209_1966049.html"
+    },
+    {
+      "name": "购进黑色金属材料价格同比",
+      "value": -1.6,
+      "unit": "%",
+      "status": "统计局公布值，购进价格分类",
+      "source_url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261209_1966049.html"
+    },
+    {
+      "name": "出厂价格环比",
+      "value": -0.3,
+      "unit": "%",
+      "status": "统计局公布值，2026 年 11 月",
+      "source_url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261209_1966049.html"
+    },
+    {
+      "name": "购进价格环比",
+      "value": 0.4,
+      "unit": "%",
+      "status": "统计局公布值，2026 年 11 月",
+      "source_url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261209_1966049.html"
+    },
+    {
+      "name": "煤炭开采和洗选业出厂价格同比",
+      "value": 29.9,
+      "unit": "%",
+      "status": "统计局公布值，行业分类",
+      "source_url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261209_1966049.html"
+    },
+    {
+      "name": "石油和天然气开采业出厂价格同比",
+      "value": 29.8,
+      "unit": "%",
+      "status": "统计局公布值，行业分类，环比下降 6.3%",
+      "source_url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261209_1966049.html"
+    },
+    {
+      "name": "石油煤炭及其他燃料加工业出厂价格同比",
+      "value": 32.0,
+      "unit": "%",
+      "status": "统计局公布值，行业分类",
+      "source_url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261209_1966049.html"
+    },
+    {
+      "name": "财政部在港人民币国债发行额",
+      "value": 90,
+      "unit": "亿元人民币",
+      "status": "财政部新闻稿公布值，2026 年第六期",
+      "source_url": "https://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/202612/t20261209_4006166.htm"
+    },
+    {
+      "name": "在港人民币国债认购倍数",
+      "value": 3.59,
+      "unit": "倍",
+      "status": "财政部新闻稿公布值",
+      "source_url": "https://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/202612/t20261209_4006166.htm"
+    },
+    {
+      "name": "2 年期国债票面利率",
+      "value": 1.18,
+      "unit": "%",
+      "status": "财政部新闻稿公布值，发行额 30 亿元",
+      "source_url": "https://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/202612/t20261209_4006166.htm"
+    },
+    {
+      "name": "3 年期国债票面利率",
+      "value": 1.2,
+      "unit": "%",
+      "status": "财政部新闻稿公布值，发行额 30 亿元",
+      "source_url": "https://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/202612/t20261209_4006166.htm"
+    },
+    {
+      "name": "5 年期国债票面利率",
+      "value": 1.31,
+      "unit": "%",
+      "status": "财政部新闻稿公布值，发行额 20 亿元",
+      "source_url": "https://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/202612/t20261209_4006166.htm"
+    },
+    {
+      "name": "15 年期国债票面利率",
+      "value": 1.83,
+      "unit": "%",
+      "status": "财政部新闻稿公布值，发行额 10 亿元",
+      "source_url": "https://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/202612/t20261209_4006166.htm"
+    },
+    {
+      "name": "工商银行定增募集资金上限",
+      "value": 1000,
+      "unit": "亿元人民币",
+      "status": "募集说明书（注册稿）披露值，扣除发行费用后全部用于补充核心一级资本",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-12-10/1225717518.PDF"
+    },
+    {
+      "name": "农业银行定增募集资金上限",
+      "value": 1600,
+      "unit": "亿元人民币",
+      "status": "募集说明书（注册稿）披露值，发行数量不超过发行前总股本 15%",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-12-10/1225717508.PDF"
+    },
+    {
+      "name": "中国人保定增募集资金上限",
+      "value": 150,
+      "unit": "亿元人民币",
+      "status": "募集说明书（注册稿）披露值，发行对象为财政部",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-12-10/1225717552.PDF"
+    },
+    {
+      "name": "三家机构定增上限合计",
+      "value": 2750,
+      "unit": "亿元人民币",
+      "status": "三份募集说明书上限相加，属于本文计算，不是已募足金额",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-12-10/1225717516.PDF"
+    },
+    {
+      "name": "注册批复有效期",
+      "value": 12,
+      "unit": "个月",
+      "status": "批复原文，自同意注册之日起计",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-12-10/1225717516.PDF"
+    },
+    {
+      "name": "农业银行普通股股份总数",
+      "value": 349983033873,
+      "unit": "股",
+      "status": "募集说明书写明的截至 2026 年 6 月 30 日登记数",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-12-10/1225717508.PDF"
+    },
+    {
+      "name": "单次请求电耗中位数",
+      "value": 0.33,
+      "unit": "%",
+      "status": "OpenAI 研究公布值，2026 年 7 月真实请求",
+      "source_url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
+    },
+    {
+      "name": "单次请求电耗均值",
+      "value": 2.9,
+      "unit": "%",
+      "status": "OpenAI 研究公布值，文中说明均值可高于第 90 分位",
+      "source_url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
+    },
+    {
+      "name": "单次请求电耗第 90 分位",
+      "value": 2.7,
+      "unit": "%",
+      "status": "OpenAI 研究公布值",
+      "source_url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
+    },
+    {
+      "name": "单次请求数据中心现场用水中位数",
+      "value": 0.002,
+      "unit": "毫升",
+      "status": "OpenAI 研究公布值，园区计量口径",
+      "source_url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
+    },
+    {
+      "name": "单次请求数据中心现场用水均值",
+      "value": 0.97,
+      "unit": "毫升",
+      "status": "OpenAI 研究公布值，园区计量口径",
+      "source_url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
+    },
+    {
+      "name": "单次请求发电耗水中位数",
+      "value": 0.91,
+      "unit": "毫升",
+      "status": "OpenAI 研究公布值，仅覆盖美国站点",
+      "source_url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
+    },
+    {
+      "name": "单次请求碳排放中位数",
+      "value": 0.15,
+      "unit": "克二氧化碳当量",
+      "status": "OpenAI 研究公布值，仅覆盖美国站点",
+      "source_url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
+    },
+    {
+      "name": "半升瓶装水等价中位查询次数",
+      "value": 250000,
+      "unit": "次",
+      "status": "OpenAI 研究公布值，按中位数换算",
+      "source_url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
+    },
+    {
+      "name": "前脸方案局部总压亏缺改善幅度",
+      "value": 12.8,
+      "unit": "%",
+      "status": "OpenAI 文章披露的仿真比较值，低于基准",
+      "source_url": "https://openai.com/index/mazda-openai-automotive-design-astra"
+    },
+    {
+      "name": "联合设计整车风阻降幅估算",
+      "value": 9.3,
+      "unit": "%",
+      "status": "OpenAI 文章披露的 OpenFOAM 仿真估算值，低于基准",
+      "source_url": "https://openai.com/index/mazda-openai-automotive-design-astra"
+    },
+    {
+      "name": "主动搜索预测的整车风阻降幅",
+      "value": 8.0,
+      "unit": "%",
+      "status": "OpenAI 文章披露的代理模型预测值",
+      "source_url": "https://openai.com/index/mazda-openai-automotive-design-astra"
+    },
+    {
+      "name": "代理模型零样本平均误差",
+      "value": 5.7,
+      "unit": "%",
+      "status": "OpenAI 文章披露值，基准数据集 DrivAerML",
+      "source_url": "https://openai.com/index/mazda-openai-automotive-design-astra"
+    },
+    {
+      "name": "代理模型用 67 辆车训练后的平均误差",
+      "value": 1.14,
+      "unit": "%",
+      "status": "OpenAI 文章披露值，基准数据集 DrivAerML",
+      "source_url": "https://openai.com/index/mazda-openai-automotive-design-astra"
+    },
+    {
+      "name": "代理模型用 400 辆车训练后的平均误差",
+      "value": 0.95,
+      "unit": "%",
+      "status": "OpenAI 文章披露值，基准数据集 DrivAerML",
+      "source_url": "https://openai.com/index/mazda-openai-automotive-design-astra"
+    },
+    {
+      "name": "四小时主动搜索完成的设计尝试次数",
+      "value": 1200,
+      "unit": "次",
+      "status": "OpenAI 文章披露的下限值，原文表述为 1,200 余次",
+      "source_url": "https://openai.com/index/mazda-openai-automotive-design-astra"
+    },
+    {
+      "name": "前脸环节的耗时",
+      "value": 24,
+      "unit": "小时",
+      "status": "OpenAI 文章披露的约数，产出数十个方案",
+      "source_url": "https://openai.com/index/mazda-openai-automotive-design-astra"
+    },
+    {
+      "name": "DrivAerML 基准数据集的仿真次数",
+      "value": 500,
+      "unit": "次",
+      "status": "文章引用的公开数据集规模，Ashton 等 2024",
+      "source_url": "https://openai.com/index/mazda-openai-automotive-design-astra"
+    },
+    {
+      "name": "安全审计技能 GitHub 星标数",
+      "value": 80000,
+      "unit": "颗",
+      "status": "Cloudflare 博客自述的下限值，原文表述为超过 8 万",
+      "source_url": "https://blog.cloudflare.com/new-security-audit-skill/"
+    },
+    {
+      "name": "一次典型服务审计模型开销下限",
+      "value": 15,
+      "unit": "美元",
+      "status": "Cloudflare 博客自述区间的一端",
+      "source_url": "https://blog.cloudflare.com/new-security-audit-skill/"
+    },
+    {
+      "name": "一次典型服务审计模型开销上限",
+      "value": 100,
+      "unit": "美元",
+      "status": "Cloudflare 博客自述区间的一端",
+      "source_url": "https://blog.cloudflare.com/new-security-audit-skill/"
+    },
+    {
+      "name": "单个节点配置错误导致的整作业减速",
+      "value": 30,
+      "unit": "%",
+      "status": "NVIDIA 博客披露的实测比较值，作业规模为 512 个 rank",
+      "source_url": "https://developer.nvidia.com/blog/solve-nccl-communication-issues-faster-with-runtime-diagnostics/"
+    },
+    {
+      "name": "NVIDIA 案例中的异常 rank 数量",
+      "value": 8,
+      "unit": "个",
+      "status": "博客披露值，504 至 511 号 rank 未设预期网卡变量",
+      "source_url": "https://developer.nvidia.com/blog/solve-nccl-communication-issues-faster-with-runtime-diagnostics/"
+    },
+    {
+      "name": "异常 rank 的带宽",
+      "value": 136.1,
+      "unit": "%",
+      "status": "博客披露值，单位 Gbit/s",
+      "source_url": "https://developer.nvidia.com/blog/solve-nccl-communication-issues-faster-with-runtime-diagnostics/"
+    },
+    {
+      "name": "同作业带宽中位数",
+      "value": 440.0,
+      "unit": "%",
+      "status": "博客披露值，单位 Gbit/s",
+      "source_url": "https://developer.nvidia.com/blog/solve-nccl-communication-issues-faster-with-runtime-diagnostics/"
+    },
+    {
+      "name": "加入带宽校验的 NCCL 版本",
+      "value": 2.32,
+      "unit": "版",
+      "status": "博客披露的版本号",
+      "source_url": "https://developer.nvidia.com/blog/solve-nccl-communication-issues-faster-with-runtime-diagnostics/"
+    },
+    {
+      "name": "试点名单内的第三方编码代理数量",
+      "value": 7,
+      "unit": "家",
+      "status": "谷歌博客列出的名单计数，试点到 2027-01-09 结束",
+      "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+    },
+    {
+      "name": "试点解锁的模型数量",
+      "value": 4,
+      "unit": "款",
+      "status": "谷歌博客列出的模型计数",
+      "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+    }
+  ],
+  "sources": {
+    "ai": [
+      {
+        "title": "Gemini 4 models in eligible third-party coding agents with Google AI Ultra",
+        "summary": "谷歌博客称 Google AI Ultra 订阅者获得单独月度额度，可在 Amp、OpenCode 等 7 家第三方编码代理里调用四款 Gemini 4 系列模型，试点到 2027-01-09 结束。连接只授予推理权限。RSS 时间 12-09 22:30 UTC，即上海 12-10 06:30。",
+        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+        "published": "2026-12-10",
+        "source": "Google Blog",
+        "primary": true
+      },
+      {
+        "title": "Mazda turns vehicle design problems into multi-agent workflows",
+        "summary": "OpenAI 记述马自达用多智能体流程做车身与整车设计。前脸局部总压亏缺改善 12.8%，马自达复算整车后风阻上升。整车联合设计估算风阻下降 9.3%。数字来自仿真，未见风洞结果。页面 12-09 16:00 UTC，即上海 12-10 00:00。",
+        "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+        "published": "2026-12-10",
+        "source": "OpenAI",
+        "primary": true
+      },
+      {
+        "title": "How much water and electricity does AI use?",
+        "summary": "OpenAI 公布 2026 年 7 月真实请求的单次资源消耗：电耗中位 0.33 瓦时、均值 2.9 瓦时；数据中心现场用水中位 0.002 毫升；美国站点发电耗水中位 0.91 毫升。上游水与排放只覆盖美国。页面 12-09 09:00 UTC，即上海 12-09 17:00。",
+        "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+        "published": "2026-12-09",
+        "source": "OpenAI",
+        "primary": true
+      },
+      {
+        "title": "The new security audit skill: cheaper, faster, and more thorough",
+        "summary": "Cloudflare 更新开源安全审计技能，称仓库星标超过 8 万，新版运行在使用者已有的前沿模型上，一次典型服务的完整审计模型开销约 15 至 100 美元。结构化数据标注 12-09 20:27 UTC，即上海 12-10 04:27。开销为博客自述。",
+        "url": "https://blog.cloudflare.com/new-security-audit-skill/",
+        "published": "2026-12-10",
+        "source": "The Cloudflare Blog",
+        "primary": true
+      },
+      {
+        "title": "Solve NCCL Communication Issues Faster with Runtime Diagnostics",
+        "summary": "NVIDIA 开发者博客说明 NCCL 2.32 增加带宽校验与 RAS 异步检查，覆盖 PCIe、Xid、SXid、驱动版本与链路一致性。两个案例中，8 个 rank 的配置问题使整作业慢 30%。博客 12-09 18:09 UTC，即上海 12-10 02:09。",
+        "url": "https://developer.nvidia.com/blog/solve-nccl-communication-issues-faster-with-runtime-diagnostics/",
+        "published": "2026-12-10",
+        "source": "NVIDIA Developer Blog",
+        "primary": true
+      }
+    ],
+    "business_macro": [
+      {
+        "title": "Federal Reserve issues FOMC statement",
+        "summary": "美联储声明称以 12 对 0 通过，把联邦基金利率目标区间上调 1/4 个百分点至 4% 至 4-1/4%，继续维持充足准备金政策，并称通胀仍处偏高水平。标注 12-09 14:00 EST 发布，即上海 12-10 03:00。",
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+        "published": "2026-12-10",
+        "source": "Federal Reserve",
+        "primary": true
+      },
+      {
+        "title": "Federal Reserve issues statement on implementation of monetary policy",
+        "summary": "操作说明把超额准备金利率上调至 4.15%、一级信贷利率上调至 4.25%，两者生效日均为 2026-12-10；常备隔夜逆回购利率 4.0%，单一对手方每日上限 1,600 亿美元。同为上海 12-10 03:00 发布。",
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm",
+        "published": "2026-12-10",
+        "source": "Federal Reserve",
+        "primary": true
+      },
+      {
+        "title": "Federal Reserve issues economic projections from the December 8-9 FOMC meeting",
+        "summary": "美联储发布 12 月经济预测摘要表。2027 年末联邦基金利率中位数从 9 月的 4.1 上调至 4.6，2027 年核心 PCE 通胀中位数从 2.5 调到 2.7，2026 年 GDP 增速中位数从 2.3 上调到 2.9。18 位参与者提交预测。表 1 全文见所附 PDF。",
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+        "published": "2026-12-10",
+        "source": "Federal Reserve",
+        "primary": true
+      },
+      {
+        "title": "2026年11月份居民消费价格同比上涨0.6%",
+        "summary": "国家统计局公布 2026 年 11 月居民消费价格：同比涨 0.6%、环比降 0.2%，1 至 11 月平均涨 0.9%；核心 CPI 同比涨 0.8%；鲜菜下降 23.6%，食品下降 3.7%。页面标注 12-09 09:30 发布。",
+        "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261209_1966050.html",
+        "published": "2026-12-09",
+        "source": "国家统计局",
+        "primary": true
+      },
+      {
+        "title": "2026年11月份工业生产者出厂价格同比上涨5.3%",
+        "summary": "国家统计局公布 2026 年 11 月工业生产者价格：出厂同比涨 5.3%、环比降 0.3%；购进同比涨 8.4%、环比涨 0.4%；采掘工业涨 22.8%，加工工业只涨 3.0%，生活资料下降 0.4%。页面标注 12-09 09:30 发布。",
+        "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261209_1966049.html",
+        "published": "2026-12-09",
+        "source": "国家统计局",
+        "primary": true
+      },
+      {
+        "title": "财政部在香港成功发行2026年第六期90亿元人民币国债",
+        "summary": "财政部新闻稿称 12 月 9 日在港面向机构投资者发行 90 亿元人民币国债，认购倍数 3.59 倍；2 年期 30 亿元 @1.18%，3 年期 30 亿元 @1.20%，5 年期 20 亿元 @1.31%，15 年期 10 亿元 @1.83%。页面发布日期 12-09，小时未披露。",
+        "url": "https://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/202612/t20261209_4006166.htm",
+        "published": "2026-12-09",
+        "source": "财政部",
+        "primary": true
+      },
+      {
+        "title": "工商银行关于向特定对象发行A股股票申请获得中国证券监督管理委员会同意注册批复的公告",
+        "summary": "公告称收到证监许可〔2026〕3266号批复，同意向特定对象发行股票注册，自同意注册之日起 12 个月内有效。董事会落款 2026-12-09，披露日期 12-10，小时未披露。同批募集说明书写明上限 1,000 亿元。",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-12-10/1225717516.PDF",
+        "published": "2026-12-10",
+        "source": "巨潮资讯",
+        "primary": true
+      },
+      {
+        "title": "农业银行关于向特定对象发行A股股票申请获得中国证券监督管理委员会同意注册批复的公告",
+        "summary": "公告称收到证监许可〔2026〕3265号批复，董事会落款 2026-12-09。同批募集说明书写明募集资金总额不超过 1,600 亿元，发行对象含财政部与中国烟草系统，数量不超过发行前总股本 15%。",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-12-10/1225717514.PDF",
+        "published": "2026-12-10",
+        "source": "巨潮资讯",
+        "primary": true
+      },
+      {
+        "title": "中国人保关于向特定对象发行A股股票申请获得中国证券监督管理委员会同意注册批复的公告",
+        "summary": "公告称收到证监许可〔2026〕3267号批复，同意向特定对象发行股票注册。同批募集说明书写明募集资金不超过 150 亿元，发行对象为财政部，扣除发行费用后全部用于充实公司资本金。",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-12-10/1225717553.PDF",
+        "published": "2026-12-10",
+        "source": "巨潮资讯",
+        "primary": true
+      },
+      {
+        "title": "中国工商银行股份有限公司向特定对象发行A股股票募集说明书（注册稿）",
+        "summary": "募集说明书写明本次发行募集资金规模不超过人民币 1,000 亿元，发行对象为财政部、中国烟草、上海烟草、云南中烟、湖南中烟，扣除发行费用后全部用于补充核心一级资本。披露日期 12-10。",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-12-10/1225717518.PDF",
+        "published": "2026-12-10",
+        "source": "巨潮资讯",
+        "primary": true
+      },
+      {
+        "title": "中国农业银行股份有限公司向特定对象发行A股股票募集说明书（注册稿）",
+        "summary": "募集说明书写明拟募集资金总额不超过人民币 1,600 亿元，发行数量不超过发行前总股本 15%；截至 2026 年 6 月 30 日普通股股份总数 349,983,033,873 股。披露日期 12-10，小时未披露。",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-12-10/1225717508.PDF",
+        "published": "2026-12-10",
+        "source": "巨潮资讯",
+        "primary": true
+      },
+      {
+        "title": "中国人民保险集团股份有限公司向特定对象发行A股股票募集说明书（注册稿）",
+        "summary": "募集说明书写明本次发行募集资金总额不超过人民币 150 亿元，发行对象为财政部，扣除发行费用后全部用于充实公司资本金。披露日期 12-10，小时未披露。",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-12-10/1225717552.PDF",
+        "published": "2026-12-10",
+        "source": "巨潮资讯",
+        "primary": true
+      },
+      {
+        "title": "December 09, 2026 FOMC Projections Materials (Table 1)",
+        "summary": "美联储 12 月经济预测材料 PDF，含表 1 中位数、中央趋势与区间，以及参与者人数说明。文件标注 12-09 14:00 EST，即上海 12-10 03:00。本期用其中位数与 9 月值对比。",
+        "url": "https://www.federalreserve.gov/monetarypolicy/files/fomcprojtabl20261209.pdf",
+        "published": "2026-12-10",
+        "source": "Federal Reserve",
+        "primary": true
+      }
+    ]
+  },
+  "search_text": "# Daily Intelligence｜2026-12-10\n\n- **新闻研究截止：**2026-12-10 07:00:16（Asia/Shanghai）。窗口为 12-09 07:00:16 至 12-10 07:00:16。\n\n各来源披露时刻如下，均已换算成上海时间。\n\n- 谷歌 AI Ultra 编码代理试点：博客时间 12-09 22:30 UTC，即上海 12-10 06:30。\n- OpenAI 马自达设计记录：页面时间 12-09 16:00 UTC，即上海 12-10 00:00。\n- OpenAI 水电耗研究：页面时间 12-09 09:00 UTC，即上海 12-09 17:00，统计期为 2026 年 7 月请求。\n- Cloudflare 安全审计技能：结构化数据 12-09 20:27 UTC，即上海 12-10 04:27。\n- NVIDIA NCCL 运行时诊断：博客时间 12-09 18:09 UTC，即上海 12-10 02:09。\n- 美联储声明、操作说明与经济预测：标注 12-09 14:00 EST，即上海 12-10 03:00，会议为 12-08 至 12-09。\n- 国家统计局居民消费价格与工业生产者价格：页面标注 12-09 09:30，统计期为 2026 年 11 月。\n- 财政部在港人民币国债：页面日期 12-09，小时未披露，发行日为 12-09。\n- 工商银行、农业银行、中国人保注册批复与募集说明书：披露日期 12-10，小时未披露，董事会落款 12-09。\n\n本期与前一刊期的区别：已完整阅读 12-09 与 12-08 两期正文、thesis、核心事件与全部来源 URL，并抽查 12-07。\n本期 18 条来源链接与这三期无交集，标题无重复。上一期把美联储声明与 SEP 列为待看项，本期已公布并展开。\n新增事实包括三份定增注册批复、11 月 CPI 与 PPI、在港人民币国债，以及五条 AI 侧公告。\n\n关键词：数字层级、局部与整体、12.8% 局部改善、整车风阻上升、DrivAerML、5.7% 零样本误差、0.95% 微调误差、\nOpenFOAM、STAR-CCM+、0.33 瓦时中位、2.9 瓦时均值、90 分位、右偏分布、0.002 毫升现场水、0.91 毫升上游水、\n美国站点口径、security audit skill、8 万星标、15 至 100 美元、Spring4Shell、Log4Shell、NCCL 2.32、\nib_write_bw、NCCL_RUN_DIAGNOSTICS、136.1 Gbit/s、440.0 Gbit/s、504 至 511 号 rank、整作业慢 30%、\nGemini 4 Neon、Gemini 4 Carbon、Gemini 4 Hydrogen、Gemini 3.5 Flash-Lite、Amp、OpenCode、2027-01-09、\n推理权限、联邦基金利率 4% 至 4-1/4%、12 对 0、超额准备金利率 4.15%、贴现率 4.25%、逆回购 1,600 亿美元、\n2027 年利率中位数 4.6、核心 PCE 2.7、GDP 2.9、CPI 0.6%、核心 CPI 0.8%、PPI 5.3%、购进 8.4%、\n采掘 22.8%、加工 3.0%、生活资料 -0.4%、鲜菜 -23.6%、上下游裂口、4.7 个百分点、\n工商银行 1,000 亿元、农业银行 1,600 亿元、中国人保 150 亿元、证监许可〔2026〕3266号、核心一级资本、\n财政部认购、中国烟草、12 个月有效期、在港 90 亿元人民币国债、认购 3.59 倍、15 年期 1.83%、\n庄子秋水、井蛙夏虫、官方入口不可达。\n\n限制说明：huggingface.co、meta.ai、x.ai、mistral.ai、Google Cloud 与 ai.google.dev 请求超时；\ntsmc.com、census.gov、bls.gov、imf.org 返回 403；opec.org、ecb.europa.eu 超时；\nnewsroom.amd.com、asml.com 新闻稿、safe.gov.cn 与 mofcom.gov.cn 子路径返回 404；customs.gov.cn 列表页返回 412。\n马自达的风阻与碰撞数字来自仿真，本期未见风洞或实车碰撞结果。OpenAI 资源研究的上游水与排放只覆盖美国站点。\nCloudflare 的开销与星标数为博客自述。三家机构的金额为募集说明书上限，不是已募足金额。"
+}
